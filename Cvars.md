@@ -19,6 +19,10 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 ### Monster cvars
 
+#### Alien slave
+
+* sk_islave_zap_rate - rate of zap attack.
+
 #### Babygarg
 
 * [[images/svencoop.png]] sk_babygargantua_health
