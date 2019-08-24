@@ -16,13 +16,13 @@ This SDK implements all singleplayer Opposing Force features and can be compiled
 The full compatibility is not planned. However if you're willing to help, you can incorporate spirit 1.2 (as the most stable version) changes into this SDK. So far the state of compatibility looks like this: 
 
 * Move-with is **NOT** implemented.
-* Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and otger pages.
+* Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
 
 ### [[images/svencoop.png]] Sven Co-op
 
 This SDK implements a decent layer of compatibility with Sven Co-op 3.0, specifically:
 
-* Most (but not all) of [entities](Other entities) are implemented, including [monsters](Monsters) and [weapons](Weapons).
+* Most (but not all) of [entities](Other-entities) are implemented, including [monsters](Monsters) and [weapons](Weapons).
 * Some [cvars](Cvars) are added.
 * Reading map .cfg files is implemented, but some things must be adjusted for Sven Co-op.
 
