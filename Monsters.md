@@ -4,7 +4,9 @@ This page describes new implemented monsters and new features of original monste
 
 ## New common features
 
-* [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
+* [[images/spirit.png]] [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
+* [[images/svencoop.png]] New parameter `Is Player Ally` inverts monster relationship with player.
+* [[images/svencoop.png]] New parameter `In-game name` to set a custom display name.
 * [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
 
@@ -30,6 +32,8 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * [Robots and machines](#robots-and-machines)
 * [Blackops](#blackops)
 * [Race X](#race-x)
+* [Dead monster corpses](#dead-monster-corpses)
+* [Generic monsters](#generic-monsters)
 
 ### Black Mesa Personnel
 
@@ -101,7 +105,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Human grunt (monster_human_grunt)
 
-* When checks for friendly fire takes into account all allies not only those who are in the same squad as him.
+* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
 
 #### Apache helicopter (monster_apache)
 
@@ -114,9 +118,16 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Opfor human grunt (monster_human_grunt_ally) [[images/opfor.png]] [[images/svencoop.png]]
 
+* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
+
 #### Engineer (monster_human_torch_ally) [[images/opfor.png]] [[images/svencoop.png]]
 
+* Has same improvements as opfor human grunt.
+
 #### Medic grunt (monster_human_medic_ally) [[images/opfor.png]] [[images/svencoop.png]]
+
+* Has same improvements as opfor human grunt.
+* Besides healing ally soldiers, can also heal ally scientists and security guards.
 
 #### Drill sergeant (monster_drillsergeant) [[images/opfor.png]]
 
@@ -134,7 +145,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Male assassin (monster_male_assassin) [[images/opfor.png]] [[images/svencoop.png]]
 
-* When checks for friendly fire takes into account all allies not only those who are in the same squad as him.
+* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
 
 #### Blackops apache (monster_blkop_apache) [[images/opfor.png]] [[images/svencoop.png]]
 
@@ -163,3 +174,33 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 #### Pitworm (monster_pitworm) [[images/opfor.png]]
 
 #### Geneworm (monster_geneworm) [[images/opfor.png]]
+
+### Dead monster corpses
+
+Self-explanatory list of new entities:
+
+* monster_cleansuit_scientist_dead [[images/opfor.png]]
+* monster_otis_dead [[images/opfor.png]] [[images/svencoop.png]]
+* monster_alien_grunt_dead
+* monster_alien_slave_dead [[images/opfor.png]]
+* monster_houndeye_dead [[images/opfor.png]]
+* monster_male_assassin_dead
+* monster_human_grunt_ally_dead [[images/opfor.png]] [[images/svencoop.png]]
+* monster_human_medic_ally_dead
+* monster_human_torch_ally_dead
+* monster_zombie_dead
+* monster_zombie_barney_dead
+* monster_zombie_soldier_dead [[images/opfor.png]]
+* monster_gonome_dead [[images/opfor.png]]
+* monster_pitdrone_dead
+* monster_shocktrooper_dead
+
+### Generic monsters
+
+#### Generic monster (monster_generic)
+
+* [[images/bshift.png]] New flag `Head controller` to allow turnable head.
+
+#### Generic dead monster (monster_generic_dead)
+
+Generic dead monster with custom model and configurable pose
