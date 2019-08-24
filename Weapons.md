@@ -6,7 +6,7 @@
 
 #### Tau-cannon (weapon_gauss)
 
-* Plays idle animations)
+* Plays idle animations
 
 ## New weapons
 
