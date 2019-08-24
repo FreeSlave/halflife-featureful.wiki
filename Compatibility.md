@@ -1,0 +1,33 @@
+This page provides an overview on compatibility of this SDK with existing mods and addons.
+
+### [[images/opfor.png]] Opposing Force
+
+This SDK implements all singleplayer Opposing Force features and can be compiled in Opposing Force support mode.
+
+* All Opposing Force monsters, weapons and singleplayer entities are implemented.
+* Opfor nightvision is implemented.
+* The Opposing Force campaign is fully playable.
+* Third-party mods may experience some quirks when running on this SDK due to small differences in entity implementations.
+* CTF support is **not** implemented.
+* Client and server are **not** interchangable with ones from Opposing Force.
+
+### [[images/spirit.png]] Spirit of Half-Life
+
+The full compatibility is not planned. However if you're willing to help, you can incorporate spirit 1.2 (as the most stable version) changes into this SDK. So far the state of compatibility looks like this: 
+
+* Move-with is **NOT** implemented.
+* Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and otger pages.
+
+### [[images/svencoop.png]] Sven Co-op
+
+This SDK implements a decent layer of compatibility with Sven Co-op 3.0, specifically:
+
+* Most (but not all) of [entities](Other entities) are implemented, including [monsters](Monsters) and [weapons](Weapons).
+* Some [cvars](Cvars) are added.
+* Reading map .cfg files is implemented, but some things must be adjusted for Sven Co-op.
+
+Sven Co-op 3.0 features that are missing:
+
+* Model replacements for weapons.
+* Support for map-specific skill configs.
+* weapon_uzi_akimbo and weapon_minigun.
