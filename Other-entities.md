@@ -35,6 +35,10 @@
 * New parameter `Sound radius` to configure platform sounds attenuation.
 * [[images/spirit.png]] New flag `Origin on paths`.
 
+#### info_player_deathmatch
+
+* [[images/svencoop.png]] Can be turned on and off.
+
 #### monstermaker
 
 * New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
@@ -63,9 +67,12 @@
 * [[images/spirit.png]] env_state
 * env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker.
 * [[images/svencoop.png]] env_xenmaker
+* [[images/opfor.png]] info_pitworm_steam_lock
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
 * [[images/opfor.png]] op4mortar
+* [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker
+* [[images/opfor.png]] trigger_geneworm_hit
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
 * [[images/svencoop.png]] trigger_random
