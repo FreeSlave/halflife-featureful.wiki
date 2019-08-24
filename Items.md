@@ -1,0 +1,29 @@
+## Common features
+
+* Items and ammo models can be configured in map editor.
+
+## Changes to Half-Life items
+
+### Security card (item_security)
+
+* New parameter `Message` - show message from titles.txt on pickup.
+* New parameter `Pickup sound` - sound played on pickup.
+
+### Soda can (item_sodacan)
+
+* New skill value `sk_soda` to configure the amount of provided health.
+
+## New items
+
+* [[images/opfor.png]] [[images/svencoop.png]] item_generic
+* [[images/opfor.png]] item_nuclearbomb
+* [[images/decay.png]] item_eyescanner
+* [[images/decay.png]] item_healthcharger
+* [[images/decay.png]] item_recharge
+* item_flashlight - alternative way to acquire flashlight without acquiring a suit.
+
+## New ammo items
+
+* [[images/opfor.png]] [[images/svencoop.png]] ammo_556
+* [[images/opfor.png]] [[images/svencoop.png]] ammo_762
+* [[images/opfor.png]] [[images/svencoop.png]] ammo_spore
