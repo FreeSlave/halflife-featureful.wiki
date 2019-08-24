@@ -1,0 +1,66 @@
+## Changes to Half-Life entities
+
+#### func_breakable
+
+* [[images/svencoop.png]] Most of spawnobject values are compatible with those in Sven Co-op.
+* [[images/svencoop.png]] New flag `Explosive Only` to make the breakable resistant to any non-explosive damage.
+* New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
+
+#### func_button
+
+* [[images/spirit.png]] New flag `Direct use only` to require a non-occluded view of entity in order to use it.
+
+#### func_door
+
+* [[images/spirit.png]] New parameter `Direct use only` to require a non-occluded view of entity in order to use it.
+* New parameter `Sound radius` to configure door sounds attenuation.
+
+#### func_tank
+
+* New parameter `Bullet count` to configure a limited number of bullets for tank.
+
+#### func_train and func_plat
+
+* [[images/spirit.png]] New parameter `Custom move sound`.
+* [[images/spirit.png]] New parameter `Custom stop sound`.
+* New parameter `Sound radius` to configure platform sounds attenuation.
+
+#### monstermaker
+
+* New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
+* Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
+* New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
+
+#### scripted_sequence
+
+* New parameter `Fire on Animation start` for scripted sequence - allows to sync animation start and firing a trigger (useful for retina animations).
+* [[images/opfor.png]] New flag `Continuous animation` for smooth transition between animations that are meant to play one after another.
+* New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
+
+#### trigger_push
+
+* [[images/svencoop.png]] New flag `No clients`.
+* [[images/svencoop.png]] New flag `No monsters`.
+
+## New entities
+
+* [[images/opfor.png]] env_blowercannon
+* [[images/opfor.png]] env_electrified_wire
+* [[images/opfor.png]] env_rope
+* [[images/spirit.png]] env_model
+* env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
+* [[images/opfor.png]] env_spritetrain
+* [[images/spirit.png]] env_state
+* env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker.
+* [[images/svencoop.png]] env_xenmaker
+* multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
+* [[images/opfor.png]] op4mortar
+* [[images/svencoop.png]] squadmaker
+* trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
+* [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
+* [[images/svencoop.png]] trigger_random
+* [[images/svencoop.png]] trigger_random_time
+* [[images/svencoop.png]] trigger_random_unique
+* [[images/svencoop.png]] trigger_respawn
+* trigger_timer - continuously fire the same target over random delays.
+
