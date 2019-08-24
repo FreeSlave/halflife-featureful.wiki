@@ -33,6 +33,7 @@
 * [[images/spirit.png]] New parameter `Custom move sound`.
 * [[images/spirit.png]] New parameter `Custom stop sound`.
 * New parameter `Sound radius` to configure platform sounds attenuation.
+* [[images/spirit.png]] New flag `Origin on paths`.
 
 #### monstermaker
 
