@@ -194,6 +194,7 @@ Self-explanatory list of new entities:
 * monster_gonome_dead [[images/opfor.png]]
 * monster_pitdrone_dead
 * monster_shocktrooper_dead
+* monster_skeleton_dead [[images/opfor.png]]
 
 ### Generic monsters
 
