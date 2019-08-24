@@ -1,0 +1,172 @@
+List of new cvars (except for skill ones):
+
+* [[images/svencoop.png]] `mp_allowmonsterinfo` - show monsters' display names in multiplayer.
+* [[images/svencoop.png]] `npc_dropweapons` - enable/disable weapon dropping by monsters in multiplayer.
+* [[images/svencoop.png]] `mp_weapon_respawndelay` - control weapon respawn time.
+* [[images/svencoop.png]] `mp_ammo_respawndelay` - control ammo respawn time.
+* [[images/svencoop.png]] `mp_item_respawndelay` - control item respawn time.
+* [[images/svencoop.png]] `mp_npckill` - control whether ally npc can get damage in co-op game.
+* [[images/svencoop.png]] `mp_respawndelay` - delay player respawn.
+* `mp_healthcharger_rechargetime` - control wall medkit recharge time in multiplayer.
+* `mp_hevcharger_rechargetime` - control wall hev charger recharge time in multiplayer.
+* `mp_dmgperscore` - control how many points the player gets for dealing the damage in Co-op.
+* `mp_allydmgpenalty` - control how many points the player loses when deals damage to allies in Co-op.
+* `mp_keepinventory` - keep player inventory across changelevels in co-op.
+
+## Skill cvars
+
+List of new cvars used to configure monsters, weapons and items parameters depending on the difficulty level. All given cvars come in 3 versions - for easy, normal and hard difficulties.
+
+### Monster cvars
+
+#### Babygarg
+
+* [[images/svencoop.png]] sk_babygargantua_health
+* [[images/svencoop.png]] sk_babygargantua_dmg_slash
+* [[images/svencoop.png]] sk_babygargantua_dmg_fire
+* [[images/svencoop.png]] sk_babygargantua_dmg_stomp
+
+#### Barnacle
+
+* [[images/svencoop.png]] sk_barnacle_health
+
+#### Scientist
+
+* sk_scientist_heal_time
+
+#### Cleansuit scientist
+
+* [[images/opfor.png]] sk_cleansuit_scientist_health
+
+#### Otis
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_otis_health
+
+#### Opfor human grunt
+
+* [[images/opfor.png]] sk_hgrunt_ally_health
+* [[images/opfor.png]] sk_hgrunt_ally_kick
+* [[images/opfor.png]] sk_hgrunt_ally_pellets
+* [[images/opfor.png]] sk_hgrunt_ally_gspeed
+
+#### Medic grunt
+
+* [[images/opfor.png]] sk_medic_ally_health
+* [[images/opfor.png]] sk_medic_ally_kick
+* [[images/opfor.png]] sk_medic_ally_gspeed
+* [[images/opfor.png]] sk_medic_ally_heal
+
+#### Engineer
+
+* [[images/opfor.png]] sk_torch_ally_health
+* [[images/opfor.png]] sk_torch_ally_kick
+* [[images/opfor.png]] sk_torch_ally_gspeed
+
+#### Heavy weapon grunt
+
+* [[images/svencoop.png]] sk_hwgrunt_health
+
+#### Male assassin
+
+* [[images/opfor.png]] sk_massassin_health
+* [[images/opfor.png]] sk_massassin_kick
+* [[images/opfor.png]] sk_massassin_gspeed
+
+#### Pitdrone
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_pitdrone_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_pitdrone_dmg_bite
+* [[images/opfor.png]] [[images/svencoop.png]] sk_pitdrone_dmg_whip
+* [[images/opfor.png]] [[images/svencoop.png]] sk_pitdrone_dmg_spit
+
+#### Shock roach
+
+* [[images/opfor.png]] sk_shockroach_health
+* [[images/opfor.png]] sk_shockroach_dmg_bite
+* [[images/opfor.png]] sk_shockroach_lifespan
+
+#### Shock trooper
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_shocktrooper_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_shocktrooper_kick
+* [[images/opfor.png]] sk_shocktrooper_gspeed
+* [[images/opfor.png]] [[images/svencoop.png]] sk_shocktrooper_maxcharge
+* [[images/opfor.png]] sk_shocktrooper_rchgspeed
+
+#### Voltigore
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_dmg_punch
+* [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_dmg_beam
+
+#### Baby voltigore
+
+* [[images/opfor.png]] sk_babyvoltigore_health
+* [[images/opfor.png]] sk_babyvoltigore_dmg_punch
+
+#### Pitworm
+
+* [[images/opfor.png]] sk_pitworm_health
+* [[images/opfor.png]] sk_pitworm_dmg_swipe
+* [[images/opfor.png]] sk_pitworm_dmg_beam
+
+#### Geneworm
+
+* [[images/opfor.png]] sk_geneworm_health
+* [[images/opfor.png]] sk_geneworm_dmg_spit
+* [[images/opfor.png]] sk_geneworm_dmg_hit
+
+#### Robogrunt 
+
+* [[images/svencoop.png]] sk_rgrunt_explode
+
+#### Zombified security guard
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_barney_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_barney_dmg_one_slash
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_barney_dmg_both_slash
+
+#### Zombified soldier
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_soldier_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_soldier_dmg_one_slash
+* [[images/opfor.png]] [[images/svencoop.png]] sk_zombie_soldier_dmg_both_slash
+
+#### Gonome
+
+* [[images/opfor.png]] [[images/svencoop.png]] sk_gonome_health
+* [[images/opfor.png]] [[images/svencoop.png]] sk_gonome_dmg_one_slash
+* [[images/opfor.png]] [[images/svencoop.png]] sk_gonome_dmg_guts
+* [[images/opfor.png]] [[images/svencoop.png]] sk_gonome_dmg_one_bite
+
+### Weapons cvars
+
+* sk_357_bullet - damage dealt by monsters desert eagle (otis, engineer, medic grunt)
+* sk_556_bullet - damage dealt by monsters SAW machine gun (opfor grunt)
+* sk_762_bullet - damage dealt by monsters sniper rifle (male assassin)
+* [[images/opfor.png]] sk_plr_pipewrench
+* [[images/opfor.png]] sk_plr_knife
+* [[images/opfor.png]] [[images/svencoop.png]] sk_plr_grapple
+* [[images/opfor.png]] sk_plr_eagle
+* [[images/svencoop.png]] sk_plr_uzi
+* [[images/opfor.png]] sk_plr_556_bullet
+* [[images/opfor.png]] [[images/svencoop.png]] sk_plr_762_bullet
+* sk_plr_medkitshot
+* [[images/opfor.png]] sk_plr_shockroachs
+* [[images/opfor.png]] sk_plr_shockroachm
+* [[images/opfor.png]] [[images/svencoop.png]] sk_plr_spore
+* [[images/opfor.png]] [[images/svencoop.png]] sk_plr_displacer_other
+* [[images/opfor.png]] [[images/svencoop.png]] sk_plr_displacer_radius
+
+### Items cvars
+
+* sk_soda - amount of health recovered by soda can
+
+## Experimental cvars
+
+These should be used with care as they change some fundamental behavior.
+
+* `use_through_walls` cvar to enable/disable using things through walls without the need for setting 'Direct Only' flag for entites (probably will be made into compile-time feature).
+* `use_to_take` cvar to make the player 'use' items and weapons in order to obtain them.
+* `tridepth` cvar for controlling the depth of path triangulations (by default 1, like in Half-Life. Maximum is 3).
+* `npc_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
