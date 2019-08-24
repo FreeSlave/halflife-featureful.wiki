@@ -13,6 +13,10 @@
 
 * New skill value `sk_soda` to configure the amount of provided health.
 
+### Weapon box (weaponbox)
+
+* Weaponbox dropped by a player has a model of contained weapon.
+
 ## New items
 
 * [[images/opfor.png]] [[images/svencoop.png]] item_generic
