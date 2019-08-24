@@ -7,6 +7,7 @@ This page describes new implemented monsters and new features of original monste
 * [[images/svencoop.png]] New parameter `In-game name` to set a custom display name.
 * [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
+* New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
 
 ## Following monsters features
 
@@ -84,6 +85,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * New ability: a coil attack.
 * When a vortigaunt has a free energy, his claws deal more damage (claws are glowing at the time of melee attack).
 * When idle, plays some additional effects like random lightning (a feature cut from Half-Life).
+* New skill value **sk_islave_zap_rate** allows to configure the rate of vortigaunt zap attack.
 
 #### Alien grunt (monster_alien_grunt)
 
@@ -138,6 +140,10 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 #### Black Mesa loader robot (monster_op4loader) [[images/opfor.png]]
 
 #### Robo grunt (monster_robogrunt) [[images/svencoop.png]]
+
+#### Turrets (monster_sentry, monster_turrent, monster_miniturret)
+
+* `Death` and `50% Health Remaining` trigger conditions now work for turrets.
 
 ### Blackops
 
