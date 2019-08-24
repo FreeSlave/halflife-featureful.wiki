@@ -1,5 +1,3 @@
-# Monsters
-
 This page describes new implemented monsters and new features of original monsters (comparing to Half-Life). If some original Half-Life monster is not listed that means it does not have any behavioral changes or new features outside of common ones.
 
 ## New common features
@@ -116,15 +114,15 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * New parameter `Rotor volume` to configure rotor volume.
 * [[images/svencoop.png]] New parameter `Grunt Type` to allow deploying Opposing Force grunts instead of Half-Life ones.
 
-#### Opfor human grunt (monster_human_grunt_ally) [[images/opfor.png]] [[images/svencoop.png]]
+#### Opfor human grunt (monster_human_grunt_ally, monster_grunt_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
 
-#### Engineer (monster_human_torch_ally) [[images/opfor.png]] [[images/svencoop.png]]
+#### Engineer (monster_human_torch_ally, monster_torch_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * Has same improvements as opfor human grunt.
 
-#### Medic grunt (monster_human_medic_ally) [[images/opfor.png]] [[images/svencoop.png]]
+#### Medic grunt (monster_human_medic_ally, monster_medic_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * Has same improvements as opfor human grunt.
 * Besides healing ally soldiers, can also heal ally scientists and security guards.
@@ -133,7 +131,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Recruit (monster_recruit) [[images/opfor.png]]
 
-#### Heavy weapons grunt (monster_hwgrunt) [[images/svencoop.png]]
+#### Heavy weapons grunt (monster_hwgrunt, monster_hwgrunt_repel) [[images/svencoop.png]]
 
 ### Robots and machines
 
@@ -143,7 +141,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 ### Blackops
 
-#### Male assassin (monster_male_assassin) [[images/opfor.png]] [[images/svencoop.png]]
+#### Male assassin (monster_male_assassin, monster_assassin_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
 
