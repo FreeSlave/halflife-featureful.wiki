@@ -1,19 +1,24 @@
 # Monsters
 
-This page describes new implemented monsters and new features of original monsters (comparing to Half-Life).
+This page describes new implemented monsters and new features of original monsters (comparing to Half-Life). If some original Half-Life monster is not listed that means it does not have any behavioral changes or new features outside of common ones.
 
 ## New common features
 
-* Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
-* New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
+* [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
+* [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
+
+## Following monsters features
+
+* [[images/svencoop.png]] Many monsters who are by default player's enemies can be used to follow a player when set to be a player ally (similar to scientists and security guards in Half-Life).
+* [[images/spirit.png]] Ally monsters can be 'locked' by master, so they decline following even if they are not pre-disaster.
 
 ## New talkmonster features
 
 Talkmonsters are monsters who talk to each other and a player and can follow the player upon using. This includes allies from Half-Life and Opposing Force.
 
-* New parameter `Suspicious` to make a monster pre-provoked towards the player.
-* New parameter `Refusal Sentence` to substitute the default decline following sentence (when player uses a pre-disaster monster)
+* [[images/opfor.png]] New parameter `Suspicious` to make a monster pre-provoked towards the player.
+* [[images/spirit.png]] New parameter `Refusal Sentence` to substitute the default decline following sentence (when player uses a pre-disaster monster)
 * New parameter `Tolerance level` to configure how easily monster gets provoked by player hits.
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
 
@@ -22,6 +27,9 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * [Black Mesa Personnel](#black-mesa-personnel)
 * [Xen creatures](#xen-creatures)
 * [HECU Military](#hecu-military)
+* [Robots and machines](#robots-and-machines)
+* [Blackops](#blackops)
+* [Race X](#race-x)
 
 ### Black Mesa Personnel
 
@@ -37,11 +45,11 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * New parameter 'Gun state' allowing to spawn a security guard with gun drawn.
 * Checks for friendly fire when shooting.
 
-#### Cleansuit scientist (monster_cleansuit_scientist)
+#### Cleansuit scientist (monster_cleansuit_scientist) [[images/opfor.png]] [[images/svencoop.png]]
 
 Behaves the same way as scientist, but can't heal allies.
 
-#### Otis (monster_otis)
+#### Otis (monster_otis) [[images/opfor.png]] [[images/svencoop.png]]
 
 Security guard equipped with desert eagle. Has the same behavioral changes as a regular security guard.
 
@@ -49,14 +57,45 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 
 #### Barnacle (monster_barnacle)
 
+* [[images/svencoop.png]] New skill value **sk_barnacle_health** allows to configure barnacle's health.
+
 #### Bullsquid (monster_bullchicken)
 
 * Can spit an alternative projectile - the slow poisonous ball. This feature can be disabled in compile-time.
+* Restores health when eating.
 
 #### Houndeye (monster_houndeye)
 
 * Squad leader can play `leaderlook` animation (a feature missing in Half-Life).
 * Shut their eyes when sleeping.
+* Like a bullsquid, seeks for something tasty to eat.
+* Restores health when eating.
+
+#### Alien slave aka Vortigaunt (monster_alien_slave)
+
+Alien slaves got many new features. All of them can be disabled at compile-time.
+
+* Restores some of its health upon electro-attack.
+* When full on health vortigaunt gains an additional energy upon electrocuting enemies. The energy is used to execute new abilities.
+* [[images/svencoop.png]] Can revive fallen ally alien slaves.
+* Can heal injured ally alien slaves.
+* New ability: a coil attack.
+* When a vortigaunt has a free energy, his claws deal more damage (claws are glowing at the time of melee attack).
+* When idle, plays some additional effects like random lightning (a feature cut from Half-Life).
+
+#### Alien grunt (monster_alien_grunt)
+
+* Restores health when eating.
+
+#### Baby gargantua (monster_babygarg) [[images/svencoop.png]]
+
+#### Zombified security guard (monster_zombie_barney) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Zombified soldier (monster_zombie_soldier) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Gonome (monster_gonome) [[images/opfor.png]] [[images/svencoop.png]]
+
+* Restores health when eating.
 
 ### HECU military
 
@@ -71,10 +110,56 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 #### Osprey (monster_osprey)
 
 * New parameter `Rotor volume` to configure rotor volume.
-* New parameter `Grunt Type` to allow deploying Opposing Force grunts instead of Half-Life ones.
+* [[images/svencoop.png]] New parameter `Grunt Type` to allow deploying Opposing Force grunts instead of Half-Life ones.
 
-#### Opfor human grunt (monster_human_grunt_ally)![This entity is part of Opposing Force compatibility layer](images/opfor.png)![This entity is part of Sven Co-op compatibility layer](images/svencoop.png)
+#### Opfor human grunt (monster_human_grunt_ally) [[images/opfor.png]] [[images/svencoop.png]]
 
-#### Engineer (monster_human_torch_ally)
+#### Engineer (monster_human_torch_ally) [[images/opfor.png]] [[images/svencoop.png]]
 
-#### Medic grunt (monster_human_medic_ally)
+#### Medic grunt (monster_human_medic_ally) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Drill sergeant (monster_drillsergeant) [[images/opfor.png]]
+
+#### Recruit (monster_recruit) [[images/opfor.png]]
+
+#### Heavy weapons grunt (monster_hwgrunt) [[images/svencoop.png]]
+
+### Robots and machines
+
+#### Black Mesa loader robot (monster_op4loader) [[images/opfor.png]]
+
+#### Robo grunt (monster_robogrunt) [[images/svencoop.png]]
+
+### Blackops
+
+#### Male assassin (monster_male_assassin) [[images/opfor.png]] [[images/svencoop.png]]
+
+* When checks for friendly fire takes into account all allies not only those who are in the same squad as him.
+
+#### Blackops apache (monster_blkop_apache) [[images/opfor.png]] [[images/svencoop.png]]
+
+* New parameter `Rotor volume` to configure rotor volume.
+
+#### Blackops osprey (monster_blkop_osprey) [[images/opfor.png]] [[images/svencoop.png]]
+
+* New parameter `Rotor volume` to configure rotor volume.
+
+### Race X
+
+#### Pitdrone (monster_pitdrone) [[images/opfor.png]] [[images/svencoop.png]]
+
+* Restores health when eating.
+
+#### Voltigore (monster_alien_voltigore) [[images/opfor.png]] [[images/svencoop.png]]
+
+* Restores health when eating.
+
+#### Baby voltigore (monster_alien_babyvoltigore) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Shock trooper (monster_shocktrooper) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Shock roach (monster_shockroach) [[images/opfor.png]] [[images/svencoop.png]]
+
+#### Pitworm (monster_pitworm) [[images/opfor.png]]
+
+#### Geneworm (monster_geneworm) [[images/opfor.png]]
