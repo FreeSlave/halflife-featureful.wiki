@@ -15,6 +15,15 @@
 * [[images/spirit.png]] New parameter `Direct use only` to require a non-occluded view of entity in order to use it.
 * New parameter `Sound radius` to configure door sounds attenuation.
 
+#### func_healthcharger and func_recharge
+
+* Can be turned off and on by a trigger.
+* [[images/svencoop.png]] New parameter `Custom Juice Amount`.
+* [[images/svencoop.png]] New parameters `Custom Loop Sound`, `Custom Denied Sound` and `Custom Start Sound`.
+* New parameter `Custom Recharge Sound`.
+* [[images/svencoop.png]] New parameters `Trigger On Empty` and `Trigger On Recharged`.
+* New parameter `Trigger On First Use`.
+
 #### func_tank
 
 * New parameter `Bullet count` to configure a limited number of bullets for tank.
