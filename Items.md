@@ -21,6 +21,8 @@
 
 * [[images/opfor.png]] [[images/svencoop.png]] item_generic
 * [[images/opfor.png]] item_nuclearbomb
+* [[images/bshift.png]] item_armorvest
+* [[images/bshift.png]] item_helmet
 * [[images/decay.png]] item_eyescanner
 * [[images/decay.png]] item_healthcharger
 * [[images/decay.png]] item_recharge
