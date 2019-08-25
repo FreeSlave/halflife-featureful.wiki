@@ -56,6 +56,8 @@ Behaves the same way as scientist, but can't heal allies.
 
 Security guard equipped with desert eagle. Has the same behavioral changes as a regular security guard.
 
+#### Dr. Rosenberg (monster_rosenberg) [[images/bshift.png]] [[images/decay.png]]
+
 ### Xen creatures
 
 #### Barnacle (monster_barnacle)
