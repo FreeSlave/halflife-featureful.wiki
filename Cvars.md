@@ -21,7 +21,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 #### Alien slave
 
-* sk_islave_zap_rate - rate of zap attack.
+* sk_islave_zap_rate - rate of zap attack. In Half-Life it's hardcoded as 1 for easy and normal, and 1.5 for hard difficulty.
 
 #### Babygarg
 
@@ -36,7 +36,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 #### Scientist
 
-* sk_scientist_heal_time
+* sk_scientist_heal_time - delay before scientist can heal again. In Half-Life it's hardcoded as 60 seconds.
 
 #### Cleansuit scientist
 
@@ -146,7 +146,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 ### Weapons cvars
 
 * sk_357_bullet - damage dealt by monsters desert eagle (otis, engineer, medic grunt)
-* sk_556_bullet - damage dealt by monsters SAW machine gun (opfor grunt)
+* [[images/svencoop.png]] sk_556_bullet - damage dealt by monsters SAW machine gun (opfor grunt)
 * sk_762_bullet - damage dealt by monsters sniper rifle (male assassin)
 * [[images/opfor.png]] sk_plr_pipewrench
 * [[images/opfor.png]] sk_plr_knife
@@ -164,7 +164,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 ### Items cvars
 
-* sk_soda - amount of health recovered by soda can
+* sk_soda - amount of health recovered by soda can. In Half-Life it's hardcoded as 1 for all difficulties.
 
 ## Experimental cvars
 
