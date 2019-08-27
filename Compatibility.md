@@ -11,6 +11,10 @@ This SDK implements all singleplayer Opposing Force features and can be compiled
 * CTF support is **not** implemented.
 * Client and server are **not** interchangable with ones from Opposing Force.
 
+### [[images/bshift.png]] Blue Shift
+
+Blue Shift is fully playable. However if you want to run Blue Shift maps in your mod you need to convert them to regular bsp format with **BShiftBSPConverter**.
+
 ### [[images/spirit.png]] Spirit of Half-Life
 
 The full compatibility is not planned. However if you're willing to help, you can incorporate spirit 1.2 (as the most stable version) changes into this SDK. So far the state of compatibility looks like this: 
