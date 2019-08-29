@@ -2,11 +2,12 @@
 
 #### Crowbar (weapon_crowbar)
 
-* Plays idle animations
+* Plays idle animations.
+* Fixed a rapid crowbar bug when hitting a dead corpse.
 
 #### Tau-cannon (weapon_gauss)
 
-* Plays idle animations
+* Plays idle animations.
 
 ## New weapons
 
