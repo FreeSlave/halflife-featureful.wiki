@@ -64,6 +64,7 @@
 * [[images/spirit.png]] env_model
 * env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
 * [[images/opfor.png]] env_spritetrain
+* [[images/spirit.png]] env_shockwave
 * [[images/spirit.png]] env_state
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
