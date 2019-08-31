@@ -45,6 +45,12 @@
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
 
+#### scripted_sentence
+
+* New parameter `Required state` to require a certain monster state for saying a sentence.
+* New parameter `Follow action` to make a monster start or stop following upon saying a sentence.
+* More options for `Sound Radius` parameter.
+
 #### scripted_sequence
 
 * New parameter `Fire on Animation start` for scripted sequence - allows to sync animation start and firing a trigger (useful for retina animations).
