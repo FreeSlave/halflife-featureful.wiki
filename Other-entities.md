@@ -86,5 +86,6 @@
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
 * [[images/svencoop.png]] trigger_respawn
+* trigger_sound - allows to insert world sound or smell. Some monsters are aware of those.
 * trigger_timer - continuously fire the same target over random delays.
 
