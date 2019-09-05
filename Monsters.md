@@ -85,9 +85,11 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * [[images/svencoop.png]] Can revive fallen ally alien slaves.
 * Can heal injured ally alien slaves.
 * New ability: a coil attack.
+* Vortigaunt's arms are glowing upon charging an electro attack.
 * When a vortigaunt has a free energy, his claws deal more damage (claws are glowing at the time of melee attack).
 * When idle, plays some additional effects like random lightning (a feature cut from Half-Life).
 * New skill value **sk_islave_zap_rate** allows to configure the rate of vortigaunt zap attack.
+* If player is ally, vortigaunt he can charge player's suit armor (requires energy).
 
 #### Alien grunt (monster_alien_grunt)
 
