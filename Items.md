@@ -4,6 +4,10 @@
 
 ## Changes to Half-Life items
 
+### Battery
+
+* [[images/svencoop.png]] New parameter `Charge Supplied`.
+
 ### Security card (item_security)
 
 * New parameter `Message` - show message from titles.txt on pickup.
