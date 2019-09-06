@@ -1,6 +1,7 @@
 ## Common features
 
 * Items and ammo models can be configured in map editor.
+* Fixed a bug when items fall through thin brushes (e.g. on shelves).
 
 ## Changes to Half-Life items
 
