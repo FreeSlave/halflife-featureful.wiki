@@ -8,6 +8,7 @@ This page describes new implemented monsters and new features of original monste
 * [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
 * New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
+* Repel spawners (human grunts and male assassins when they come down with a rope) have options to configure the spawned monster similar to monstermaker.
 
 ## Following monsters features
 
@@ -42,6 +43,10 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * Healing now plays a medshot sound.
 * New flag `Don't stop following` used to prevent a scientist from stopping following a player if he could not find a path to the player at some point.
 * New skill value **sk_scientist_heal_time** allows to configure a delay before scientist can heal again.
+
+#### Sitting scientist (monster_sitting_scientist)
+
+* New flag `Don't drop to the floor` allows to make scientist sit at the same position as they do in the level editor.
 
 #### Security guard (monster_barney)
 
@@ -107,7 +112,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 ### HECU military
 
-#### Human grunt (monster_human_grunt)
+#### Human grunt (monster_human_grunt, monster_grunt_repel)
 
 * When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
 
