@@ -3,6 +3,7 @@ This page describes new implemented monsters and new features of original monste
 ## New common features
 
 * [[images/spirit.png]] [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
+* [[images/svencoop.png]] Customizable hull size.
 * [[images/svencoop.png]] New parameter `Is Player Ally` inverts monster relationship with player.
 * [[images/svencoop.png]] New parameter `In-game name` to set a custom display name.
 * [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
