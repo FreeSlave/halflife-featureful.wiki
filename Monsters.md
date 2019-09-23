@@ -10,6 +10,7 @@ This page describes new implemented monsters and new features of original monste
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
 * New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
 * Repel spawners (human grunts and male assassins when they come down with a rope) have options to configure the spawned monster similar to monstermaker.
+* New parameter `Custom Sound Mask` to configure what sounds monster regards.
 
 ## Following monsters features
 
@@ -63,6 +64,10 @@ Behaves the same way as scientist, but can't heal allies.
 Security guard equipped with desert eagle. Has the same behavioral changes as a regular security guard.
 
 #### Dr. Rosenberg (monster_rosenberg) [[images/bshift.png]] [[images/decay.png]]
+
+#### Construction Worker (monster_gus, monster_gus_dead)
+
+Construction worker in orange suit, using `gus.mdl` model and scientist sentences. Compatible with Cleaner's Adventures.
 
 ### Xen creatures
 
