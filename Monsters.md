@@ -25,6 +25,8 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * [[images/spirit.png]] New parameter `Refusal Sentence` to substitute the default decline following sentence (when player uses a pre-disaster monster)
 * New parameter `Tolerance level` to configure how easily monster gets provoked by player hits.
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
+* New flag `Don't idle talk to player` to disallow idle speaking to the player.
+* New flag `Ignore player pushing` to make monster ignore player's attempts to push them.
 
 ## Monsters by faction
 
