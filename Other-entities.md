@@ -67,6 +67,7 @@
 * [[images/opfor.png]] env_blowercannon
 * [[images/opfor.png]] env_electrified_wire
 * [[images/opfor.png]] env_rope
+* [[images/spirit.png]] env_decal
 * [[images/spirit.png]] env_fog
 * [[images/spirit.png]] env_model
 * env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
