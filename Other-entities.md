@@ -6,9 +6,10 @@
 * [[images/svencoop.png]] New flag `Explosive Only` to make the breakable resistant to any non-explosive damage.
 * New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
 
-#### func_button
+#### func_button, func_rot_button
 
 * [[images/spirit.png]] New flag `Direct use only` to require a non-occluded view of entity in order to use it.
+* [[images/spirit.png]] New flag `Player Can't Use` to disallow player use (button still can be called via other entities)
 
 #### func_door
 
