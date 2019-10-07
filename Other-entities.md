@@ -28,6 +28,7 @@
 #### func_tank
 
 * New parameter `Bullet count` to configure a limited number of bullets for tank.
+* Controllable tanks now can be removed from the map without a risk of crashing the game if tank was removed during the player's usage.
 
 #### func_train and func_plat
 
@@ -42,9 +43,12 @@
 
 #### monstermaker
 
+* Flag `Start ON` is working now (was bugged in Half-Life).
+* [[images/svencoop.png]] New flag `Cyclic backlog` for keeping track of the number of monsters who could not be spawned at the time of monstermaker's calling in order to spawn them later.
 * New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
+* New flag `Warp at monster center` to play warpaball effects at the body center of spawned monster, not at the origin.
 
 #### scripted_sentence
 
