@@ -20,6 +20,7 @@ Blue Shift is fully playable. However if you want to run Blue Shift maps in your
 The full compatibility is not planned. However if you're willing to help, you can incorporate spirit 1.2 (as the most stable version) changes into this SDK. So far the state of compatibility looks like this: 
 
 * Move-with is **NOT** implemented.
+* Locus system is implemented and some entities support it (check fgd).
 * Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
 
 ### [[images/svencoop.png]] Sven Co-op
