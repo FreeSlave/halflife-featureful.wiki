@@ -1,5 +1,10 @@
 ## Changes to Half-Life entities
 
+#### env_funnel
+
+* [[images/spirit.png]] `Repeatable` flag.
+* [[images/spirit.png]] Custom particle sprite.
+
 #### func_breakable
 
 * [[images/svencoop.png]] Most of spawnobject values are compatible with those in Sven Co-op.
@@ -69,6 +74,11 @@
 
 ## New entities
 
+* [[images/spirit.png]] calc_position
+* [[images/spirit.png]] calc_ratio
+* [[images/spirit.png]] calc_subvelocity
+* [[images/spirit.png]] calc_velocity_path
+* [[images/spirit.png]] calc_velocity_polar
 * [[images/opfor.png]] env_blowercannon
 * [[images/opfor.png]] env_electrified_wire
 * [[images/opfor.png]] env_rope
@@ -86,14 +96,15 @@
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker
+* [[images/spirit.png]] trigger_command
 * [[images/opfor.png]] trigger_geneworm_hit
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
+* [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
 * [[images/svencoop.png]] trigger_random
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
 * [[images/svencoop.png]] trigger_respawn
-* [[images/spirit.png]] trigger_command
 * trigger_sound - allows to insert world sound or smell. Some monsters are aware of those.
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
