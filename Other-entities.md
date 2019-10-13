@@ -5,6 +5,9 @@
 * [[images/spirit.png]] `Repeatable` flag.
 * [[images/spirit.png]] Custom particle sprite.
 
+#### env_sprite
+* [[images/spirit.png]] env_sprite can be attached to entity (or an attachment point).
+
 #### func_breakable
 
 * [[images/svencoop.png]] Most of spawnobject values are compatible with those in Sven Co-op.
@@ -92,6 +95,7 @@
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
 * [[images/opfor.png]] info_pitworm_steam_lock
+* [[images/spirit.png]] motion_manager
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
