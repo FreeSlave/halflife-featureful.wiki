@@ -95,14 +95,14 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 * Restores some of its health upon electro-attack.
 * When full on health vortigaunt gains an additional energy upon electrocuting enemies. The energy is used to execute new abilities.
-* [[images/svencoop.png]] Can revive fallen ally alien slaves.
+* [[images/svencoop.png]] Can revive fallen ally alien slaves. Unlike Sven Co-op implementation it does not halve the maximum vortigaunt health. Instead vortigaunt can be revived only once.
 * Can heal injured ally alien slaves.
 * New ability: a coil attack.
 * Vortigaunt's arms are glowing upon charging an electro attack.
 * When a vortigaunt has a free energy, his claws deal more damage (claws are glowing at the time of melee attack).
 * When idle, plays some additional effects like random lightning (a feature cut from Half-Life).
 * New skill value **sk_islave_zap_rate** allows to configure the rate of vortigaunt zap attack.
-* If player is ally, vortigaunt he can charge player's suit armor (requires energy).
+* If player is ally, vortigaunt can charge player's suit armor (requires energy) kinda like in Half-Life 2.
 
 #### Alien grunt (monster_alien_grunt)
 
@@ -132,6 +132,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 * New parameter `Rotor volume` to configure rotor volume.
 * [[images/svencoop.png]] New parameter `Grunt Type` to allow deploying Opposing Force grunts instead of Half-Life ones.
+* New flag `No deploy, just fly` to make osprey not care about grunt deploying and just fly on specified path. Such osprey does not skip path corners with low speed like the default one does to find the deploy point.
 
 #### Opfor human grunt (monster_human_grunt_ally, monster_grunt_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
@@ -167,6 +168,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 #### Male assassin (monster_male_assassin, monster_assassin_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
+* Male assassins with sniperrifles are capable of shooting from a longer range than regular ones. Also upon making a shot the model gets lighten up for a short period of time to help player track the sniper on dark maps.
 
 #### Blackops apache (monster_blkop_apache) [[images/opfor.png]] [[images/svencoop.png]]
 
@@ -175,16 +177,20 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 #### Blackops osprey (monster_blkop_osprey) [[images/opfor.png]] [[images/svencoop.png]]
 
 * New parameter `Rotor volume` to configure rotor volume.
+* New flag `No deploy, just fly` - same as for regular osprey.
 
 ### Race X
 
 #### Pitdrone (monster_pitdrone) [[images/opfor.png]] [[images/svencoop.png]]
 
 * Restores health when eating.
+* Fixed melee attack damage - in Opposing Force primary and secondary melee attack damage was mixed up.
+* When spawning via monstermaker, pitdrone always spawns with spikes loaded. In Opposing Force pitdrones spawned without spikes and unable to reload.
 
 #### Voltigore (monster_alien_voltigore) [[images/opfor.png]] [[images/svencoop.png]]
 
 * Restores health when eating.
+* Does not stop range attack when enemy hides behind a cover to prevent abusing the interruption of long animation.
 
 #### Baby voltigore (monster_alien_babyvoltigore) [[images/opfor.png]] [[images/svencoop.png]]
 
