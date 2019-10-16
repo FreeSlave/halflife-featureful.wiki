@@ -27,6 +27,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
 * New flag `Don't idle talk to player` to disallow idle speaking to the player.
 * New flag `Ignore player pushing` to make monster ignore player's attempts to push them.
+* If monster does not have a question sentence group or it's missing from sentences.txt, the monster will not try to start a conversation with other friend. In Half-Life talkmonsters could start conversations even in the absence of question sentences that led to weird situations when other monster answered to unspoken questions.
 
 ## Monsters by faction
 
