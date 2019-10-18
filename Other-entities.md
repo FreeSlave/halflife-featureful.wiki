@@ -22,6 +22,7 @@
 #### func_door
 
 * [[images/spirit.png]] New parameter `Direct use only` to require a non-occluded view of entity in order to use it.
+* [[images/spirit.png]] New flag `Force Touchable` allows to open named doors by touching.
 * New parameter `Sound radius` to configure door sounds attenuation.
 
 #### func_healthcharger and func_recharge
@@ -42,8 +43,9 @@
 
 * [[images/spirit.png]] New parameter `Custom move sound`.
 * [[images/spirit.png]] New parameter `Custom stop sound`.
-* New parameter `Sound radius` to configure platform sounds attenuation.
 * [[images/spirit.png]] New flag `Origin on paths`.
+* [[images/spirit.png]] New flag `Initially On`.
+* New parameter `Sound radius` to configure platform sounds attenuation.
 
 #### info_player_deathmatch
 
