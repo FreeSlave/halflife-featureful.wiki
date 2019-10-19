@@ -38,14 +38,16 @@
 
 * New parameter `Bullet count` to configure a limited number of bullets for tank.
 * Controllable tanks now can be removed from the map without a risk of crashing the game if tank was removed during the player's usage.
+* [[images/spirit.png]] New flag `Laser spot`.
 
-#### func_train and func_plat
+#### func_train
 
 * [[images/spirit.png]] New parameter `Custom move sound`.
 * [[images/spirit.png]] New parameter `Custom stop sound`.
 * [[images/spirit.png]] New flag `Origin on paths`.
 * [[images/spirit.png]] New flag `Initially On`.
 * New parameter `Sound radius` to configure platform sounds attenuation.
+* Fixed a bug when train did not stop playing its sound when stopped by trigger.
 
 #### info_player_deathmatch
 
@@ -59,6 +61,10 @@
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
 * New flag `Warp at monster center` to play warpaball effects at the body center of spawned monster, not at the origin.
+
+#### momentary_rot_button
+
+* Entity now respects its master value (in Half-Life it did not care).
 
 #### scripted_sentence
 
