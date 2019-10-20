@@ -1,5 +1,9 @@
 ## Changes to Half-Life entities
 
+#### ambient_generic
+
+* [[images/spirit.png]] New parameters `Entity to play from` and `Channel to use for that entity`.
+
 #### env_funnel
 
 * [[images/spirit.png]] `Repeatable` flag.
