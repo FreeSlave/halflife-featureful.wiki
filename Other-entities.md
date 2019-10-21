@@ -22,6 +22,7 @@
 
 * [[images/spirit.png]] New flag `Direct use only` to require a non-occluded view of entity in order to use it.
 * [[images/spirit.png]] New flag `Player Can't Use` to disallow player use (button still can be called via other entities)
+* func_rot_button is no sparking anymore if flag 64 is set. In Half-Life the conflicting flag from func_button was being applied unintentionally.
 
 #### func_door
 
@@ -82,10 +83,19 @@
 * [[images/opfor.png]] New flag `Continuous animation` for smooth transition between animations that are meant to play one after another.
 * New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
 
+#### trigger_multiple, trigger_once
+
+* [[images/spirit.png]] [[images/svencoop.png]] New flag `Everything else` to accept anything else besides players, monsters and pushables as activator on touching.
+* [[images/spirit.png]] New parameter `Triggered only by entity` to filter touchers by targetname or classname.
+
 #### trigger_push
 
 * [[images/svencoop.png]] New flag `No clients`.
 * [[images/svencoop.png]] New flag `No monsters`.
+
+#### trigger_relay
+
+* [[images/svencoop.png]] New flag `Forward activator` flag to pass the original activator when triggering targets.
 
 ## New entities
 
@@ -121,7 +131,7 @@
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
 * [[images/svencoop.png]] trigger_respawn
-* trigger_sound - allows to insert world sound or smell. Some monsters are aware of those.
+* trigger_sound - allows to insert world sound or smell. Some monsters are aware of those. The name for this entity will be probably changed as now it conflicts with another entity from Spirit.
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
 
