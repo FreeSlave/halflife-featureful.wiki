@@ -1,5 +1,11 @@
 ## Changes to Half-Life entities
 
+### Common changes
+
+* [[images/spirit.png]] Reaction of entity to its master's state can be reverted by adding `~` symbol at the start of the referred name.
+
+### Changes to specific entities
+
 #### ambient_generic
 
 * [[images/spirit.png]] New parameters `Entity to play from` and `Channel to use for that entity`.
@@ -10,6 +16,7 @@
 * [[images/spirit.png]] Custom particle sprite.
 
 #### env_sprite
+
 * [[images/spirit.png]] env_sprite can be attached to entity (or an attachment point).
 
 #### func_breakable
@@ -122,6 +129,7 @@
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker
+* [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
 * [[images/opfor.png]] trigger_geneworm_hit
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
