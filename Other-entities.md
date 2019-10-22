@@ -83,12 +83,16 @@
 * New parameter `Required state` to require a certain monster state for saying a sentence.
 * New parameter `Follow action` to make a monster start or stop following upon saying a sentence.
 * More options for `Sound Radius` parameter.
+* New parameter `Target's Activator` allows to set activator to either script itself or the speaking monster when triggering the script target.
+* `Speaker` can be `*locus` for chained scripted sentences.
 
 #### scripted_sequence
 
-* New parameter `Fire on Animation start` for scripted sequence - allows to sync animation start and firing a trigger (useful for retina animations).
+* New parameter `Fire on Animation start` allows to sync animation start and firing a trigger (useful for retina animations).
 * [[images/opfor.png]] New flag `Continuous animation` for smooth transition between animations that are meant to play one after another.
 * New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
+* New parameter `Target's Activator` allows to set activator to either script itself or the possessed monster when triggering a script target at the end of sequence or at the animation start.
+* `Target Monster` can be `*locus` for chained scripted sequences.
 
 #### trigger_multiple, trigger_once
 
