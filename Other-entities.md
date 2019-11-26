@@ -124,6 +124,7 @@
 * env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
 * [[images/opfor.png]] env_spritetrain
 * [[images/spirit.png]] env_shockwave
+* env_soundmark - allows to insert a world sound or smell. Some monsters are aware of those.
 * [[images/spirit.png]] env_state
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
@@ -143,7 +144,6 @@
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
 * [[images/svencoop.png]] trigger_respawn
-* trigger_sound - allows to insert world sound or smell. Some monsters are aware of those. The name for this entity will be probably changed as now it conflicts with another entity from Spirit.
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
 
