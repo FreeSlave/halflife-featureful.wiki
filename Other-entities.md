@@ -72,7 +72,7 @@
 * New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
-* New flag `Warp at monster center` to play warpaball effects at the body center of spawned monster, not at the origin.
+* New parameter `Warp at monster's...` for better control of warpball effects position.
 
 #### momentary_rot_button
 
