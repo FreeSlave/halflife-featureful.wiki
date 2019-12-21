@@ -35,6 +35,7 @@
 
 * [[images/spirit.png]] New parameter `Direct use only` to require a non-occluded view of entity in order to use it.
 * [[images/spirit.png]] New flag `Force Touchable` allows to open named doors by touching.
+* [[images/svencoop.png]] New parameter `Ignore Targetname` allows to open named doors by touching (same as the flag above, but in the parameter form).
 * New parameter `Sound radius` to configure door sounds attenuation.
 
 #### func_healthcharger and func_recharge
