@@ -15,6 +15,10 @@
 * [[images/spirit.png]] `Repeatable` flag.
 * [[images/spirit.png]] Custom particle sprite.
 
+#### env_spark
+
+* [[images/spirit.png]] New flag `Cyclic` for playing spark effect once on triggering.
+
 #### env_sprite
 
 * [[images/spirit.png]] env_sprite can be attached to entity (or an attachment point).
