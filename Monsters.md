@@ -89,6 +89,7 @@ Construction worker in orange suit, using `gus.mdl` model and scientist sentence
 * Shut their eyes when sleeping.
 * Like a bullsquid, seeks for something tasty to eat.
 * Restores health when eating.
+* New flag `Start sleeping` to put houndeyes to sleep at the start without a need for scripted_sequence.
 
 #### Alien slave aka Vortigaunt (monster_alien_slave)
 
