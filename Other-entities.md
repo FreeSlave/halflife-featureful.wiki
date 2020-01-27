@@ -133,6 +133,8 @@
 * [[images/spirit.png]] env_state
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
+* [[images/opfor.png]] info_displacer_earth_target - can be turned on and off.
+* [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
 * [[images/opfor.png]] info_pitworm_steam_lock
 * [[images/spirit.png]] locus_beam
 * [[images/spirit.png]] motion_manager
@@ -152,4 +154,4 @@
 * [[images/svencoop.png]] trigger_respawn
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
-
+* [[images/opfor.png]] trigger_xen_return
