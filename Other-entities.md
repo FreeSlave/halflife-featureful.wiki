@@ -65,6 +65,7 @@
 * [[images/spirit.png]] New flag `Initially On`.
 * New parameter `Sound radius` to configure platform sounds attenuation.
 * Fixed a bug when train did not stop playing its sound when stopped by trigger.
+* [[images/svencoop.png]] New parameter `Obey Trigger Mode` to make train interpret the use-type when triggered.
 
 #### info_player_deathmatch
 
@@ -112,6 +113,11 @@
 #### trigger_relay
 
 * [[images/svencoop.png]] New flag `Forward activator` flag to pass the original activator when triggering targets.
+
+#### trigger_teleport
+
+* [[images/svencoop.png]] New parameter `Start Inactive` to make teleport inactive until it's triggered by name.
+* [[images/svencoop.png]] New flags `Keep angles` and `Keep velocity` to keep player's angles and velocity upong teleporting.
 
 ## New entities
 
