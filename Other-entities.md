@@ -66,6 +66,7 @@
 * New parameter `Sound radius` to configure platform sounds attenuation.
 * Fixed a bug when train did not stop playing its sound when stopped by trigger.
 * [[images/svencoop.png]] New parameter `Obey Trigger Mode` to make train interpret the use-type when triggered.
+* Move sound pitch can be configured.
 
 #### info_player_deathmatch
 
