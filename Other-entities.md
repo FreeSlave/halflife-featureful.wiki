@@ -17,7 +17,7 @@
 
 #### env_funnel
 
-* [[images/spirit.png]] `Repeatable` flag.
+* [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
 * [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
 
 #### env_spark
