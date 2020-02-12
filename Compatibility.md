@@ -17,7 +17,7 @@ Blue Shift is fully playable. However if you want to run Blue Shift maps in your
 
 ### [[images/spirit.png]] Spirit of Half-Life
 
-The full compatibility is not planned. However some changes from spirit 1.2 were included. So far the state of compatibility looks like this: 
+The full compatibility is not planned. We mainly aim at support of Spirit 1.2, but some minor features from later versions are included. So far the state of compatibility looks like this:
 
 * Move-with is **NOT** implemented (it's being worked on though)
 * Locus system is implemented and some entities support it (check fgd).
