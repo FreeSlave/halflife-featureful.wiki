@@ -10,10 +10,15 @@
 
 * [[images/spirit.png]] New parameters `Entity to play from` and `Channel to use for that entity`.
 
+#### env_beverage
+
+* [[images/svencoop.png]] `Health for pickup` parameter.
+* [[images/svencoop.png]] Customizable can model.
+
 #### env_funnel
 
 * [[images/spirit.png]] `Repeatable` flag.
-* [[images/spirit.png]] Custom particle sprite.
+* [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
 
 #### env_spark
 
@@ -80,6 +85,7 @@
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
 * New parameter `Warp at monster's...` for better control of warpball effects position.
+* [[images/spirit.png]] New parameter `Position to place monster at` for a dynamic monster spawn position.
 
 #### momentary_rot_button
 
