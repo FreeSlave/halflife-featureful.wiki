@@ -36,3 +36,23 @@ Sven Co-op 3.0 features that are missing:
 * Model replacements for weapons.
 * Support for map-specific skill configs.
 * weapon_uzi_akimbo and weapon_minigun.
+
+### Conflicts
+
+Some spawnflags from Spirit and Sven Co-op have the same value, but different meaning, thus can't be supported both at the same time.
+
+|Entity|Flag value|[[images/spirit.png]] Flag in Spirit|[[images/svencoop.png]] Flag in Sven Co-op|Our implementation|
+|------|----------|--------------|------------------|------------------|
+|**func_pushable**|512|`Can't pull`|`Explosives only`|[[images/svencoop.png]] `Explosives only`|
+
+There's a difference in default behavior of some entities.
+
+|Entity|[[images/spirit.png]] Behavior in Spirit|[[images/svencoop.png]] Behavior in Sven Co-op|Our implementation|
+|------|------------------|----------------------|------------------|
+|**trigger_relay**|Forwards its activator to the target|Sends itself as activator, but has a flag to keep its activator|[[images/svencoop.png]] Same as in Sven Co-op|
+
+Entity parameters that have the same meaning but different internal names.
+
+|Entity|Parameter|[[images/spirit.png]] Name in Spirit|[[images/svencoop.png]] Name in Sven Co-op|Our implementation|
+|------|---------|------------------|----------------------|------------------|
+|**env_funnel**|Custom sprite|`netname`|`sprite`|[[images/spirit.png]] [[images/svencoop.png]] Both are supported|
