@@ -11,6 +11,7 @@ This page describes new implemented monsters and new features of original monste
 * New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
 * Repel spawners (human grunts and male assassins when they come down with a rope) have options to configure the spawned monster similar to monstermaker.
 * New parameter `Custom Sound Mask` to configure what sounds monster regards.
+* `impulse 103` (Report AI state) is much more informative now.
 
 ## Following monsters features
 
@@ -111,6 +112,12 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * Restores health when eating.
 
 #### Baby gargantua (monster_babygarg) [[images/svencoop.png]]
+
+#### Big Momma aka Gonarch (monster_bigmomma)
+
+* [[images/svencoop.png]] `No Babycrabs` flag to disable babycrabs spawn.
+* `Monsterclip Babycrabs` flag to apply `Monsterclip` flag to children.
+* Fixed a bug when dead Big Momma could produce pain sounds when her corpse is hit. 
 
 #### Zombified security guard (monster_zombie_barney) [[images/opfor.png]] [[images/svencoop.png]]
 
