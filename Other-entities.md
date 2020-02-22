@@ -126,6 +126,11 @@
 * [[images/svencoop.png]] New parameter `Start Inactive` to make teleport inactive until it's triggered by name.
 * [[images/svencoop.png]] New flags `Keep angles` and `Keep velocity` to keep player's angles and velocity upong teleporting.
 
+#### xen_spore, xen_plantlight, xen_hair, xen_tree
+
+* [[images/svencoop.png]] New flag `Drop to Floor`.
+* [[images/svencoop.png]] New flag `Non Solid`.
+
 ## New entities
 
 * [[images/spirit.png]] calc_position
