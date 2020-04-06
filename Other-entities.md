@@ -27,6 +27,7 @@
 #### env_sprite
 
 * [[images/spirit.png]] env_sprite can be attached to entity (or an attachment point).
+* [[images/svencoop.png]] `Once + Remove` flag to remove sprite after playing it once.
 
 #### func_breakable
 
