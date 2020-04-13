@@ -83,6 +83,7 @@
 
 * Flag `Start ON` is working now (was bugged in Half-Life).
 * [[images/svencoop.png]] New flag `Cyclic backlog` for keeping track of the number of monsters who could not be spawned at the time of monstermaker's calling in order to spawn them later.
+* [[images/svencoop.png]] New flag `Auto size BBox` for a more precise calculation of free area when checking if monster fits the area.
 * New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
