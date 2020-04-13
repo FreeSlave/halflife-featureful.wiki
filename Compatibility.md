@@ -19,7 +19,7 @@ Blue Shift is fully playable. However if you want to run Blue Shift maps in your
 
 The full compatibility is not planned. We mainly aim at support of Spirit 1.2, but some minor features from later versions are included. So far the state of compatibility looks like this:
 
-* Move-with is **NOT** implemented (it's being worked on though)
+* Move-with is **NOT** implemented (it's being worked on though). You still can use motion_manager.
 * Locus system is implemented and some entities support it (check fgd).
 * Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
 
@@ -27,7 +27,7 @@ The full compatibility is not planned. We mainly aim at support of Spirit 1.2, b
 
 This SDK implements a decent layer of compatibility with Sven Co-op 3.0, specifically:
 
-* Most (but not all) of [entities](Other-entities) are implemented, including [monsters](Monsters) and [weapons](Weapons).
+* Most (but not all) of [entities](Other-entities) are implemented, including [monsters](Monsters) and [weapons](Weapons). Many flags and parameters are implemented too (including those from more recent versions of SC).
 * Some [cvars](Cvars) are added.
 * Reading map .cfg files is implemented, but some things must be adjusted for Sven Co-op.
 
