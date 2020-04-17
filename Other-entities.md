@@ -136,6 +136,7 @@
 
 ## New entities
 
+* ambient_random - like ambient_generic, but plays a random sound from the set.
 * [[images/spirit.png]] calc_position
 * [[images/spirit.png]] calc_ratio
 * [[images/spirit.png]] calc_subvelocity
@@ -166,6 +167,7 @@
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
 * [[images/opfor.png]] trigger_geneworm_hit
+* [[images/svencoop.png]] trigger_hurt_remote
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
@@ -173,6 +175,7 @@
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
 * [[images/svencoop.png]] trigger_respawn
+* [[images/spirit.png]] trigger_sound
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
 * [[images/opfor.png]] trigger_xen_return
