@@ -166,6 +166,7 @@
 * [[images/svencoop.png]] squadmaker
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
+* [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
 * [[images/opfor.png]] trigger_geneworm_hit
 * [[images/svencoop.png]] trigger_hurt_remote
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
