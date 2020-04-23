@@ -20,6 +20,10 @@
 * [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
 * [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
 
+### env_shooter
+
+* New flag `Don't wait till land`, so the spawned gibs may start fading out before landing.
+
 #### env_spark
 
 * [[images/spirit.png]] New flag `Cyclic` for playing spark effect once on triggering.
@@ -88,7 +92,8 @@
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
 * New parameter `Warp at monster's...` for better control of warpball effects position.
-* [[images/spirit.png]] New parameter `Position to place monster at` for a dynamic monster spawn position.
+* New parameter `Position to place monster at` for a dynamic monster spawn position.
+* New flag `Align to player` to make the spawned monster align towards the player.
 
 #### momentary_rot_button
 
