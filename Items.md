@@ -39,3 +39,13 @@
 * [[images/opfor.png]] [[images/svencoop.png]] ammo_556
 * [[images/opfor.png]] [[images/svencoop.png]] ammo_762
 * [[images/opfor.png]] [[images/svencoop.png]] ammo_spore
+
+## Randomizing items
+
+Set of entities used to spawn a random item, weapon or ammo:
+
+* item_random - spawns a random item and removes itself. Configuring probablities for each item_random is a tedious work, so it's better to use info_item_random in combination with item_random_proxy to avoid repeating yourself.
+* info_item_random - acts as a template for item_random_proxy.
+* item_random_proxy - spawns random item using the list from specified info_item_random.
+
+`func_breakable`s support `info_item_random` too.
