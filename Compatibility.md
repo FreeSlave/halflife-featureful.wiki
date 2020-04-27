@@ -17,11 +17,16 @@ Blue Shift is fully playable. However if you want to run Blue Shift maps in your
 
 ### [[images/spirit.png]] Spirit of Half-Life
 
-The full compatibility is not planned. We mainly aim at support of Spirit 1.2, but some minor features from later versions are included. So far the state of compatibility looks like this:
+The full compatibility is not planned. We mainly aim at support of Spirit 1.2, but some minor features from later versions are included. So far the sdk includes following Spirit features:
 
-* Move-with is **NOT** implemented (it's being worked on though). You still can use motion_manager.
 * Locus system is implemented and some entities support it (check fgd).
-* Some entities and parameters are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
+* Some Spirit entities, parameters and flags are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
+
+Things that are **NOT** yet imlemented:
+
+* Move-with is missing (it's being worked on though, but probably will be left on the separate branch). You still can use motion_manager.
+* Aurora particle system is not implemented (you're free to contribute!).
+* In Spirit almost any entity had a state and could be a master entity for something else. We still stick to only multisource and env_state having a master capability. This is subject to change in future.
 
 ### [[images/svencoop.png]] Sven Co-op
 
