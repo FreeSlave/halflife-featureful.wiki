@@ -22,6 +22,7 @@
 ### Weapon box (weaponbox)
 
 * Weaponbox dropped by a player has a model of contained weapon.
+* Weaponbox has a 'Target' parameter to fire a target when picked up.
 
 ## New items
 
