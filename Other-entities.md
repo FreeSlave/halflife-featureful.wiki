@@ -52,6 +52,8 @@
 * [[images/svencoop.png]] New parameter `Ignore Targetname` allows to open named doors by touching (same as the flag above, but in the parameter form).
 * [[images/svencoop.png]] Custom Move and Stop Sounds.
 * New parameter `Sound radius` to configure door sounds attenuation.
+* [[images/svencoop.png]] New parameters `Fire On Open Start`, `Fire On Close Start`, `Fire On Open End` and `Fire On Close End` and corresponding parameters to denote trigger states.
+* [[images/svencoop.png]] New parameter `Obey Trigger Mode` to make doors interpret the use-type when triggered.
 
 #### func_healthcharger and func_recharge
 
