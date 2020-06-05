@@ -165,6 +165,8 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 ### Items cvars
 
 * sk_soda - amount of health recovered by soda can. In Half-Life it's hardcoded as 1 for all difficulties.
+* sk_flashlight_drain_time - time in seconds for flashlight to fully drain its battery. By default it's 120 seconds (like in Half-Life).
+* sk_flashlight_charge_time - time in seconds for flashlight to fully recharge. By default its' 20 (like in Half-Life).
 
 ## Experimental cvars
 
