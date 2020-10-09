@@ -72,6 +72,10 @@
 * Controllable tanks now can be removed from the map without a risk of crashing the game if tank was removed during the player's usage.
 * [[images/spirit.png]] New flag `Laser spot`.
 
+#### func_tracktrain
+
+* [[images/svencoop.png]] Custom move, start and brake sounds.
+
 #### func_train
 
 * [[images/spirit.png]] New parameter `Custom move sound`.
