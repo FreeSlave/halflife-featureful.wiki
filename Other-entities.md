@@ -102,6 +102,7 @@
 * New parameter `Warp at monster's...` for better control of warpball effects position.
 * New parameter `Position to place monster at` for a dynamic monster spawn position.
 * New flag `Align to player` to make the spawned monster align towards the player.
+* Dead monsters no longer block the spawn point (this needs more testing).
 
 #### momentary_rot_button
 
