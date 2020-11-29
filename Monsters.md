@@ -6,6 +6,7 @@ This page describes new implemented monsters and new features of original monste
 * [[images/svencoop.png]] Customizable hull size.
 * [[images/svencoop.png]] New parameter `Is Player Ally` inverts monster relationship with player.
 * [[images/svencoop.png]] New parameter `In-game name` to set a custom display name.
+* [[images/svencoop.png]] New parameter `Monster Roaming` to make monsters free roam on nodes.
 * [[images/spirit.png]] New flag `Don't Drop Gun` to disable weapon and item dropping upon death (applicable to monsters who drop a gun).
 * New flag `Non-solid corpse` that makes monster's model non-solid upon dying (useful if you want to prevent blocking doors or pushables by dead bodies).
 * New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
