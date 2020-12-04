@@ -1,0 +1,43 @@
+This is the list of features that would be nice to have in our codebase. You are welcome to do a PR!
+
+## Monsters
+
+* [[images/svencoop.png]] monster_kingpin
+* [[images/svencoop.png]] monster_stukabat
+* [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
+* [[images/decay.png]] monster_alienflyer
+* Alien grunts without hornetgun (melee only)
+* monster_archer (probably should shoot spikes like pitdrone or some kinds of bolts)
+* monster_panthereye (should decide on its behavior)
+* The ability for blackops assassins to throw flash grenades
+
+## Weapons
+
+* [[images/svencoop.png]] weapon_minigun
+* [[images/svencoop.png]] weapon_uziakimbo
+* [[images/tfc.png]] Single barrel shotgun
+* [[images/tfc.png]] weapon_flamethrower
+* [[images/tfc.png]] weapon_grenadelauncher
+* [[images/tfc.png]] weapon_nailgun
+* [[images/tfc.png]] weapon_railgun
+* [[images/decay.png]] Vortigaunt hands
+* [[images/cstrike.png]] flash grenade - should also make monsters temporarily blind
+* [[images/svencoop.png]] Secondary attack for shock roach
+* Predictable laser spot for rpg and desert eagle (for multiplayer)
+
+## Other entities
+
+* [[images/spirit.png]] env_beamtrail
+* [[images/spirit.png]] env_dlight
+* [[images/spirit.png]] env_elight
+* [[images/spirit.png]] env_rain
+* [[images/cstrike.png]] env_smoker
+* [[images/tfc.png]] nail grenade
+* [[images/tfc.png]] MIRV grenade
+* [[images/tfc.png]] Dispenser
+* [[images/tfc.png]] Sentry Gun (3 different levels)
+
+## Other features
+
+* [[images/svencoop.png]] Ability for player to repair ally turrets with a pipe wrench
+* [[images/svencoop.png]] Breakable doors
