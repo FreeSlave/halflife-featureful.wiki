@@ -172,8 +172,9 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 These should be used with care as they change some fundamental behavior.
 
-* `use_through_walls` cvar to enable/disable using things through walls without the need for setting 'Direct Only' flag for entites (probably will be made into compile-time feature).
+* `use_through_walls` cvar to enable/disable using things through walls without the need for setting 'Direct Only' flag for entites (probably will be made into compile-time feature). Currently broken with some triggers, e.g. **func_tankcontrols**.
 * `use_to_take` cvar to make the player 'use' items and weapons in order to obtain them.
 * `tridepth` cvar for controlling the depth of path triangulations (by default 1, like in Half-Life. Maximum is 3).
 * `npc_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
+* `npc_forget_enemy_time` makes monsters forget about their enemy if the monster does not observe its enemy for the specified amount of time (in seconds). Setting this cvar to 0 means no such behavior. 
 * `grenade_jump` allows to disable changing the vertical velocity of player when hit by explosives.
