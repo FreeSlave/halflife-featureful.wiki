@@ -41,3 +41,5 @@ This is the list of features that would be nice to have in our codebase. You are
 
 * [[images/svencoop.png]] Ability for player to repair ally turrets with a pipe wrench
 * [[images/svencoop.png]] Breakable doors
+* [[images/spirit.png]] Particle system from Spirit.
+* The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
