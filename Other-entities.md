@@ -178,6 +178,7 @@
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker
+* [[images/svencoop.png]] trigger_change_class
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
 * [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
