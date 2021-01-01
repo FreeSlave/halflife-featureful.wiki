@@ -1,5 +1,10 @@
 This page describes new implemented monsters and new features of original monsters (comparing to Half-Life). If some original Half-Life monster is not listed that means it does not have any behavioral changes or new features outside of common ones.
 
+## Common behavior changes
+
+* After battle, in alert state, monsters try to freeroam and investigate danger sounds.
+* Monsters tend to forget enemies after some period of time if `npc_forget_enemy_time` is set.
+
 ## New common features
 
 * [[images/spirit.png]] [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
@@ -50,6 +55,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * Healing now plays a medshot sound.
 * New flag `Don't stop following` used to prevent a scientist from stopping following a player if he could not find a path to the player at some point.
 * New skill value **sk_scientist_heal_time** allows to configure a delay before scientist can heal again.
+* Now just run away from enemy if can't cover from enemy.
 
 #### Sitting scientist (monster_sitting_scientist)
 
@@ -59,6 +65,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 
 * New parameter 'Gun state' allowing to spawn a security guard with gun drawn.
 * Checks for friendly fire when shooting.
+* Now use alert sentences (BA_ATTACK) when encountering enemy.
 
 #### Cleansuit scientist (monster_cleansuit_scientist) [[images/opfor.png]] [[images/svencoop.png]]
 
@@ -82,6 +89,7 @@ Construction worker in orange suit, using `gus.mdl` model and scientist sentence
 
 #### Bullsquid (monster_bullchicken)
 
+* Spit projectile precision depends on difficulty level.
 * Can spit an alternative projectile - the slow poisonous ball. This feature can be disabled in compile-time.
 * Restores health when eating.
 
