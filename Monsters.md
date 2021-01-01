@@ -4,6 +4,7 @@ This page describes new implemented monsters and new features of original monste
 
 * After battle, in alert state, monsters try to freeroam and investigate danger sounds.
 * Monsters tend to forget enemies after some period of time if `npc_forget_enemy_time` is set.
+* When look for cover from danger, monsters will try to run away if could not find a cover.
 
 ## New common features
 
@@ -17,6 +18,7 @@ This page describes new implemented monsters and new features of original monste
 * New parameter `Trigger Alternative Condition`. Additional condition to fire a Trigger Target.
 * Repel spawners (human grunts and male assassins when they come down with a rope) have options to configure the spawned monster similar to monstermaker.
 * New parameter `Custom Sound Mask` to configure what sounds monster regards.
+* Monsters can correctly patrol on path_corners now (the feature was unfinished in Half-Life) and use wait times specified in path_corners.
 * `impulse 103` (Report AI state) is much more informative now.
 
 ## Following monsters features
