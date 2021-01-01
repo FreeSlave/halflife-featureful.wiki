@@ -1,6 +1,6 @@
 This page describes a various HUD features that can be enabled in compile-time.
 
-### [[images/opfor.png]] Night vision
+### [[images/opfor.png]] [[images/cstrike.png]] Night vision
 
 Night vision goggles can be enabled instead of standard flashlight. Comes in 2 variants:
 
