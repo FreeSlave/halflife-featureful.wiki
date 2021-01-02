@@ -108,6 +108,10 @@
 
 * Entity now respects its master value (in Half-Life it did not care).
 
+#### multi_manager
+
+* [[images/svencoop.png]] Configuring use-types using delay value suffixes: `#0` for Off, `#1` for On, `#2` for Kill.
+
 #### scripted_sentence
 
 * New parameter `Required state` to require a certain monster state for saying a sentence.
