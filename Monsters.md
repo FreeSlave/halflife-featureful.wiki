@@ -153,6 +153,8 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * New parameter `Rotor volume` to configure rotor volume.
 * [[images/svencoop.png]] New parameter `Grunt Type` to allow deploying Opposing Force grunts instead of Half-Life ones.
 * New flag `No deploy, just fly` to make osprey not care about grunt deploying and just fly on specified path. Such osprey does not skip path corners with low speed like the default one does to find the deploy point.
+* `Number of grunts` parameter to override the maximum number of grunts deployed at once.
+* `Sound attenuation` parameter to configure rotor sound radius.
 
 #### Opfor human grunt (monster_human_grunt_ally, monster_grunt_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
