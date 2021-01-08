@@ -70,6 +70,14 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 * [[images/svencoop.png]] sk_hwgrunt_health
 
+#### Osprey
+
+* [[images/svencoop.png]] sk_osprey
+
+#### Blackops Osprey
+
+* [[images/svencoop.png]] sk_blkopsosprey
+
 #### Male assassin
 
 * [[images/opfor.png]] sk_massassin_health
@@ -102,6 +110,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 * [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_health
 * [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_dmg_punch
 * [[images/opfor.png]] [[images/svencoop.png]] sk_voltigore_dmg_beam
+* [[images/svencoop.png]] sk_voltigore_dmg_explode cvar
 
 #### Baby voltigore
 
