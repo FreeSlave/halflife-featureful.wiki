@@ -20,7 +20,7 @@
 * [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
 * [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
 
-### env_shooter
+#### env_shooter
 
 * New flag `Don't wait till land`, so the spawned gibs may start fading out before landing.
 
@@ -119,6 +119,7 @@
 * More options for `Sound Radius` parameter.
 * New parameter `Target's Activator` allows to set activator to either script itself or the speaking monster when triggering the script target.
 * `Speaker` can be `*locus` for chained scripted sentences.
+* `Require listener` flag to make sentence playable only if listener is present.
 
 #### scripted_sequence
 
@@ -185,6 +186,7 @@
 * [[images/svencoop.png]] trigger_change_class
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
+* trigger_configure_monster - configure monster's parameters during the game.
 * [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
 * [[images/opfor.png]] trigger_geneworm_hit
 * [[images/svencoop.png]] trigger_hurt_remote
