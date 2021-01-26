@@ -128,6 +128,8 @@
 * New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
 * New parameter `Target's Activator` allows to set activator to either script itself or the possessed monster when triggering a script target at the end of sequence or at the animation start.
 * `Target Monster` can be `*locus` for chained scripted sequences.
+* [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
+* [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
 
 #### trigger_multiple, trigger_once
 
