@@ -130,6 +130,7 @@
 * `Target Monster` can be `*locus` for chained scripted sequences.
 * [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
 * [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
+* New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
 
 #### trigger_multiple, trigger_once
 
