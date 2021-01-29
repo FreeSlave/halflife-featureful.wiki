@@ -170,6 +170,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 * [[images/opfor.png]] [[images/svencoop.png]] sk_plr_spore
 * [[images/opfor.png]] [[images/svencoop.png]] sk_plr_displacer_other
 * [[images/opfor.png]] [[images/svencoop.png]] sk_plr_displacer_radius
+* [[images/svencoop.png]] sk_mortar - damage of `op4mortar` and `func_mortar_field` shells
 
 ### Items cvars
 
