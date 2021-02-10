@@ -187,4 +187,5 @@ These should be used with care as they change some fundamental behavior.
 * `tridepth` cvar for controlling the depth of path triangulations (by default 1, like in Half-Life. Maximum is 3).
 * `npc_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
 * `npc_forget_enemy_time` makes monsters forget about their enemy if the monster does not observe its enemy for the specified amount of time (in seconds). Setting this cvar to 0 means no such behavior. 
+* `npc_active_after_combat` makes monsters wonder around a little after combat.
 * `grenade_jump` allows to disable changing the vertical velocity of player when hit by explosives.
