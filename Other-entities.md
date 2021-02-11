@@ -132,6 +132,10 @@
 * [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
 * New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
 
+#### trigger_camera
+
+* The camera view is getting restored on save/restore.
+
 #### trigger_multiple, trigger_once
 
 * [[images/spirit.png]] [[images/svencoop.png]] New flag `Everything else` to accept anything else besides players, monsters and pushables as activator on touching.
