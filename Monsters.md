@@ -2,7 +2,7 @@ This page describes new implemented monsters and new features of original monste
 
 ## Common behavior changes
 
-* After battle, in alert state, monsters try to freeroam and investigate danger sounds.
+* After battle, in alert state, monsters try to freeroam and investigate danger sounds if `npc_active_after_combat` is set.
 * Monsters tend to forget enemies after some period of time if `npc_forget_enemy_time` is set.
 * When look for cover from danger, monsters will try to run away if could not find a cover.
 
