@@ -6,11 +6,11 @@ Most of the new features can be enabled or disabled. Go to [mod_features.h](http
 
 Note that some entities and features may require additional files to be included in your mod distribution. These can be models, sounds, sprites, etc.
 
-In case you enable new monsters or weapons don't forget to add their skill values to skill.cfg. Talking monsters will also require changes in sentences.txt.
+In case you enable new monsters or weapons don't forget to add their skill values to skill.cfg. Talking monsters will also require changes in sentences.txt. Weapons require events .sc files.
 
 ## Features from mods and addons
 
-Throughout this wiki we use the following icons to mark if entity, flag, parameter, cvar or some other feature is part of compatibility layer with some mod or addon. Note that the presence of marker does not guarantee the full compatibility in terms of entity or cvar behavior yet it means that the marked feature works (almost) the same way.
+Throughout this wiki we use the following icons to mark if the entity, flag, parameter, cvar or some other feature is a part of compatibility layer with some mod or addon. Note that the presence of the marker does not guarantee the full compatibility in terms of entity or cvar behavior, yet it means that the marked feature works (almost) the same way.
 
 * [[images/opfor.png]] - *Opposing Force* entity, parameter or cvar.
 * [[images/bshift.png]] - *Blue Shift* compatible entity.
