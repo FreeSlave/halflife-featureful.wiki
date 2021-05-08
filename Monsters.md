@@ -25,6 +25,7 @@ This page describes new implemented monsters and new features of original monste
 
 * [[images/svencoop.png]] Many monsters who are by default player's enemies can be used to follow a player when set to be a player ally (similar to scientists and security guards in Half-Life).
 * [[images/spirit.png]] Ally monsters can be 'locked' by master, so they decline following even if they are not pre-disaster.
+* [[images/opfor.png]] Soldiers following the player will attack player's attacker.
 
 ## New talkmonster features
 
