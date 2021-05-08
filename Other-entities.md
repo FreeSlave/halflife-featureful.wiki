@@ -38,6 +38,7 @@
 * [[images/svencoop.png]] Most of spawnobject values are compatible with those in Sven Co-op.
 * [[images/svencoop.png]] New flag `Explosive Only` to make the breakable resistant to any non-explosive damage.
 * New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
+* `Relative to attack` option is now working as intended (was buggy in Half-Life).
 
 #### func_button, func_rot_button
 
