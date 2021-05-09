@@ -21,13 +21,18 @@ This page describes new implemented monsters and new features of original monste
 * Monsters can correctly patrol on path_corners now (the feature was unfinished in Half-Life) and use wait times specified in path_corners.
 * `impulse 103` (Report AI state) is much more informative now.
 
+## Squad monsters features
+
+* [[images/opfor.png]] When squad member dies while not being in combat others go into the hunt state searching the area for the attacker.
+* When squad leader dies the new one is selected to prevent squad dissolving upon leader's death.
+
 ## Following monsters features
 
 * [[images/svencoop.png]] Many monsters who are by default player's enemies can be used to follow a player when set to be a player ally (similar to scientists and security guards in Half-Life).
 * [[images/spirit.png]] Ally monsters can be 'locked' by master, so they decline following even if they are not pre-disaster.
-* [[images/opfor.png]] Soldiers following the player will attack player's attacker.
+* [[images/opfor.png]] Opposing Force soldiers following the player will attack player's attacker.
 
-## New talkmonster features
+## Talkmonster features
 
 Talkmonsters are monsters who talk to each other and a player and can follow the player upon using. This includes allies from Half-Life and Opposing Force.
 
