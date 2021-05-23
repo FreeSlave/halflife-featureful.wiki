@@ -54,7 +54,7 @@ There's a difference in default behavior of some entities.
 
 |Entity|[[images/spirit.png]] Behavior in Spirit|[[images/svencoop.png]] Behavior in Sven Co-op|Our implementation|
 |------|------------------|----------------------|------------------|
-|**trigger_relay**|Forwards its activator to the target|Sends itself as activator, but has a flag to keep its activator|[[images/svencoop.png]] Same as in Sven Co-op|
+|**trigger_relay**|Forwards its activator to the target|Sends itself as activator, but has a flag to forward its activator|[[images/svencoop.png]] Same as in Sven Co-op|
 
 ### Duplication
 
@@ -62,7 +62,7 @@ Some features exist in Spirit of Half-Life and Sven Co-op, but they are implemen
 
 |Entity|Feature|[[images/spirit.png]] Spirit implemenetation|[[images/svencoop.png]] Sven Co-op implemenetation|
 |------|-------|--------------------------------------------|------------------------------------------------|
-|func_door|Configuring door to behave like if it didn't have a name|`Force Touchable` flag|`Ignore Targetname` parameter|
+|**func_door**|Configuring door to behave like if it didn't have a name|`Force Touchable` flag|`Ignore Targetname` parameter|
 
 
 Entity parameters that have the same meaning but different internal names (we support both):
