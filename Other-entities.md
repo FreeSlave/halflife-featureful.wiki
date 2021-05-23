@@ -209,3 +209,7 @@
 * [[images/spirit.png]] trigger_startpatrol
 * trigger_timer - continuously fire the same target over random delays.
 * [[images/opfor.png]] trigger_xen_return
+
+## Note about ropes
+
+Opposing Force ropes use many entities and this may cause bugs with attachments on the certain maps. If you want to avoid this you can increase the number of bits for `skin` field of `entity_state_t` in the delta.lst (just copy it from Half-Life to your mod directory and modify), from 9 to 12.
