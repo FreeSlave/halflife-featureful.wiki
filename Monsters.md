@@ -63,7 +63,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * Healing now plays a medshot sound.
 * New flag `Don't stop following` used to prevent a scientist from stopping following a player if he could not find a path to the player at some point.
 * New skill value **sk_scientist_heal_time** allows to configure a delay before scientist can heal again.
-* Now just run away from enemy if can't cover from enemy.
+* Now just runs away from enemy if can't cover from enemy.
 
 #### Sitting scientist (monster_sitting_scientist)
 
@@ -113,13 +113,13 @@ Construction worker in orange suit, using `gus.mdl` model and scientist sentence
 
 Alien slaves got many new features. All of them can be disabled at compile-time.
 
-* Restores some of its health upon electro-attack.
+* Restores some bits of its health upon damaging targets with electro-attack.
 * When full on health vortigaunt gains an additional energy upon electrocuting enemies. The energy is used to execute new abilities.
-* [[images/svencoop.png]] Can revive fallen ally alien slaves. Unlike Sven Co-op implementation it does not halve the maximum vortigaunt health. Instead vortigaunt can be revived only once.
-* Can heal injured ally alien slaves.
+* [[images/svencoop.png]] Can revive fallen ally alien slaves using an excess energy. Unlike Sven Co-op implementation it does not halve the maximum vortigaunt health. Instead vortigaunt can be revived only once.
+* Can heal injured ally alien slaves spending an excess energy.
 * New ability: a coil attack.
 * Vortigaunt's arms are glowing upon charging an electro attack.
-* When a vortigaunt has a free energy, his claws deal more damage (claws are glowing at the time of melee attack).
+* When a vortigaunt has an excess energy, his claws deal more damage (claws are glowing at the time of melee attack).
 * When idle, plays some additional effects like random lightning (a feature cut from Half-Life).
 * New skill value **sk_islave_zap_rate** allows to configure the rate of vortigaunt zap attack.
 * If player is ally, vortigaunt can charge player's suit armor (requires energy) kinda like in Half-Life 2.
@@ -129,6 +129,8 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 * Restores health when eating.
 
 #### Baby gargantua (monster_babygarg) [[images/svencoop.png]]
+
+A smaller version of Gargantua monster.
 
 #### Big Momma aka Gonarch (monster_bigmomma)
 
@@ -148,7 +150,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Human grunt (monster_human_grunt, monster_grunt_repel)
 
-* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
+* When human grunt checks for friendly fire he takes into account all allies, not only those who are in the same squad as him.
 
 #### Apache helicopter (monster_apache)
 
@@ -164,7 +166,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Opfor human grunt (monster_human_grunt_ally, monster_grunt_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
-* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
+* When human grunt checks for friendly fire he takes into account all allies, not only those who are in the same squad as him.
 
 #### Engineer (monster_human_torch_ally, monster_torch_ally_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
@@ -195,7 +197,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 
 #### Male assassin (monster_male_assassin, monster_assassin_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
-* When checks for friendly fire takes into account all allies, not only those who are in the same squad as him.
+* When assassin checks for friendly fire he takes into account all allies, not only those who are in the same squad as him.
 * Male assassins with sniperrifles are capable of shooting from a longer range than regular ones. Also upon making a shot the model gets lighten up for a short period of time to help player track the sniper on dark maps.
 
 #### Blackops apache (monster_blkop_apache) [[images/opfor.png]] [[images/svencoop.png]]
