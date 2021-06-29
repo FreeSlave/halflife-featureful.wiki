@@ -13,11 +13,11 @@ In case you enable new monsters or weapons don't forget to add their skill value
 Throughout this wiki we use the following icons to mark if the entity, flag, parameter, cvar or some other feature is a part of compatibility layer with some mod or addon. Note that the presence of the marker does not guarantee the full compatibility in terms of entity or cvar behavior, yet it means that the marked feature works (almost) the same way.
 
 * [[images/opfor.png]] - *Opposing Force* entity, parameter or cvar.
-* [[images/bshift.png]] - *Blue Shift* compatible entity.
+* [[images/bshift.png]] - *Blue Shift* compatible entity or flag.
 * [[images/decay.png]] - Entities from *Decay* and PS2 version of Half-Life.
 * [[images/svencoop.png]] - *Sven Co-op* compatible (or implemented in similar fashion) entity, parameter, cvar or feature.
 * [[images/spirit.png]] - *Spirit of Half-Life* compatible flag, parameter or entity.
 
 ## Important note
 
-This hlsdk version is **VGUI-less**, i.e. it does not require linking to vgui library and does not provide vgui viewports and and panels. This is because this repo is based on https://github.com/FWGS/hlsdk-xash3d which is VGUI-less. If you want to bring back VGUI support, contribute to the original repo and changes will be merged into this one.
+This hlsdk version is **VGUI-less**, i.e. it does not require linking to vgui library and does not provide vgui viewports and panels. This is because this repo is based on https://github.com/FWGS/hlsdk-xash3d which is VGUI-less. If you want to bring back VGUI support, contribute to the original repo and changes will be merged into this one.
