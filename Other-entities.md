@@ -132,6 +132,8 @@
 * [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
 * [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
 * New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
+* New parameter `Required follower state` - depending on this the script will start only when the target monster starts or stops following the player.
+* New flag `Try once`. By default once triggered the script will continue to search for the target monster if it could not find one instantly. This flag prevents such behavior making `scripted_sequence` do the search only once per firing. If it could not find the appropriate monster, nothing happens.
 
 #### trigger_camera
 
