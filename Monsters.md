@@ -259,6 +259,6 @@ Self-explanatory list of new entities:
 
 * [[images/bshift.png]] New flag `Head controller` to allow turnable head.
 
-#### Generic dead monster (monster_generic_dead)
+#### Generic dead monster (monster_generic_dead) [[images/spirit.png]]
 
 Generic dead monster with custom model and configurable pose
