@@ -39,6 +39,7 @@
 * [[images/svencoop.png]] New flag `Explosive Only` to make the breakable resistant to any non-explosive damage.
 * New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
 * `Relative to attack` option is now working as intended (was buggy in Half-Life).
+* `Not solid` flag to make breakable non-solid (can be destroyed only with trigger).
 
 #### func_button, func_rot_button
 
@@ -203,6 +204,7 @@
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
+* trigger_player_teleport - teleport player from its current position to destination point
 * [[images/svencoop.png]] trigger_random
 * [[images/svencoop.png]] trigger_random_time
 * [[images/svencoop.png]] trigger_random_unique
