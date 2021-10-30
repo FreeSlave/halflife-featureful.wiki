@@ -24,7 +24,7 @@ The full compatibility is not planned. We mainly aim at support of Spirit 1.2, b
 
 Things that are **NOT** yet implemented:
 
-* Move-with is missing (it's being worked on though, but probably will be left on the separate branch). You still can use motion_manager.
+* Move-with is missing (it's being worked in the [separate branch](https://github.com/FreeSlave/hlsdk-xash3d/tree/movewith)). You still can use motion_manager.
 * Aurora particle system is not implemented (you're free to contribute!).
 * In Spirit almost any entity had a state and could be a master entity for something else. We still stick to only `multisource` and `env_state` having a master capability. This is subject to change in future.
 
