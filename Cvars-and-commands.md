@@ -1,3 +1,9 @@
+## Commands
+
+* `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
+
+## Cvars
+
 List of new cvars (except for skill ones):
 
 * [[images/svencoop.png]] `mp_allowmonsterinfo` - show monsters' display names in multiplayer.
