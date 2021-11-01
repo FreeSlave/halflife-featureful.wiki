@@ -7,6 +7,7 @@ List of new cvars (except for skill ones):
 * [[images/svencoop.png]] `mp_item_respawndelay` - control item respawn time.
 * [[images/svencoop.png]] `mp_npckill` - control whether ally npc can get damage in co-op game.
 * [[images/svencoop.png]] `mp_respawndelay` - delay player respawn.
+* [[images/svencoop.png]] `mp_dropweapons` - control whether players can drop their weapons.
 * `mp_healthcharger_rechargetime` - control wall medkit recharge time in multiplayer.
 * `mp_hevcharger_rechargetime` - control wall hev charger recharge time in multiplayer.
 * `mp_dmgperscore` - control how many points the player gets for dealing the damage in Co-op.
