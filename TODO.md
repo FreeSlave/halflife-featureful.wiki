@@ -40,6 +40,7 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Client-related features and effects
 
 * [[images/spirit.png]] Particle system from Spirit.
+* Support for bigger maps.
 * The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
 * 3D Skybox implementation.
 * Custom HUD scaling depending on resolution.
