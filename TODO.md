@@ -4,11 +4,12 @@ This is the list of features that would be nice to have in our codebase. You are
 
 * [[images/svencoop.png]] monster_kingpin
 * [[images/svencoop.png]] monster_stukabat
-* [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
 * [[images/decay.png]] monster_alienflyer
-* Alien grunts without hornetgun (melee only)
+* monster_headcrab_armored (like in Half-Life: Alyx)
 * monster_archer (probably should shoot spikes like pitdrone or some kinds of bolts)
 * monster_panthereye (should decide on its behavior)
+* Alien grunts without hornetgun (melee only)
+* [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
 * The ability for blackops assassins to throw flash grenades
 
 ## Weapons
@@ -23,7 +24,6 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/decay.png]] Vortigaunt hands
 * [[images/cstrike.png]] flash grenade - should also make monsters temporarily blind
 * [[images/svencoop.png]] Secondary attack for shock roach
-* Predictable laser spot for rpg and desert eagle (for multiplayer)
 
 ## Other entities
 
@@ -37,9 +37,17 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/tfc.png]] Dispenser
 * [[images/tfc.png]] Sentry Gun (3 different levels)
 
+## Client-related features and effects
+
+* [[images/spirit.png]] Particle system from Spirit.
+* The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
+* 3D Skybox implementation.
+* Custom HUD scaling depending on resolution.
+* Optional frames for usable objects.
+* Ability to build game libraries with server-only weapons.
+* Decorative dangling ropes.
+
 ## Other features
 
 * [[images/svencoop.png]] Ability for player to repair ally turrets with a pipe wrench
 * [[images/svencoop.png]] Breakable doors
-* [[images/spirit.png]] Particle system from Spirit.
-* The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
