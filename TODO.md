@@ -44,8 +44,17 @@ This is the list of features that would be nice to have in our codebase. You are
 * 3D Skybox implementation.
 * Custom HUD scaling depending on resolution.
 * Optional frames for usable objects.
-* Ability to build game libraries with server-only weapons.
+* Ability to build game libraries with server-only weapons (e.g. for singleplayer-only mods)
 * Decorative dangling ropes.
+
+## Multiplayer features and modes
+
+* Out of the box vote system for map change and player's kick/ban.
+* Capture The Flag support (for Opposing Force, Adrenaline Gamer and Team Fortress Classic maps)
+* Last man standing mode.
+* Duel arena mode.
+* Configuration to spawn players as spectators first when they join the game.
+* A command to prevent any players from further joining except as spectators.
 
 ## Other features
 
