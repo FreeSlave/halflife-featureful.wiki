@@ -40,6 +40,7 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Client-related features and effects
 
 * [[images/spirit.png]] Particle system from Spirit.
+* [[images/cstrike.png]] Smoke effect (like smoke grenades from Counter Strike)
 * Support for bigger maps.
 * The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
 * 3D Skybox implementation.
@@ -50,6 +51,7 @@ This is the list of features that would be nice to have in our codebase. You are
 
 ## Multiplayer features and modes
 
+* Join team interface should work in team deathmatch.
 * Out of the box vote system for map change and player's kick/ban.
 * Capture The Flag support (for Opposing Force, Adrenaline Gamer and Team Fortress Classic maps)
 * Last man standing mode.
