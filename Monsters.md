@@ -6,6 +6,10 @@ This page describes new implemented monsters and new features of original monste
 * Monsters tend to forget enemies after some period of time if `npc_forget_enemy_time` is set.
 * When look for cover from danger, monsters will try to run away if could not find a cover.
 
+## Node graph
+
+Connections now are linked through the closed doors, `func_wall_toggle` and `func_monsterclip` during the node graph building. Monsters still dynamically detect if they can use the connection in the route. E.g. monsters that don't have `Monsterclip` flag don't consider `func_monsterclip` as obstacle. `func_wall_toggle` is ignored when it's turned off.
+
 ## New common features
 
 * [[images/spirit.png]] [[images/svencoop.png]] Health, relationship class, blood color, monster model and its gibs model can be customized in map editor.
