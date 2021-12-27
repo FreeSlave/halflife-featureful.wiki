@@ -189,6 +189,7 @@
 * [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
 * [[images/opfor.png]] info_pitworm_steam_lock
 * [[images/spirit.png]] locus_beam
+* [[images/spirit.png]] monster_target
 * [[images/spirit.png]] motion_manager
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
 * [[images/opfor.png]] op4mortar
@@ -204,6 +205,7 @@
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
+* trigger_mp3audio - plays mp3 audio file from the mod directory.
 * trigger_player_teleport - teleport player from its current position to destination point
 * [[images/svencoop.png]] trigger_random
 * [[images/svencoop.png]] trigger_random_time
