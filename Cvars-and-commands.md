@@ -2,9 +2,15 @@
 
 * `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
 
-## Cvars
+## Client cvars
 
-List of new cvars (except for skill ones):
+* `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter Strike nightvision style. The cvar is only available when the client is compiled with support for both styles.
+* `cl_viewbob` - disable or enable weapon bobbing.
+* `cl_viewroll` - disable or enable view rolling when player goes sideways.
+
+## Multiplayer cvars
+
+List of new multiplayer related cvars:
 
 * [[images/svencoop.png]] `mp_allowmonsterinfo` - show monsters' display names in multiplayer.
 * [[images/svencoop.png]] `npc_dropweapons` - enable/disable weapon dropping by monsters in multiplayer.
