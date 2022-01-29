@@ -7,7 +7,8 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/decay.png]] monster_alienflyer
 * monster_headcrab_armored (like in Half-Life: Alyx)
 * monster_archer (probably should shoot spikes like pitdrone or some kinds of bolts)
-* monster_panthereye (should decide on its behavior)
+* monster_panthereye (should decide on its behavior, probably from Invasion?)
+* monster_charger (should decide on its behavior, probably from Invasion?)
 * Alien grunts without hornetgun (melee only)
 * [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
 * The ability for blackops assassins to throw flash grenades
