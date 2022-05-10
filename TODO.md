@@ -2,7 +2,7 @@ This is the list of features that would be nice to have in our codebase. You are
 
 ## Monsters
 
-* [[images/svencoop.png]] monster_kingpin
+* [[images/svencoop.png]] monster_kingpin (implemented in Field Intensity, needs porting)
 * [[images/svencoop.png]] monster_stukabat
 * [[images/decay.png]] monster_alienflyer
 * monster_headcrab_armored (like in Half-Life: Alyx)
@@ -54,7 +54,7 @@ This is the list of features that would be nice to have in our codebase. You are
 
 * Join team interface should work in team deathmatch.
 * Out of the box vote system for map change and player's kick/ban.
-* Capture The Flag support (for Opposing Force, Adrenaline Gamer and Team Fortress Classic maps)
+* [[images/opfor.png]] [[images/tfc.png]] Capture The Flag support (for Opposing Force, Adrenaline Gamer and Team Fortress Classic maps)
 * Last man standing mode.
 * Duel arena mode.
 * Configuration to spawn players as spectators first when they join the game.
