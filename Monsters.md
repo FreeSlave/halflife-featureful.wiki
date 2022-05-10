@@ -24,6 +24,7 @@ Connections now are linked through the closed doors, `func_wall_toggle` and `fun
 * New parameter `Custom Sound Mask` to configure what sounds monster regards.
 * Monsters can correctly patrol on path_corners now (the feature was unfinished in Half-Life) and use wait times specified in path_corners.
 * `impulse 103` (Report AI state) is much more informative now.
+* New parameter `Custom Field Of View` to configure the monster's field of view.
 
 ## Squad monsters features
 
@@ -35,6 +36,7 @@ Connections now are linked through the closed doors, `func_wall_toggle` and `fun
 * [[images/svencoop.png]] Many monsters who are by default player's enemies can be used to follow a player when set to be a player ally (similar to scientists and security guards in Half-Life).
 * [[images/spirit.png]] Ally monsters can be 'locked' by master, so they decline following even if they are not pre-disaster.
 * [[images/opfor.png]] Opposing Force soldiers following the player will attack player's attacker.
+* New flag `Ignore player pushing` to make monster ignore player's attempts to push them.
 
 ## Talkmonster features
 
@@ -45,7 +47,6 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * New parameter `Tolerance level` to configure how easily monster gets provoked by player hits.
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
 * New flag `Don't idle talk to player` to disallow idle speaking to the player.
-* New flag `Ignore player pushing` to make monster ignore player's attempts to push them.
 * If monster does not have a question sentence group or it's missing from sentences.txt, the monster will not try to start a conversation with other friend. In Half-Life talkmonsters could start conversations even in the absence of question sentences that led to weird situations when other monster answered to unspoken questions.
 
 ## Monsters by faction
@@ -68,6 +69,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * New flag `Don't stop following` used to prevent a scientist from stopping following a player if he could not find a path to the player at some point.
 * New skill value **sk_scientist_heal_time** allows to configure a delay before scientist can heal again.
 * Now just runs away from enemy if can't cover from enemy.
+* Scientists now correctly play a death sound instead of silently dying.
 
 #### Sitting scientist (monster_sitting_scientist)
 
@@ -131,6 +133,7 @@ Alien slaves got many new features. All of them can be disabled at compile-time.
 #### Alien grunt (monster_alien_grunt)
 
 * Restores health when eating.
+* Hitting the alien grunt's head now counts as a headshot (fixed a bug of original Half-Life). The damage multiplier is still lower than the one from skill.cfg in order to not break a balance much.
 
 #### Baby gargantua (monster_babygarg) [[images/svencoop.png]]
 
