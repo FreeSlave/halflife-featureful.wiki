@@ -43,10 +43,12 @@
 
 #### func_button, func_rot_button
 
-* [[images/spirit.png]] New flag `Direct use only` to require a non-occluded view of entity in order to use it.
+* [[images/spirit.png]] New flag `Direct use only` to require a non-occluded view of entity in order to use it (superceded by a new parameter `Player use policy`)
+* New parameter `Player use policy` to choose an algorithm of detecting if player can use a button.
 * [[images/spirit.png]] New flag `Player Can't Use` to disallow player use (button still can be called via other entities)
 * [[images/svencoop.png]] Custom sounds (including locked and unlocked sounds and sentences).
 * func_rot_button is no sparking anymore if flag 64 is set. In Half-Life the conflicting flag from func_button was being applied unintentionally.
+* New parameter `Use Type` to set the passed use type to a button's target (On or Off).
 
 #### func_door
 
@@ -113,6 +115,7 @@
 #### multi_manager
 
 * [[images/svencoop.png]] Configuring use-types using delay value suffixes: `#0` for Off, `#1` for On, `#2` for Kill.
+* [[images/spirit.png]] `Once only` flag to remove multi-manager after it fires all its targets.
 
 #### scripted_sentence
 
@@ -135,6 +138,9 @@
 * New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
 * New parameter `Required follower state` - depending on this the script will start only when the target monster starts or stops following the player.
 * New flag `Try once`. By default once triggered the script will continue to search for the target monster if it could not find one instantly. This flag prevents such behavior making `scripted_sequence` do the search only once per firing. If it could not find the appropriate monster, nothing happens.
+* [[images/spirit.png]] New parameter `Repeat action X more times` to repeat an animation multiple times.
+* New flag `Don't reset head turn`.
+* New parameter `Interruption policy`.
 
 #### trigger_camera
 
