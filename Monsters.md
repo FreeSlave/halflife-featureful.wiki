@@ -247,7 +247,9 @@ Self-explanatory list of new entities:
 * monster_otis_dead [[images/opfor.png]] [[images/svencoop.png]]
 * monster_alien_grunt_dead
 * monster_alien_slave_dead [[images/opfor.png]]
+* monster_alien_controller_dead
 * monster_houndeye_dead [[images/opfor.png]]
+* monster_headcrab_dead
 * monster_male_assassin_dead
 * monster_human_grunt_ally_dead [[images/opfor.png]] [[images/svencoop.png]]
 * monster_human_medic_ally_dead
@@ -258,6 +260,7 @@ Self-explanatory list of new entities:
 * monster_gonome_dead [[images/opfor.png]]
 * monster_pitdrone_dead
 * monster_shocktrooper_dead
+* monster_shockroach_dead
 * monster_skeleton_dead [[images/opfor.png]]
 
 ### Generic monsters
