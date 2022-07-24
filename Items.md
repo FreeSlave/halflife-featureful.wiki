@@ -10,6 +10,10 @@
 
 * [[images/svencoop.png]] New parameter `Charge Supplied`.
 
+### Healthkit
+
+* [[images/svencoop.png]] New parameter `Health Supplied`.
+
 ### Security card (item_security)
 
 * New parameter `Message` - show message from titles.txt on pickup.
