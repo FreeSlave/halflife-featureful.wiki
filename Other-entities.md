@@ -100,13 +100,14 @@
 * Flag `Start ON` is working now (was bugged in Half-Life).
 * [[images/svencoop.png]] New flag `Cyclic backlog` for keeping track of the number of monsters who could not be spawned at the time of monstermaker's calling in order to spawn them later.
 * [[images/svencoop.png]] New flag `Auto size BBox` for a more precise calculation of free area when checking if monster fits the area.
-* New parameter `warpball` to set a warpball template (either env_warpball or enx_xenmaker entity) in order to automatically play teleportation effects on monster spawn.
+* New parameter `warpball` to set a warpball template (either `env_warpball` or `enx_xenmaker` entity) in order to automatically play teleportation effects on monster spawn.
 * Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
 * New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
 * New parameter `Warp at monster's...` for better control of warpball effects position.
 * New parameter `Position to place monster at` for a dynamic monster spawn position.
 * New flag `Align to player` to make the spawned monster align towards the player.
 * Dead monsters no longer block the spawn point (this needs more testing).
+* New parameter `Spawn delay` to delay monster's spawning upon a monstermaker call. This allows the monstermaker to play its warpball effect before spawning a monster. While the delay is in effect the invisible hull is created to prevent other monsters and players from blocking the monster's spawn (note that other entities like doors and trains still can get in the way).
 
 #### momentary_rot_button
 
@@ -128,15 +129,20 @@
 
 #### scripted_sequence
 
+* Game doesn't crash anymore if `scripted_sequence` is deleted while script is played.
 * New parameter `Fire on Animation start` allows to sync animation start and firing a trigger (useful for retina animations).
 * [[images/opfor.png]] New flag `Continuous animation` for smooth transition between animations that are meant to play one after another.
 * New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
 * New parameter `Target's Activator` allows to set activator to either script itself or the possessed monster when triggering a script target at the end of sequence or at the animation start.
 * `Target Monster` can be `*locus` for chained scripted sequences.
+* [[images/spirit.png]] New parameter `Turn Target` to make monster face the specified target instead of a script entity.
 * [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
+* [[images/spirit.png]] New parameter `Move Target` to make monster to walk/run/teleport to the location of the specified entity instead of a script entity.
 * [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
 * New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
 * New parameter `Required follower state` - depending on this the script will start only when the target monster starts or stops following the player.
+* New flag `Auto-Search` to make the `scripted_sequence` to act as if doesn't have a name.
+* New flag `Force idle looping` for force idle animation looping even if it doesn't have a loop flag.
 * New flag `Try once`. By default once triggered the script will continue to search for the target monster if it could not find one instantly. This flag prevents such behavior making `scripted_sequence` do the search only once per firing. If it could not find the appropriate monster, nothing happens.
 * [[images/spirit.png]] New parameter `Repeat action X more times` to repeat an animation multiple times.
 * New flag `Don't reset head turn`.
