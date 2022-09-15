@@ -59,6 +59,7 @@ This is the list of features that would be nice to have in our codebase. You are
 * Duel arena mode.
 * Configuration to spawn players as spectators first when they join the game.
 * A command to prevent any players from further joining except as spectators.
+* Support for `.loc` files from Adrenaline Gamer.
 
 ## Other features
 
