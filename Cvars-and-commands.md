@@ -7,6 +7,8 @@
 * `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter Strike nightvision style. The cvar is only available when the client is compiled with support for both styles.
 * `cl_viewbob` - disable or enable weapon bobbing.
 * `cl_viewroll` - disable or enable view rolling when player goes sideways.
+* [[images/cstrike.png]] `cl_weapon_sparks` - whether to create sparks from the bullet impact on the walls.
+* [[images/cstrike.png]] `cl_weapon_wallpuff` - whether to create a puff from the bullet impact on the walls.
 
 ## Multiplayer cvars
 
