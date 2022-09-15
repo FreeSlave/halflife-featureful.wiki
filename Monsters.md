@@ -91,6 +91,8 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 
 #### Dr. Rosenberg (monster_rosenberg) [[images/bshift.png]] [[images/decay.png]]
 
+#### Richard Keller (monster_wheelchair) [[images/decay.png]]
+
 #### Construction Worker (monster_gus, monster_gus_dead)
 
 Construction worker in orange suit, using `gus.mdl` model and scientist sentences. Compatible with Cleaner's Adventures.
