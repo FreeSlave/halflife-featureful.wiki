@@ -38,10 +38,12 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/tfc.png]] Dispenser
 * [[images/tfc.png]] Sentry Gun (3 different levels)
 
-## Client-related features and effects
+## Client-related features and visual effects
 
+* Add Particle Man implementation into the client.
 * [[images/spirit.png]] Particle system from Spirit.
 * [[images/cstrike.png]] Smoke effect (like smoke grenades from Counter Strike)
+* [[images/cstrike.png]] Rain and snow effects
 * Support for bigger maps.
 * The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
 * 3D Skybox implementation.
