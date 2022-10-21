@@ -75,6 +75,7 @@
 * New parameter `Bullet count` to configure a limited number of bullets for tank.
 * Controllable tanks now can be removed from the map without a risk of crashing the game if tank was removed during the player's usage.
 * [[images/spirit.png]] New flag `Laser spot`.
+* [[images/spirit.png]] New parameter `Behavior`.
 
 #### func_tracktrain
 
@@ -139,6 +140,7 @@
 * [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
 * [[images/spirit.png]] New parameter `Move Target` to make monster to walk/run/teleport to the location of the specified entity instead of a script entity.
 * [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
+* [[images/spirit.png]] New parameter `Priority` to allow script to possess the monster even if they're currently playing another script.
 * New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
 * New parameter `Required follower state` - depending on this the script will start only when the target monster starts or stops following the player.
 * New flag `Auto-Search` to make the `scripted_sequence` to act as if doesn't have a name.
