@@ -9,6 +9,10 @@
 * `cl_viewroll` - disable or enable view rolling when player goes sideways.
 * [[images/cstrike.png]] `cl_weapon_sparks` - whether to create sparks from the bullet impact on the walls.
 * [[images/cstrike.png]] `cl_weapon_wallpuff` - whether to create a puff from the bullet impact on the walls.
+* `cl_muzzlelight` - whether some player weapons produce a dynamic light upon firing.
+* `cl_flashlight_custom` - whether to use a custom flashlight code.
+* `cl_flashlight_radius` - radius of light spot for a custom flashlight.
+* `cl_flashlight_fade_distance` - the distance the falloff of custom flashlight begins.
 
 ## Multiplayer cvars
 
