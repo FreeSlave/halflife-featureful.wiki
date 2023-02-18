@@ -1,6 +1,10 @@
-## Commands
+## Client Commands
 
 * `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
+
+## Server commands
+
+* `report_ai_state` - report AI state of all monsters with provided classname.
 
 ## Client cvars
 
