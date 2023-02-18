@@ -9,7 +9,7 @@
 
 * Plays idle animations.
 
-#### RPG
+#### RPG (weapon_rpg)
 
 * Hides laser spot when player is using tank.
 
@@ -19,7 +19,7 @@
 
 #### Combat knife (weapon_knife) [[images/opfor.png]]
 
-* Has an alternative attack
+* Has an alternative attack (akin to one of pipewrench)
 
 #### Barnacle grapple (weapon_grapple) [[images/opfor.png]] [[images/svencoop.png]]
 
