@@ -15,6 +15,11 @@
 * [[images/svencoop.png]] `Health for pickup` parameter.
 * [[images/svencoop.png]] Customizable can model.
 
+#### env_explosion
+
+* New parameter `Fireball Sprite` to configure the explosion sprite.
+* New parameter `Custom sprite scale` to configure the explosion sprite scale.
+
 #### env_funnel
 
 * [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
@@ -23,6 +28,10 @@
 #### env_shooter
 
 * New flag `Don't wait till land`, so the spawned gibs may start fading out before landing.
+
+#### env_smoker
+
+* `env_smoker` existed in Half-Life, but was an auxiliary entity, not intended for use by level-designers. Now it got proper implementation and additional parameters.
 
 #### env_spark
 
@@ -197,6 +206,7 @@
 * [[images/spirit.png]] env_shockwave
 * env_soundmark - allows to insert a world sound or smell. Some monsters are aware of those.
 * [[images/spirit.png]] env_state
+* env_streak - generate streaks.
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
 * [[images/opfor.png]] info_displacer_earth_target - can be turned on and off.
