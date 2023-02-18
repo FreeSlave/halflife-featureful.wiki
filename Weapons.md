@@ -9,6 +9,10 @@
 
 * Plays idle animations.
 
+#### RPG
+
+* Hides laser spot when player is using tank.
+
 ## New weapons
 
 #### Pipe wrench (weapon_pipewrench) [[images/opfor.png]] [[images/svencoop.png]]
@@ -23,9 +27,11 @@
 
 * Primary attack heals allies.
 * Secondary attack heals the owner.
-* Revival is not implemented.
+* SC-like revival is not implemented.
 
 #### Desert eagle (weapon_eagle) [[images/opfor.png]] [[images/svencoop.png]]
+
+* Hides laser spot when player is using tank.
 
 #### Uzi (weapon_uzi) [[images/svencoop.png]]
 
