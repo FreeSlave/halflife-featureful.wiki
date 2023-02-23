@@ -3,8 +3,8 @@ This page describes new implemented monsters and new features of original monste
 ## Common behavior changes
 
 * After battle, in alert state, monsters try to freeroam and investigate danger sounds if `npc_active_after_combat` is set.
-* Monsters tend to forget enemies after some period of time if `npc_forget_enemy_time` is set.
-* When look for cover from danger, monsters will try to run away if could not find a cover.
+* Monsters forget their enemies if they didn't see an enemy for some period of time and `npc_forget_enemy_time` is set.
+* When look for cover from danger, monsters will try to just run away if could not find a cover.
 
 ## Node graph
 
@@ -25,11 +25,13 @@ Connections now are linked through the closed doors, `func_wall_toggle` and `fun
 * Monsters can correctly patrol on path_corners now (the feature was unfinished in Half-Life) and use wait times specified in path_corners.
 * `impulse 103` (Report AI state) is much more informative now.
 * New parameter `Custom Field Of View` to configure the monster's field of view.
+* New flag `Act ouf of PVS` to make monsters look for enemies and listen to the world independently of the player's presence.
 
 ## Squad monsters features
 
 * [[images/opfor.png]] When squad member dies while not being in combat others go into the hunt state searching the area for the attacker.
 * When squad leader dies the new one is selected to prevent squad dissolving upon leader's death.
+* Monsters now properly switch to the combat state when they get enemy info from other squad member.
 
 ## Following monsters features
 
@@ -37,6 +39,7 @@ Connections now are linked through the closed doors, `func_wall_toggle` and `fun
 * [[images/spirit.png]] Ally monsters can be 'locked' by master, so they decline following even if they are not pre-disaster.
 * [[images/opfor.png]] Opposing Force soldiers following the player will attack player's attacker.
 * New flag `Ignore player pushing` to make monster ignore player's attempts to push them.
+* When monster is "pushed" by a player, but can't move away because of the other ally monster blocking the path, this second monster also tries to move away. This may help to get out when two or more ally monsters are blocking the player.
 
 ## Talkmonster features
 
