@@ -11,7 +11,7 @@ This is the list of features that would be nice to have in our codebase. You are
 * monster_charger (should decide on its behavior, probably from Invasion?)
 * Alien grunts without hornetgun (melee only)
 * [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
-* The ability for blackops assassins to throw flash grenades
+* The ability for blackops assassins to throw flash grenades (implemented in Field Intensity, needs porting)
 
 ## Weapons
 
@@ -32,7 +32,6 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/spirit.png]] env_dlight
 * [[images/spirit.png]] env_elight
 * [[images/spirit.png]] env_rain
-* [[images/cstrike.png]] env_smoker
 * [[images/tfc.png]] nail grenade
 * [[images/tfc.png]] MIRV grenade
 * [[images/tfc.png]] Dispenser
@@ -47,7 +46,7 @@ This is the list of features that would be nice to have in our codebase. You are
 * Support for bigger maps.
 * The ability for continuous client effects (e.g. client beams, especially ring beams) to re-play on restore in singleplayer and on player connection in multiplayer.
 * 3D Skybox implementation.
-* Custom HUD scaling depending on resolution.
+* Custom HUD scaling depending on resolution. (implemented in Field Intensity, needs porting)
 * Optional frames for usable objects.
 * Ability to build game libraries with server-only weapons (e.g. for singleplayer-only mods)
 * Decorative dangling ropes.
