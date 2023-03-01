@@ -12,14 +12,14 @@ In case you enable new monsters or weapons don't forget to add their skill value
 * Some of Spirit of Half-Life features merged into the codebase, e.g. the locus system.
 * Improved Node graph building (e.g. now nodes can connect through doors).
 * Modeled health and HEV chargers and eye scanner from PS2 version of Half-Life are implemented.
-* Introduced many new entities and additional parameters for standard Half-Life entities that allow for the easier logic setup on levels. Timers, trigger randomizers. Useful properties for **monstermaker**, **scripted_sequence** and **scripted_sentence**. Precise configuration of some behavior aspects of monsters.
+* Introduced many new entities and additional parameters for standard Half-Life entities useful for a mapper. Timers, trigger randomizers. Useful properties for **monstermaker**, **scripted_sequence** and **scripted_sentence**. Precise configuration of some behavior aspects of monsters.
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
-* A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries.
+* A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
 * Crossplatform. Support for GoldSource and Xash3D-FWGS. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
 
 ## Features from mods and addons
 
-Throughout this documentation we use the following icons to mark if the entity, flag, parameter, cvar or some other feature is a part of compatibility layer with some mod or addon. Note that the presence of the marker does not guarantee the full compatibility in terms of entity or cvar behavior, yet it means that the marked feature works (almost) the same way.
+Throughout this wiki we use the following icons to mark if the entity, flag, parameter, cvar or some other feature is designed after some other mod or addon. The presence of the marker may not guarantee the full compatibility in terms of entity or cvar behavior, yet the modmaker can expect it to have a similar design and work almost in the same way.
 
 * [[images/opfor.png]] - *Opposing Force* entity, parameter or cvar.
 * [[images/bshift.png]] - *Blue Shift* compatible entity or flag.
@@ -29,3 +29,20 @@ Throughout this documentation we use the following icons to mark if the entity, 
 * [[images/cstrike.png]] - entity, cvar or feature from *Counter Strike*.
 
 Read [[Compatibility]] for more detailed overwiew.
+
+## FAQ
+
+**Q:** Why is it called Featureful?  
+**A:** In the context of this SDK features are adjustable gameplay aspects. Most of the features are configured via text files and don't require rebuilding of the game libraries.
+
+**Q:** You call it featureFUL, but the *SDK X* provides more features to me!  
+**A:** There're different Half-Life SDKs available, and each of them has their own focus. **Featureful** may lack some of the features that exist in other projects, but it also introduces a bunch of its own additions and improvements.
+
+**Q:** Is it well-tested?  
+**A:** The mod [Field Intensity](https://www.moddb.com/mods/field-intensity) is based on the same code, but the ability to adjust features via configuration files is a recent change and it's not present in the mod, so this detail needs to be tested better.
+
+**Q:** If Field Intensity uses the same codebase, why Featureful SDK lacks some of FI additions like scalable HUD, captions, objectives interface and improved squad mechanic?  
+**A:** Some of these features were quite experimental and not ready to be merged back into the main codebase. Some of them are made for Field Intensity only and probably won't be merged back at all.
+
+**Q:** Can Featureful SDK be used to create a multiplayer mod?  
+**A:** In theory yes. We didn't break anything multiplayer-related and the multiplayer environment is usually taken into account when making changes and designing new entities. Some of the changes were even introduced purely for multiplayer. But the main focus of this SDK is being a base for singleplayer mods.
