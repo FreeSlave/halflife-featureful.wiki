@@ -45,6 +45,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 #### Alien slave
 
 * sk_islave_zap_rate - rate of zap attack. In Half-Life it's hardcoded as 1 for easy and normal, and 1.5 for hard difficulty.
+* sk_islave_revival - 1 means alien slaves will try to revive their fallend comrades. By default it's 0 for easy and normal, and 1 on hard difficulty.
 
 #### Babygarg
 
@@ -56,6 +57,12 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 #### Barnacle
 
 * [[images/svencoop.png]] sk_barnacle_health
+
+#### Bullsquid
+
+* sk_bullsquid_toxicity - whether bullsquids can use the toxic attack. By default it's 0 on easy, and 1 on normal and hard difficulties.
+* sk_bullsquid_dmg_toxic_poison - the amount of poison damage inflicted by toxic projectile. If not specified, it depends on the sk_bullsquid_dmg_spit value.
+* sk_bullsquid_dmg_toxic_impact - the amount of acid damage inflicted by toxic projectile on impact. If not specified, it depends on the sk_bullsquid_dmg_spit value.
 
 #### Scientist
 
