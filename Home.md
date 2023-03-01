@@ -33,7 +33,7 @@ Read [[Compatibility]] for more detailed overwiew.
 ## FAQ
 
 **Q:** Why is it called Featureful?  
-**A:** In the context of this SDK features are adjustable gameplay aspects. Most of the features are configured via text files and don't require rebuilding of the game libraries.
+**A:** In the context of this SDK features are adjustable gameplay aspects. Most of the features are configured via text files and don't require rebuilding of the game libraries. In that sense "customizable" or "featureable" would fit more, but "featureful" just sounds better.
 
 **Q:** You call it featureFUL, but the *SDK X* provides more features to me!  
 **A:** There're different Half-Life SDKs available, and each of them has their own focus. **Featureful** may lack some of the features that exist in other projects, but it also introduces a bunch of its own additions and improvements.
