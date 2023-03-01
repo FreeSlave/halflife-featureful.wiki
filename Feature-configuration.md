@@ -1,0 +1,30 @@
+Some features can be adjusted for the mod based on the Half-Life Featureful SDK without rebuilding the game libraries.
+
+Currently there're 4 configuration files.
+
+* [featureful_client.cfg](../blob/featureful/features/featureful_client.cfg) allows configuring client-side features, like HUD color, allowed client-side cvars and their default values.
+* [featureful_server.cfg](../blob/featureful/features/featureful_server.cfg) allows configuring server-side features, related to different aspects of the game, like monsters and items.
+* [featureful_monsters.cfg](../blob/featureful/features/featureful_monsters.cfg) is the list of enabled custom monsters (i.e. non-standard for the original Half-Life).
+* [featureful_weapons.cfg](../blob/featureful/features/featureful_weapons.cfg) is the list of enabled custom weapons (i.e. non-standard for the original Half-Life).
+
+## The Format
+
+The format for **featureful_client.cfg** and **featureful_server.cfg** is basically the same.
+
+The comments start with `//`. Features are defined as key-value pairs separated by spacebars. There're boolean, integer, color and floating-point paramaters.
+
+Boolean parameters can take values `true`, `yes`, `1` and `false`, `no`, `0`.
+
+Color parameters can be either the hexadecimal number (e.g. `0x00FFA000`) or RGB values separated by spacebars (e.g. `255 160 0`)
+
+The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a bit different. The comments start with `//` and non-empty lines specify which weapons and monsters should be enabled in the mod.
+
+## Distributing
+
+The files should be put in the mod directory (the same level as the `liblist.gam` file).
+
+If some feature config file is omitted the default parameters will be used in game.
+
+You must disable weapons unused in your mod. Otherwise if you mod is lacking the resources for these weapons there will be a precache error.
+
+You also should disable unused monsters. Even if you don't use some non-standard monster on the mod maps, there can be some errors in console about missing cvars if skill cvars related to this monster are not present in skill.cfg.
