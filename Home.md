@@ -11,9 +11,10 @@ In case you enable new monsters or weapons don't forget to add their skill value
 * All Opposing Force [[monsters|Monsters]] and [[weapons|Weapons]] are implemented, as well as other opfor-specific entities (excluding CTF-related).
 * Some of Spirit of Half-Life features merged into the codebase, e.g. the locus system.
 * Improved Node graph building (e.g. now nodes can connect through doors).
-* PS2 modeled chargers and eye scanner are implemented.
-* Many new entities and additional parameters for standard Half-Life entities that allow for the easier logic setup on levels. Timers, trigger randomizers. Useful properties for **monstermaker**, **scripted_sequence** and **scripted_sentence**. Precise configuration of some behavior aspects of monsters.
+* Modeled health and HEV chargers and eye scanner from PS2 version of Half-Life are implemented.
+* Introduced many new entities and additional parameters for standard Half-Life entities that allow for the easier logic setup on levels. Timers, trigger randomizers. Useful properties for **monstermaker**, **scripted_sequence** and **scripted_sentence**. Precise configuration of some behavior aspects of monsters.
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
+* A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries.
 * Crossplatform. Support for GoldSource and Xash3D-FWGS. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
 
 ## Features from mods and addons
