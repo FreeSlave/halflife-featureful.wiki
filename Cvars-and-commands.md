@@ -5,6 +5,7 @@
 ## Server commands
 
 * `report_ai_state` - report AI state of all monsters with provided classname.
+* `entities_count` - print the current number of entities on the map at console.
 
 ## Client cvars
 
