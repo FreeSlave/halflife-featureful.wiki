@@ -1,8 +1,6 @@
-# Modbase
+# Half-Life Featureful SDK
 
-**Modbase** (a working title) is a Half-Life SDK aimed at providing features the classic Half-Life mod might need. This includes entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes.
-
-Most of the new features can be enabled or disabled. Go to [mod_features.h](https://github.com/FreeSlave/hlsdk-xash3d/blob/modbase/game_shared/mod_features.h) to select features you need.
+**Half-Life Featureful** aims at providing features the classic Half-Life mod might need. This includes entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes.
 
 Note that some entities and features may require additional files to be included in your mod distribution. These can be models, sounds, sprites, etc.
 
