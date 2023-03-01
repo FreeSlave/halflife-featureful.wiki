@@ -27,6 +27,7 @@
 
 * Weaponbox dropped by a player has a model of contained weapon.
 * Weaponbox has a 'Target' parameter to fire a target when picked up.
+* If weaponbox provides ammo for an exhaustible weapon (e.g. handgrenades), then it will also provide the weapon entity in case the player doesn't have the appropriate weapon.
 
 ## New items
 
