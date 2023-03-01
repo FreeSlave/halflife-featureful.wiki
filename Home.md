@@ -1,6 +1,6 @@
 # Half-Life Featureful SDK
 
-**Half-Life Featureful** aims at providing features the classic Half-Life mod might need. This includes entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes.
+**Half-Life Featureful** aims to serve as a base for a classic Half-Life mod. This SDK provides entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes. Half-Life Featureful is meant to be used by modmakers without experience in HLSDK programming, who seek for easy ways to bring more features to their mods.
 
 Note that some entities and features may require additional files to be included in your mod distribution. These can be models, sounds, sprites, etc.
 
@@ -36,10 +36,10 @@ Read [[Compatibility]] for more detailed overwiew.
 **A:** In the context of this SDK features are adjustable gameplay aspects. Most of the features are configured via text files and don't require rebuilding of the game libraries. In that sense "customizable" or "featureable" would fit more, but "featureful" just sounds better.
 
 **Q:** You call it featureFUL, but the *SDK X* provides more features to me!  
-**A:** There're different Half-Life SDKs available, and each of them has their own focus. **Featureful** may lack some of the features that exist in other projects, but it also introduces a bunch of its own additions and improvements.
+**A:** There're different Half-Life SDKs available, and each of them has their own focus. **Featureful** may lack some of the features that exist in other projects, but it also introduces a bunch of its own additions and improvements. More features will be incorporated in future.
 
 **Q:** Is it well-tested?  
-**A:** The mod [Field Intensity](https://www.moddb.com/mods/field-intensity) is based on the same code, but the ability to adjust features via configuration files is a recent change and it's not present in the mod, so this detail needs to be tested better.
+**A:** The mod [Field Intensity](https://www.moddb.com/mods/field-intensity) is based on the same code, but the ability to adjust features via configuration files is a recent change and it's not present in the mod, so this particular detail needs to be tested better.
 
 **Q:** If Field Intensity uses the same codebase, why Featureful SDK lacks some of FI additions like scalable HUD, captions, objectives interface and improved squad mechanic?  
 **A:** Some of these features were quite experimental and not ready to be merged back into the main codebase. Some of them are made for Field Intensity only and probably won't be merged back at all.
