@@ -10,7 +10,7 @@ Read how to [[Base the mod on Featureful SDK]].
 * Some of Spirit of Half-Life features merged into the codebase, e.g. the locus system.
 * Improved Node graph building (e.g. now nodes can connect through doors).
 * Modeled health and HEV chargers and eye scanner from PS2 version of Half-Life are implemented.
-* Introduced many new entities and additional parameters for standard Half-Life entities useful for a mapper. Timers, trigger randomizers. Useful properties for [[monstermaker|Other-entities#monstermaker]], [[scripted_sequence|Other-entities#scripted_sequence]] and [[scripted_sentence|Other-entities#scripted_sentence]]. Precise configuration of some behavior aspects of monsters.
+* Introduced many new entities and additional parameters for standard Half-Life entities useful for a mapper. Timers, trigger randomizers. Useful properties for [[monstermaker|Other-entities#monstermaker]], [[scripted_sequence|Other-entities#scripted_sequence]] and [[scripted_sentence|Other-entities#scripted_sentence]]. Precise configuration of some [[behavior aspects of monsters|Monsters#new-common-features]].
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
 * A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
 * Crossplatform. Support for GoldSource (including old pre-SDL2 versions) and Xash3D-FWGS engines. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
