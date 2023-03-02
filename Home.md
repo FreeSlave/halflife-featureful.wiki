@@ -46,3 +46,6 @@ Read [[Compatibility]] for more detailed overwiew.
 
 **Q:** Can Featureful SDK be used to create a multiplayer mod?  
 **A:** In theory yes. We didn't break anything multiplayer-related and the multiplayer environment is usually taken into account when making changes and designing new entities. Some of the changes were even introduced purely for multiplayer. But the main focus of this SDK is being a base for singleplayer mods.
+
+**Q:** Why this SDK is built without VGUI by default?
+**A:** It's to increase the portability of produced binaries among custom Xash3D versions that don't include support for VGUI. Most singleplayer mods don't use VGUI anyway, but it still can be enabled in the build configuration.
