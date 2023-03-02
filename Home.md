@@ -2,9 +2,7 @@
 
 **Half-Life Featureful** aims to serve as a base for a classic Half-Life mod. This SDK provides entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes. Half-Life Featureful is meant to be used by modmakers without experience in HLSDK programming, who seek for easy ways to bring more features to their mods.
 
-Note that some entities and features may require additional files to be included in your mod distribution. These can be models, sounds, sprites, etc.
-
-In case you enable new monsters or weapons don't forget to add their skill values to skill.cfg. Talking monsters will also require changes in sentences.txt. Weapons require events .sc files.
+Read how to [[Base the mod on Featureful SDK]].
 
 ## Feature overview
 
@@ -38,6 +36,12 @@ Read [[Compatibility]] for more detailed overwiew.
 **Q:** You call it featureFUL, but the *SDK X* provides more features to me!  
 **A:** There're different Half-Life SDKs available, and each of them has their own focus. **Featureful** may lack some of the features that exist in other projects, but it also introduces a bunch of its own additions and improvements. More features will be incorporated in future.
 
+**Q:** I want to report an issue/request a feature.  
+**A:** You can do it either on github [Issues](https://github.com/FreeSlave/halflife-featureful/issues) or in the Hazard Team's [Discord server](https://discord.gg/A7ZErQAjfa)
+
+**Q:** Is there a roadmap for future updates of this SDK?  
+**A:** There's no strict roadmap, but you can look at the [[TODO]] list.
+
 **Q:** Is it well-tested?  
 **A:** The mod [Field Intensity](https://www.moddb.com/mods/field-intensity) is based on the same code, but the ability to adjust features via configuration files is a recent change and it's not present in the mod, so this particular detail needs to be tested better.
 
@@ -47,5 +51,5 @@ Read [[Compatibility]] for more detailed overwiew.
 **Q:** Can Featureful SDK be used to create a multiplayer mod?  
 **A:** In theory yes. We didn't break anything multiplayer-related and the multiplayer environment is usually taken into account when making changes and designing new entities. Some of the changes were even introduced purely for multiplayer. But the main focus of this SDK is being a base for singleplayer mods.
 
-**Q:** Why this SDK is built without VGUI by default?
+**Q:** Why this SDK is built without VGUI by default?  
 **A:** It's to increase the portability of produced binaries among custom Xash3D versions that don't include support for VGUI. Most singleplayer mods don't use VGUI anyway, but it still can be enabled in the build configuration.
