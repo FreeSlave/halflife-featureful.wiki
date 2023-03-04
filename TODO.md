@@ -1,5 +1,9 @@
 This is the list of features that would be nice to have in our codebase. You are welcome to do a PR!
 
+## Features
+
+* NVG configurable via featureful files
+
 ## Monsters
 
 * [[images/svencoop.png]] monster_kingpin (implemented in Field Intensity, needs porting)
@@ -15,6 +19,7 @@ This is the list of features that would be nice to have in our codebase. You are
 
 ## Weapons
 
+* Support for 64 weapons
 * [[images/svencoop.png]] weapon_minigun
 * [[images/svencoop.png]] weapon_uziakimbo
 * [[images/tfc.png]] Single barrel shotgun
