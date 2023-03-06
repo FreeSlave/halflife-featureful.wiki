@@ -39,6 +39,7 @@
 * [[images/decay.png]] item_healthcharger
 * [[images/decay.png]] item_recharge
 * item_flashlight - alternative way to acquire flashlight without acquiring a suit.
+* item_nvgs - acquire Night-vision goggles. This is an auxiliary entity that can be spawned via `give` cheat. It doesn't have its own model.
 
 ## New ammo items
 
