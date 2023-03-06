@@ -8,10 +8,16 @@
 #### Tau-cannon (weapon_gauss)
 
 * Plays idle animations.
+* Fixed charge sound not stopping after the overcharge.
+* Firing at thick brushes with a secondary attack won't reflect at the player.
 
 #### RPG (weapon_rpg)
 
 * Hides laser spot when player is using tank.
+
+#### Hand grenade (weapon_handgrenade)
+
+* Plays draw animation after finishing a throw.
 
 ## New weapons
 
