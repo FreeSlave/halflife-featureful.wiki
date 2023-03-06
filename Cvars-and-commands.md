@@ -10,7 +10,6 @@
 
 ## Client cvars
 
-* `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter Strike nightvision style. The cvar is only available when the client is compiled with support for both styles.
 * `cl_viewbob` - disable or enable weapon bobbing.
 * `cl_viewroll` - disable or enable view rolling when player goes sideways.
 * [[images/cstrike.png]] `cl_weapon_sparks` - whether to create sparks from the bullet impact on the walls.
@@ -19,6 +18,9 @@
 * `cl_flashlight_custom` - whether to use a custom flashlight code.
 * `cl_flashlight_radius` - radius of light spot for a custom flashlight.
 * `cl_flashlight_fade_distance` - the distance the falloff of custom flashlight begins.
+* `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter-Strike nightvision style.
+* `cl_nvgradius_cs` - radius of dynamic light of Counter-Strike like nightvision.
+* `cl_nvgradius_of` - radius of dynamic light of Opposing Force like nightvision.
 
 ## Multiplayer cvars
 
