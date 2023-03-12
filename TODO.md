@@ -1,5 +1,9 @@
 This is the list of features that would be nice to have in our codebase. You are welcome to do a PR!
 
+## Features
+
+* Configurable layout of weapons slots and positions.
+
 ## Monsters
 
 * [[images/svencoop.png]] monster_kingpin (implemented in Field Intensity, needs porting)
