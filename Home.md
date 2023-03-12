@@ -48,6 +48,9 @@ Read [[Compatibility]] for more detailed overwiew.
 **Q:** If Field Intensity uses the same codebase, why Featureful SDK lacks some of FI additions like scalable HUD, captions, objectives interface and improved squad mechanic?  
 **A:** Some of these features were quite experimental and not ready to be merged back into the main codebase. Some of them are made for Field Intensity only and probably won't be merged back at all.
 
+**Q:** Can I play the original Half-Life campaign using Featureful SDK?  
+**A:** Very likely yes. It's been a long time since I tested it though, so you're welcome to try and report any discovered issues.
+
 **Q:** Can Featureful SDK be used to create a multiplayer mod?  
 **A:** In theory yes. We didn't break anything multiplayer-related and the multiplayer environment is usually taken into account when making changes and designing new entities. Some of the changes were even introduced purely for multiplayer. But the main focus of this SDK is being a base for singleplayer mods.
 
