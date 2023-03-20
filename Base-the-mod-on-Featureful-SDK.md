@@ -12,6 +12,18 @@ You can also grab SDK source code and build game libraries yourself. The process
 
 Whatever method you choose to get game libraries, you should copy `hl.dll` to the `dlls/` directory of your mod and `client.dll` to the `cl_dlls` directory of your mod. Then adjust the `liblist.gam` of your mod if needed. It should point to "dlls\hl.dll" as gamedll. You can rename the server library if you want.
 
+`liblist.gam` example:
+```
+game "My Mod"
+startmap "c0a0"
+trainmap "t0a0"
+sp_entity "info_player_start"
+mp_entity "info_player_deathmatch"
+gamedll "dlls\hl.dll"
+gamedll_linux "dlls/hl.so"
+secure "0"
+```
+
 ### Feature configuration
 
 The main point of Featureful SDK is being configurable via a set of configuration files. If you downloaded the repository from github, you can take sample configuration files from the [features](../tree/featureful/features) directory. The configuration files are also included in the release in the mod sample directory.
@@ -22,7 +34,7 @@ Read the [[Feature-configuration]] wiki page about the files format.
 
 Decide which of the available [[new weapons|Weapons#new-weapons]] you want to include in your mod. Based on that you should put all required resources to your mod either from the mod sample or other sources (e.g. from gearbox/ folder of Opposing Force). The resources vary depending on the weapon and usually include:
 
-* Models (v_, p_ and w_)
+* Models (`v_`, `p_` and `w_`)
 * HUD sprites and .txt file describing the weapon hud (e.g. weapon_eagle.txt)
 * Projectile sprites and models (for some weapons, e.g. shock rifle, spore launcher)
 * Sounds
@@ -53,7 +65,7 @@ Decide which of available non-standard Half-Life [[monsters|Monsters#monsters-by
 * Sounds
 * Sprites (visual effects related to the monster)
 * Additional [[skill cvars|Cvars-and-commands#monster-cvars]] in skill.cfg
-* Some monsters need additionsl entries in the `sound/sentences.txt`. E.g. Otis needs sentences with `OT_`prefix.
+* Some monsters need additional entries in the `sound/sentences.txt`. E.g. Otis needs sentences with `OT_`prefix.
 
 Open `featureful_monsters.cfg` in your mod directory and configure the list of enabled monsters. The list of all available monsters:
 ```
