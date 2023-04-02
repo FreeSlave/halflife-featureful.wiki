@@ -34,7 +34,6 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Other entities
 
 * [[images/spirit.png]] env_beamtrail
-* [[images/spirit.png]] env_dlight
 * [[images/spirit.png]] env_elight
 * [[images/spirit.png]] env_rain
 * [[images/tfc.png]] nail grenade
