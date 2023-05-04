@@ -228,6 +228,7 @@
 * [[images/opfor.png]] trigger_geneworm_hit
 * [[images/svencoop.png]] trigger_hurt_remote
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
+* trigger_look - a brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
 * [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
 * trigger_mp3audio - plays mp3 audio file from the mod directory.
