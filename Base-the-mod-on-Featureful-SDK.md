@@ -104,8 +104,6 @@ geneworm
 
 drillsergeant
 recruit
-
-skeleton
 ```
 
 `featureful_monsters.cfg` defines the list of enabled monsters. To configure the aspects of monster behavior, edit the `featureful_server.cfg`.
@@ -113,6 +111,8 @@ skeleton
 ## Configuring server-side features
 
 You can edit some server-side features via `featureful_server.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
+
+There's also a `featureful_exec.cfg` file which is getting executed by the engine and needs to be in the regular `.cfg` format (like server.cfg or skill.cfg). In this file you can set some cvars to values specific for your mod for features that are currently implemented as cvars only (e.g. `pushablemode` cvar).
 
 ## Configuring client-side features
 
