@@ -8,6 +8,23 @@
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
 
+## Server cvars
+
+The following features are currently implemented as cvars, but they might be changed into the features configurable via `featureful_server.cfg` file.
+
+* `pushablemode` controls how func_pushables are pushed by a player.
+  - 0 is for default Half-Life behavior.
+  - 1 is for g-cont fix (used in some Xash3D mods). Allow player to push pushables by going back, left or right. Prevent excessive acceleration by limiting that `+use` can't be used with a regular push.
+  - 2 is for SoHL-like fix. Prevent excessive acceleration by decreasing the applied speed to the pushable.
+* `pickup_policy` controls how player can pick up items.
+  - 0 is by touch only (like in Half-Life).
+  - 1 is by pressing +use only.
+  - 2 is for both by touch and pressing +use.
+* `npc_tridepth`. Triangulation depth to use when building paths for monsters. Possible values: 1, 2, 3. Note that higher values may affect the performance.
+* `npc_tridepth_all`. If set to 0, only player's followers and monsters in scripts will use the value specified by `npc_tridepth` as the triangulation depth, and other monsters will use the value 1. If set to 1, all monsters will use the value specified by `npc_tridepth`. Note that this may affect the performance.
+* `npc_forget_enemy_time`. If monster didn't observe its enemy for this amount of time (in seconds), the monster forgets about their enemy. Setting 0 means that monsters never forget their enemies (the standard behavior in Half-Life).
+* `npc_active_after_combat`. If set to 1, monsters will wander around a bit after the combat ends.
+
 ## Client cvars
 
 * `cl_viewbob` - disable or enable weapon bobbing.
@@ -214,12 +231,8 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 ## Experimental cvars
 
-These should be used with care as they change some fundamental behavior.
+These should be used with care as they change some fundamental behavior. The use of the experimental cvars is discouraged.
 
 * `use_through_walls` cvar to enable/disable using things through walls without the need for setting 'Direct Only' flag for entites (probably will be made into compile-time feature). Currently broken with some triggers, e.g. **func_tankcontrols**.
-* `use_to_take` cvar to make the player 'use' items and weapons in order to obtain them.
-* `tridepth` cvar for controlling the depth of path triangulations (by default 1, like in Half-Life. Maximum is 3).
 * `npc_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
-* `npc_forget_enemy_time` makes monsters forget about their enemy if the monster does not observe its enemy for the specified amount of time (in seconds). Setting this cvar to 0 means no such behavior. 
-* `npc_active_after_combat` makes monsters wonder around a little after combat.
 * `grenade_jump` allows to disable changing the vertical velocity of player when hit by explosives.
