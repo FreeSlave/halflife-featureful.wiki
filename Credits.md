@@ -16,6 +16,5 @@ In its turn some parts of **Half-Life Featureful SDK** are also based on other p
 * Opposing Force entities reimplementations are based on:
 * * The result of the decompilation of the original Opposing Force code.
 * * Works done by [SamVanheer](https://github.com/SamVanheer) (also known as SoloKiller in the community). Especially the reimplementation of ropes.
-* * Code by **Raven City Team** (namely opfor grunts and Desert Eagle. The code was heavily modified though to the point there's little left from the original Raven City work)
 
 If you decide to use the hwgrunt or babygarg models and sounds in your mod then don't forget to credit the Sven Co-op team.
