@@ -139,28 +139,7 @@
 
 #### scripted_sequence
 
-* Game doesn't crash anymore if `scripted_sequence` is deleted while script is played.
-* New parameter `Fire on Animation start` allows to sync animation start and firing a trigger (useful for retina scanner animations).
-* [[images/opfor.png]] New flag `Continuous animation` for smooth transition between animations that are meant to play one after another.
-* New flag `Apply new angles`. If animation turns monster, set new angles after sequence finished (example: houndeye's jumpwindow animation).
-* New parameter `Target's Activator` allows to set activator to either script itself or the possessed monster when triggering a script target at the end of sequence or at the animation start.
-* `Target Monster` can be `*locus` for chained scripted sequences.
-* [[images/spirit.png]] New parameter `Turn Target` to make monster face the specified target instead of a script entity.
-* [[images/spirit.png]] New parameter `Turn mode` to make monster turn to script entity position instead of aligning with its facing.
-* [[images/spirit.png]] New parameter `Move Target` to make monster to walk/run/teleport to the location of the specified entity instead of a script entity.
-* [[images/svencoop.png]] New parameter `Move to radius` to make monster stop moving when they approach the provided distance to script entity.
-* [[images/spirit.png]] New parameter `Priority` to allow script to possess the monster even if they're currently playing another script.
-* New option for `Move to position` - `Teleport`. Unlike `Instantaneous` it does not require scripted sequence to be called twice in order for monster to proceed playing animation.
-* New parameter `Required follower state` - depending on this the script will start only when the target monster starts or stops following the player.
-* New flag `Auto-Search` to make the `scripted_sequence` to act as if doesn't have a name. This allows to remove the script from the map while in-game with some other entity's `KillTarget` while preserving the behavior of the unnamed script.
-* New flag `Force idle looping` for force idle animation looping even if it doesn't have a loop flag.
-* New flag `Try once`. By default once triggered the script will continue to search for the target monster if it could not find one instantly. This flag prevents such behavior making `scripted_sequence` do the search only once per firing. If it could not find the appropriate monster, nothing happens.
-* [[images/spirit.png]] New parameter `Repeat action X more times` to repeat an animation multiple times.
-* New flag `Don't reset head turn`. When monster is talking to someone else, the monster turns its head to the listener. By default playing `scripted_sequence` on such monster resets the head turn. Use this flag to avoid this behavior.
-* New parameter `Interruption policy`. The alternative to the `No Interruptions` flag. This can be set to `By Death Only` which would allow to make the script uninterruptable unless the monster dies during the script.
-* New parameter `Search policy`. By default `scripted_sequence` is searching a monster by targetname and then by classname (using the name provided in `Target Monster`). This is usually redundant and can be unwanted. This parameter allows to set whether you want the script to search the monster by targetname only or by classname only.
-* New parameter `Apply search radius`. By default search radius is taken into account only when searching for a monster by a classname. This parameter allows to apply the same behavior when searching the monster by the targetname.
-* New flag `Remove on interruption`. This flag is useful in scripts with idle animation to ensure that the script won't be triggered again if it was interrupted by damage dealt to the possessed monster.
+See [[Scripted Sequences|Scripted-Sequences]]
 
 #### trigger_camera
 
