@@ -177,18 +177,18 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/spirit.png]] calc_subvelocity
 * [[images/spirit.png]] calc_velocity_path
 * [[images/spirit.png]] calc_velocity_polar
-* [[images/opfor.png]] env_blowercannon
+* [[images/opfor.png]] env_blowercannon - shoots various projectiles (e.g. spores or shockbeams).
 * [[images/opfor.png]] env_electrified_wire
-* [[images/opfor.png]] env_rope
-* [[images/spirit.png]] env_decal
-* [[images/spirit.png]] env_dlight
+* [[images/opfor.png]] env_rope - Opposing Force climbable rope.
+* [[images/spirit.png]] env_decal - dynamically creates a decal.
+* [[images/spirit.png]] env_dlight - creates a dynamic light.
 * [[images/spirit.png]] [[images/cstrike.png]] env_fog
 * [[images/spirit.png]] env_model
 * env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
 * [[images/opfor.png]] env_spritetrain
-* [[images/spirit.png]] env_shockwave
+* [[images/spirit.png]] env_shockwave - creates various wave effects (similar to houndeye's wave attack).
 * env_soundmark - allows to insert a world sound or smell. Some monsters are aware of those.
-* [[images/spirit.png]] env_state
+* [[images/spirit.png]] env_state - a simpler alternative to multisource, can be used as a master to lock some entities.
 * env_streak - generate streaks.
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
@@ -196,31 +196,31 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
 * [[images/opfor.png]] info_pitworm_steam_lock
 * [[images/spirit.png]] locus_beam
-* [[images/spirit.png]] monster_target
+* [[images/spirit.png]] monster_target - a fake monster for other monsters to target as if it was their enemy.
 * [[images/spirit.png]] motion_manager
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
-* [[images/svencoop.png]] squadmaker
-* [[images/svencoop.png]] trigger_change_class
+* [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
+* [[images/svencoop.png]] trigger_change_class - dynamically change the classification of the monster.
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
 * [[images/spirit.png]] trigger_command
 * trigger_configure_monster - configure monster's parameters during the game.
 * [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
 * [[images/opfor.png]] trigger_geneworm_hit
-* [[images/svencoop.png]] trigger_hurt_remote
+* [[images/svencoop.png]] trigger_hurt_remote - a point entity, alternative to the trigger_hurt that can deal damage to a specific target.
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * trigger_look - a brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
 * [[images/spirit.png]] trigger_motion
 * [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
 * trigger_mp3audio - plays mp3 audio file from the mod directory.
 * trigger_player_teleport - teleport player from its current position to destination point
-* [[images/svencoop.png]] trigger_random
-* [[images/svencoop.png]] trigger_random_time
-* [[images/svencoop.png]] trigger_random_unique
-* [[images/svencoop.png]] trigger_respawn
+* [[images/svencoop.png]] trigger_random - fire a random target out of the defined set of targets.
+* [[images/svencoop.png]] trigger_random_time - an alias to trigger_random, for compatibility with Sven Co-op.
+* [[images/svencoop.png]] trigger_random_unique - an alias to trigger_random, for compatibility with Sven Co-op.
+* [[images/svencoop.png]] trigger_respawn - respawn player (in multiplayer).
 * [[images/spirit.png]] trigger_sound
-* [[images/spirit.png]] trigger_startpatrol
+* [[images/spirit.png]] trigger_startpatrol - makes a monster to start patrolling on path of path_corners.
 * trigger_timer - continuously fire the same target over random delays.
 * [[images/opfor.png]] trigger_xen_return
 
