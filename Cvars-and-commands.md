@@ -11,7 +11,7 @@
 ## Client cvars
 
 * `cl_viewbob` - disable or enable weapon bobbing.
-* `cl_viewroll` - disable or enable view rolling when player goes sideways.
+* `cl_viewroll` - disable or enable view rolling when player goes sideways (deprecated. Rely on `cl_rollangle` cvar).
 * [[images/cstrike.png]] `cl_weapon_sparks` - whether to create sparks from the bullet impact on the walls.
 * [[images/cstrike.png]] `cl_weapon_wallpuff` - whether to create a puff from the bullet impact on the walls.
 * `cl_muzzlelight` - whether some player weapons produce a dynamic light upon firing.
