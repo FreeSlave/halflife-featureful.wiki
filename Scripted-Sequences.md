@@ -1,4 +1,4 @@
-`scripted_sequence` sometimes is very clunky to use in Half-Life. **Half-Life Featureful SDK** provides a lot of new parameters and flags to get around its limitations, while preserving the original behavior for the sake of compatibility.
+`scripted_sequence` sometimes is very clunky to use in Half-Life. **Featureful SDK** provides a lot of new parameters and flags to get around its limitations, while preserving the original behavior for the sake of compatibility.
 
 #### Non-parametric changes
 
