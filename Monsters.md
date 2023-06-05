@@ -8,7 +8,7 @@ This page describes new implemented monsters and new features of original monste
 
 ## Node graph
 
-Connections now are linked through the closed doors, `func_wall_toggle` and `func_monsterclip` during the node graph building. Monsters still dynamically detect if they can use the connection in the route. E.g. monsters that don't have `Monsterclip` flag don't consider `func_monsterclip` as obstacle. `func_wall_toggle` is ignored when it's turned off.
+Monsters now properly detour `func_breakable` entities, instead of getting stuck if the link between nodes goes through the `func_breakable`.
 
 ## New common features
 
