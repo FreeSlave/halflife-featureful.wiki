@@ -8,7 +8,6 @@ Read how to [[Base the mod on Featureful SDK]].
 
 * All Opposing Force [[monsters|Monsters]] and [[weapons|Weapons]] are implemented, as well as other opfor-specific entities (excluding CTF-related).
 * Some of Spirit of Half-Life features merged into the codebase, e.g. the locus system.
-* Improved Node graph building (e.g. now nodes can connect through doors).
 * Modeled health and HEV chargers and eye scanner from PS2 version of Half-Life are implemented.
 * Introduced many new entities and additional parameters for standard Half-Life entities useful for a mapper. Timers, trigger randomizers. Useful properties for [[monstermaker|Other-entities#monstermaker]], [[scripted_sequence|Scripted-Sequences]] and [[scripted_sentence|Other-entities#scripted_sentence]]. Precise configuration of some [[behavior aspects of monsters|Monsters#new-common-features]].
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
