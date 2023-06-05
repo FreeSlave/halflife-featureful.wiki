@@ -11,6 +11,8 @@
 
 #### New parameters
 
+* `Fire on Possession` - fire a trigger after the monster gets possessed by script.
+* `Fire after moving` - fire a trigger when the scripted movement is done.
 * `Fire on Animation start` allows to sync animation start and firing a trigger (e.g. useful for retina scanner animations). Note that save-load in Half-Life resets the animation, but the trigger is designed to fire only once to avoid unwanted side-effects.
 * `Target's Activator` allows to set activator to either script itself or the possessed monster when triggering a script target at the end of sequence or at the animation start.
 * [[images/spirit.png]] `Turn Target` makes monster face the specified target instead of a script entity.
