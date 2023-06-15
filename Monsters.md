@@ -100,6 +100,14 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 
 Construction worker in orange suit, using `gus.mdl` model and scientist sentences. Compatible with Cleaner's Adventures.
 
+#### Female security guard (monster_barniel)
+
+Female security guard from Azure Sheep.
+
+#### Kate
+
+Kate from Azure Sheep, with support for kick attack.
+
 ### Xen creatures
 
 #### Barnacle (monster_barnacle)
