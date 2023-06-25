@@ -101,6 +101,10 @@
 * [[images/svencoop.png]] New parameter `Obey Trigger Mode` to make train interpret the use-type when triggered.
 * Move sound pitch can be configured.
 
+#### func_wall
+
+* [[images/svencoop.png]] New flag `Use angles` to make the `func_wall` use angles defined in the map source file for the entity. Note that the angle will be applied only in the game, you can't preview the result in the editor.
+
 #### info_player_deathmatch
 
 * [[images/svencoop.png]] Can be turned on and off.
@@ -192,6 +196,8 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * env_streak - generate streaks.
 * [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
 * [[images/svencoop.png]] env_xenmaker
+* func_breakable_effect - invisible non-solid brush entity that can be triggered to create the same effect as from breaking the func_breakable, i.e. sounds and gibs.
+* func_illusionary_toggle - similar to func_wall_toggle, but non-solid.
 * [[images/opfor.png]] info_displacer_earth_target - can be turned on and off.
 * [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
 * [[images/opfor.png]] info_pitworm_steam_lock
