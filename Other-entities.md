@@ -125,7 +125,7 @@
 
 #### multi_manager
 
-* [[images/svencoop.png]] Configuring use-types using delay value suffixes: `#0` for Off, `#1` for On, `#2` for Kill.
+* [[images/svencoop.png]] Configuring use-types using delay value suffixes: `#0` for Off, `#1` for On, `#2` for Kill. In addition to Sven Co-op like suffixes, the following are implemented as alternatives: `#off`, `#on`, `#kill`.
 * [[images/spirit.png]] `Once only` flag to remove multi-manager after it fires all its targets.
 
 #### scripted_sentence
@@ -134,7 +134,7 @@
 * New parameter `Follow action` to make a monster start or stop following upon saying a sentence.
 * More options for `Sound Radius` parameter.
 * New parameter `Target's Activator` allows to set activator to either script itself or the speaking monster when triggering the script target.
-* `Speaker` can be `*locus` for chained scripted sentences.
+* `Speaker` can be `*locus` (`!activator`) for chained scripted sentences.
 * `Require listener` flag to make sentence playable only if listener is present.
 
 #### scripted_sequence
