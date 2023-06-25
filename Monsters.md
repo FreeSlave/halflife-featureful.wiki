@@ -99,6 +99,9 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 #### Construction Worker (monster_gus, monster_gus_dead)
 
 Construction worker in orange suit, using `gus.mdl` model and scientist sentences. Compatible with Cleaner's Adventures.
+Note: this monster is disabled in code by default for the following reasons:
+* The name is questionable. Gus is actually the name of a forklift driver, not a construction worker. The entity name comes from Cleaner's Adventures.
+* Construction workers shouldn't use scientist voicelines in general, and official games don't provide any special voice for them (since they were cut from the game).
 
 #### Female security guard (monster_barniel, monster_barniel_dead)
 
