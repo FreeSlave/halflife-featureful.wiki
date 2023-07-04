@@ -25,6 +25,7 @@
 * `Interruption policy`. The alternative to the `No Interruptions` flag. This can be set to `By Death Only` which would allow to make the script uninterruptable unless the monster dies during the script. The `No Interruptions` flag should be unmasked in order for policy to work.
 * `Search policy`. By default `scripted_sequence` is searching a monster by targetname and then by classname (using the name provided in `Target Monster`). This is usually redundant and can be unwanted. This parameter allows to set whether you want the script to search the monster by targetname only or by classname only.
 * `Apply search radius`. By default search radius is taken into account only when searching for a monster by a classname. This parameter allows to apply the same behavior when searching the monster by the targetname.
+* `TakeDamage policy` - set the monster to be invulnerable or not killable during the script.
 
 #### New flags
 
