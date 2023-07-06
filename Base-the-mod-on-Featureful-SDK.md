@@ -26,7 +26,7 @@ secure "0"
 
 ### Feature configuration
 
-The main point of Featureful SDK is being configurable via a set of configuration files. If you downloaded the repository from github, you can take sample configuration files from the [features](../tree/featureful/features) directory. The configuration files are also included in the release in the mod sample directory.
+The main point of Featureful SDK is being configurable via a set of configuration files. If you downloaded the repository from github, you can copy the [features](../tree/featureful/features) directory into your mod directory. The configuration files are also included in the release in the mod sample directory.
 
 Read the [[Feature-configuration]] wiki page about the files format.
 
