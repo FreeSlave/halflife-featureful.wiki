@@ -1,11 +1,12 @@
 Some features can be adjusted for the mod based on the Half-Life Featureful SDK without rebuilding the game libraries.
 
-Currently there're 4 configuration files.
+The list of featureful configuration files:
 
 * [featureful_client.cfg](../blob/featureful/features/featureful_client.cfg) allows configuring client-side features, like HUD color, allowed client-side cvars and their default values.
 * [featureful_server.cfg](../blob/featureful/features/featureful_server.cfg) allows configuring server-side features, related to different aspects of the game, like monsters and items.
 * [featureful_monsters.cfg](../blob/featureful/features/featureful_monsters.cfg) is the list of enabled custom monsters (i.e. non-standard for the original Half-Life).
 * [featureful_weapons.cfg](../blob/featureful/features/featureful_weapons.cfg) is the list of enabled custom weapons (i.e. non-standard for the original Half-Life).
+* [featureful_exec.cfg](../blob/featureful/features/featureful_exec.cfg) is the config file that gets executed on game dll initialization.
 
 If you modify these files you must restart the game in order for these changes to take effect.
 
@@ -21,11 +22,13 @@ Color parameters can be either the hexadecimal number (e.g. `0x00FFA000`) or RGB
 
 The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a bit different. The comments start with `//` and non-empty lines specify which weapons and monsters should be enabled in the mod.
 
+**featureful_exec.cfg**, unlike others, is a real configuration file, i.e. it will be executed as other .cfg files by the engine. Thus it has a different format compared to other featureful file.
+
 ## Distributing
 
 The files should be put in the mod directory (the same level as the `liblist.gam` file).
 
-If some feature config file is omitted the default parameters will be used in game.
+If some feature config file is omitted or commented out the default parameters will be used in game.
 
 You must disable weapons unused in your mod. Otherwise if you mod is lacking the resources for these weapons there will be a precache error.
 
