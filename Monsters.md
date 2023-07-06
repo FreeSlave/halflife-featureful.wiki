@@ -48,6 +48,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * [[images/opfor.png]] New parameter `Suspicious` to make a monster pre-provoked towards the player.
 * [[images/spirit.png]] New parameter `Refusal Sentence` to substitute the default decline following sentence (when player uses a pre-disaster monster)
 * New parameter `Tolerance level` to configure how easily monster gets provoked by player hits.
+* New parameter `Custom voice pitch`.
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
 * New flag `Don't idle talk to player` to disallow idle speaking to the player.
 * If monster does not have a question sentence group or it's missing from sentences.txt, the monster will not try to start a conversation with other friend. In Half-Life talkmonsters could start conversations even in the absence of question sentences that led to weird situations when other monster answered to unspoken questions.
