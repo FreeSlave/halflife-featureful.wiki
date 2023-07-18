@@ -123,6 +123,10 @@
 * Dead monsters no longer block the spawn point (this needs more testing).
 * New parameter `Spawn delay` to delay monster's spawning upon a monstermaker call. This allows the monstermaker to play its warpball effect before spawning a monster. While the delay is in effect the invisible hull is created to prevent other monsters and players from blocking the monster's spawn (note that other entities like doors and trains still can get in the way).
 
+#### game_counter
+
+* [[images/svencoop.png]] New flag `Fire if over limit`
+
 #### momentary_rot_button
 
 * Entity now respects its master value (in Half-Life it did not care).
