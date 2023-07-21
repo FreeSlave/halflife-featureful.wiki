@@ -79,6 +79,10 @@
 * [[images/svencoop.png]] New parameters `Trigger On Empty` and `Trigger On Recharged`.
 * New parameter `Trigger On First Use`.
 
+#### func_ladder
+
+* [[images/svencoop.png]] Can be turned off and on. New flag `Start Off`.
+
 #### func_tank
 
 * New parameter `Bullet count` to configure a limited number of bullets for tank.
