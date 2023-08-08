@@ -1,4 +1,4 @@
-## Original Half-Life weapon changes
+## Changes to original Half-Life weapons
 
 #### Crowbar (weapon_crowbar)
 
