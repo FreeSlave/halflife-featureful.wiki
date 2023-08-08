@@ -196,37 +196,37 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/spirit.png]] env_dlight - creates a dynamic light.
 * [[images/spirit.png]] [[images/cstrike.png]] env_fog
 * [[images/spirit.png]] env_model
-* env_modeltrain - like env_spritetrain, but with animated model and configurable movement sound.
-* [[images/opfor.png]] env_spritetrain
+* env_modeltrain - similar to func_train, but always non-solid and represented by a single model instead of brushes.
+* [[images/opfor.png]] env_spritetrain - similar to func_train, but always non-solid and represented by a single sprite instead of brushes.
 * [[images/spirit.png]] env_shockwave - creates various wave effects (similar to houndeye's wave attack).
 * env_soundmark - allows to insert a world sound or smell. Some monsters are aware of those.
 * [[images/spirit.png]] env_state - a simpler alternative to multisource, can be used as a master to lock some entities.
 * env_streak - generate streaks.
-* [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template for monstermaker (similarly to env_xenmaker)
-* [[images/svencoop.png]] env_xenmaker
+* [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template effect for monstermaker.
+* [[images/svencoop.png]] env_xenmaker - teleportation effect + optional monster spawn. Can be set as a template effect for monstermaker. This entity was added for compatibility with Sven Co-op. Prefer using env_warpball on your maps.
 * func_breakable_effect - invisible non-solid brush entity that can be triggered to create the same effect as from breaking the func_breakable, i.e. sounds and gibs.
 * func_illusionary_toggle - similar to func_wall_toggle, but non-solid.
 * [[images/opfor.png]] info_displacer_earth_target - can be turned on and off.
 * [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
 * [[images/opfor.png]] info_pitworm_steam_lock
-* [[images/spirit.png]] locus_beam
+* [[images/spirit.png]] locus_beam - create a beam between two Locus Positions.
 * [[images/spirit.png]] monster_target - a fake monster for other monsters to target as if it was their enemy.
-* [[images/spirit.png]] motion_manager
+* [[images/spirit.png]] motion_manager - allows to sync a motion of one entity with another.
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_change_class - dynamically change the classification of the monster.
-* [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
-* [[images/spirit.png]] trigger_command
+* [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue - change the arbitrary value of entity by key. Note that it may bring unexpected results. Don't use this entity unless you absolutely have to.
+* [[images/spirit.png]] trigger_command - execute server command.
 * trigger_configure_monster - configure monster's parameters during the game.
 * [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
 * [[images/opfor.png]] trigger_geneworm_hit
 * [[images/svencoop.png]] trigger_hurt_remote - a point entity, alternative to the trigger_hurt that can deal damage to a specific target.
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * trigger_look - a brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
-* [[images/spirit.png]] trigger_motion
-* [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze
+* [[images/spirit.png]] trigger_motion - sync a motion of one entity with another.
+* [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze - disable player movement and take away the weapon control.
 * trigger_mp3audio - plays mp3 audio file from the mod directory.
 * trigger_player_teleport - teleport player from its current position to destination point
 * [[images/svencoop.png]] trigger_random - fire a random target out of the defined set of targets.
