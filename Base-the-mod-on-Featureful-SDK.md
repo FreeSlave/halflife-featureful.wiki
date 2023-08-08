@@ -1,16 +1,18 @@
 So, you want to port your mod or create a new one using Featureful SDK.
 
-### Download the mod sample
+### Option 1: download the mod sample
 
-This is optional, but might be helpful for a quick start. You can grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases). 
+You can grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases) (download the associated halflife_featureful zip file. Install it like you install other mods, i.e. unpack the archive into your Half-Life directory, so the **featureful** directory ends up being a subdirectory of Half-Life directory.
 
-### Install game libraries
+From now you can edit the **liblist.gam** and rename the directory to whatever you want for your mod.
 
-Note that the latest release may not include the latest version of Featureful SDK game libraries and fgd. Github [Actions](https://github.com/FreeSlave/halflife-featureful) provide the latest artifacts (auto-builds) of game libraries for Windows and Linux.
+The downside is that you may not need all resources packed with a mod sample (e.g. if you don't need all custom weapons and monsters in your mod).
 
-You can also grab SDK source code and build game libraries yourself. The process is described in the [README](../blob/featureful/README.md) of this repository.
+### Option 2: adjust your existing mod directory
 
-Whatever method you choose to get game libraries, you should copy `hl.dll` to the `dlls/` directory of your mod and `client.dll` to the `cl_dlls` directory of your mod. Then adjust the `liblist.gam` of your mod if needed. It should point to "dlls\hl.dll" as gamedll. You can rename the server library if you want.
+If you already have a mod directory or if you created a fresh one, you'll need to copy **cl_dlls/**, **dlls/** and optionally **features/** subdirectories from either the mod sample or from the [automated build](https://github.com/FreeSlave/halflife-featureful/actions) to your mod directory.
+
+Then make sure **liblist.gam** in your mod directory points to `dlls/hl.dll`.
 
 `liblist.gam` example:
 ```
@@ -26,7 +28,11 @@ secure "0"
 
 ### Feature configuration
 
-The main point of Featureful SDK is being configurable via a set of configuration files. If you downloaded the repository from github, you can copy the [features](../tree/featureful/features) directory into your mod directory. The configuration files are also included in the release in the mod sample directory.
+The main point of Featureful SDK is being configurable via a set of configuration files. 
+
+For a quick start you can just copy **features/** subdirectory from a mod sample or an automated build to the directory of your mod.
+
+If you decided to start with a mod sample instead, the subdirectory should be already present.
 
 Read the [[Feature-configuration]] wiki page about the files format.
 
