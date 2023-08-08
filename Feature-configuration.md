@@ -8,6 +8,8 @@ The list of featureful configuration files:
 * [featureful_weapons.cfg](../blob/featureful/features/featureful_weapons.cfg) is the list of enabled custom weapons (i.e. non-standard for the original Half-Life).
 * [featureful_exec.cfg](../blob/featureful/features/featureful_exec.cfg) is the config file that gets executed on game dll initialization.
 
+These files must be placed in the **features/** subdirectory of your mod.
+
 If you modify these files you must restart the game in order for these changes to take effect.
 
 ## File format
