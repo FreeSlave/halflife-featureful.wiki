@@ -6,7 +6,7 @@ You can grab the archive with the mod sample from the [Releases](https://github.
 
 From now you can edit the **liblist.gam** and rename the directory to whatever you want for your mod.
 
-The downside is that you may not need all resources packed with a mod sample (e.g. if you don't need all custom weapons and monsters in your mod).
+The downside is that you may not need all resources packed with a mod sample (e.g. if you don't need all custom weapons and monsters in your mod), so you'll need to manually clear out the unneeded resources if you don't want redundant files in your mod.
 
 ### Option 2: adjust your existing mod directory
 
