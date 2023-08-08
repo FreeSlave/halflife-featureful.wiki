@@ -30,7 +30,8 @@ The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a b
 
 The files should be put in the **features/** subdirectory of your mod directory.
 
-If some feature config file is omitted or commented out the default parameters will be used in game.
+If a feature config file doesn't exist the default parameters will be used in game.
+If some feature in the config file is omitted or commented out, the default behavior will be used.
 
 You must disable weapons unused in your mod. Otherwise if you mod is lacking the resources for these weapons there will be a precache error.
 
