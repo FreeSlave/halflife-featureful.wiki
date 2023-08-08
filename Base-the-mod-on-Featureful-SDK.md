@@ -47,7 +47,7 @@ Decide which of the available [[new weapons|Weapons#new-weapons]] you want to in
 * `events/*.sc` file (the Grapple doesn't need `.sc` file)
 * Additional [[skill cvars|Cvars-and-commands#weapons-cvars]] in skill.cfg.
 
-Open `featureful_weapons.cfg` in your mod directory and configure the list of enabled weapons. The list of all available weapons:
+Open `featureful_weapons.cfg` in your mod directory and configure the list of enabled custom weapons. The list of all available weapons:
 ```
 pipewrench
 knife
@@ -73,7 +73,7 @@ Decide which of available non-standard Half-Life [[monsters|Monsters#monsters-by
 * Additional [[skill cvars|Cvars-and-commands#monster-cvars]] in skill.cfg
 * Some monsters need additional entries in the `sound/sentences.txt`. E.g. Otis needs sentences with `OT_`prefix.
 
-Open `featureful_monsters.cfg` in your mod directory and configure the list of enabled monsters. The list of all available monsters:
+Open `featureful_monsters.cfg` in your mod directory and configure the list of enabled monsters. The list of all available custom monsters:
 ```
 cleansuit_scientist
 rosenberg
