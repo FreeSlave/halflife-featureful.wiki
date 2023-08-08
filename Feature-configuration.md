@@ -28,7 +28,7 @@ The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a b
 
 ## Distributing
 
-The files should be put in the mod directory (the same level as the `liblist.gam` file).
+The files should be put in the **features/** subdirectory of your mod directory.
 
 If some feature config file is omitted or commented out the default parameters will be used in game.
 
