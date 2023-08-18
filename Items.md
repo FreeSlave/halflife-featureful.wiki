@@ -29,17 +29,22 @@
 * Weaponbox has a 'Target' parameter to fire a target when picked up.
 * If weaponbox provides ammo for an exhaustible weapon (e.g. handgrenades), then it will also provide the weapon entity in case the player doesn't have the appropriate weapon.
 
-## New items
+## New pickable items
+
+* [[images/bshift.png]] item_armorvest
+* [[images/bshift.png]] item_helmet
+* item_flashlight - alternative way to acquire flashlight without acquiring a suit.
+* item_nvgs - acquire Night-vision goggles. This is an auxiliary entity that can be spawned via `give` cheat. It doesn't have its own model.
+
+## New world objects
+
+While these are not pickable entities, they share the `item_` prefix in their names.
 
 * [[images/opfor.png]] [[images/svencoop.png]] item_generic
 * [[images/opfor.png]] item_nuclearbomb
-* [[images/bshift.png]] item_armorvest
-* [[images/bshift.png]] item_helmet
 * [[images/decay.png]] item_eyescanner
 * [[images/decay.png]] item_healthcharger
 * [[images/decay.png]] item_recharge
-* item_flashlight - alternative way to acquire flashlight without acquiring a suit.
-* item_nvgs - acquire Night-vision goggles. This is an auxiliary entity that can be spawned via `give` cheat. It doesn't have its own model.
 
 ## New ammo items
 
