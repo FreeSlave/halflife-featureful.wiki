@@ -70,3 +70,5 @@ Entity parameters that have the same meaning but different internal names (we su
 |Entity|Parameter|[[images/spirit.png]] Name in Spirit|[[images/svencoop.png]] Name in Sven Co-op|
 |------|---------|------------------|----------------------|
 |**env_funnel**|Custom sprite|`netname`|`sprite`|
+|**func_train**|Custom move sound|`custommovesnd`|`noise`|
+|**func_train**|Custom stop sound|`customstopsnd`|`noise`|
