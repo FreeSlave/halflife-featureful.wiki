@@ -14,7 +14,17 @@ Read how to [[Base the mod on Featureful SDK]].
 * A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
 * Crossplatform. Support for GoldSource (including old pre-SDL2 versions) and Xash3D-FWGS engines. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
 
-## Features from mods and addons
+## SDK usage in real projects
+
+Half-Life Featureful is not just SDK in vacuum. It's a result of working on the real mods:
+
+* [Half-Life: Field Intensity](https://www.moddb.com/mods/field-intensity) technically uses the same codebase but the current version was released before the feature configuration concept was introduced.
+* [Half-Life: Induction](https://www.moddb.com/mods/half-life-induction) uses this codebase since version 1.3. The Induction source code was released as a [branch](https://github.com/FreeSlave/halflife-featureful/tree/induction) of this repository along with the release of version 1.4.
+* [Half-Life: Hard Duty](https://www.moddb.com/mods/hard-duty-second-edition) - in development, demo available.
+* [The Big Boned and The Curious](https://www.moddb.com/mods/the-big-boned-and-the-curious) - in development, demo available.
+* [Half-Life: Recovery](https://www.moddb.com/mods/half-life-recovery) - in development.
+
+## Compatibility with other mods and addons
 
 Throughout this wiki we use the following icons to mark if the entity, flag, parameter, cvar or some other feature is designed after some other mod or addon. The presence of the marker may not guarantee the full compatibility in terms of entity or cvar behavior, yet the modmaker can expect it to have a similar design and work almost in the same way.
 
