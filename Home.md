@@ -18,7 +18,7 @@ Read how to [[Base the mod on Featureful SDK]].
 
 Half-Life Featureful is not just SDK in vacuum. It's a result of working on the real mods:
 
-* [Half-Life: Field Intensity](https://www.moddb.com/mods/field-intensity) technically uses the same codebase but the current version was released before the feature configuration concept was introduced.
+* [Half-Life: Field Intensity](https://www.moddb.com/mods/field-intensity) technically uses the same codebase but the current version was released before the feature configuration concept was introduced. Practically Field Intensity is the reason why this SDK exists.
 * [Half-Life: Induction](https://www.moddb.com/mods/half-life-induction) uses this codebase since version 1.3. The Induction source code was released as a [branch](https://github.com/FreeSlave/halflife-featureful/tree/induction) of this repository along with the release of version 1.4.
 * [Half-Life: Hard Duty](https://www.moddb.com/mods/hard-duty-second-edition) - in development, demo available.
 * [The Big Boned and The Curious](https://www.moddb.com/mods/the-big-boned-and-the-curious) - in development, demo available.
