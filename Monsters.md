@@ -47,6 +47,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 
 * [[images/opfor.png]] New parameter `Suspicious` to make a monster pre-provoked towards the player.
 * [[images/spirit.png]] New parameter `Refusal Sentence` to substitute the default decline following sentence (when player uses a pre-disaster monster)
+* [[images/spirit.png]] New parameter `Speech Group` to make monster use sentences with a different prefix (e.g. make Barney use OT_ instead BA_ so he would speak like Otis).
 * New parameter `Tolerance level` to configure how easily monster gets provoked by player hits.
 * New parameter `Custom voice pitch`.
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
