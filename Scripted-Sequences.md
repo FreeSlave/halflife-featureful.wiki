@@ -4,6 +4,7 @@
 
 * The game doesn't crash anymore if `scripted_sequence` is deleted while script is played.
 * `Target Monster` can be `!activator` for chained scripted sequences (use in conjunction with `Target's Activator` parameter).
+* Technical change: `scripted_sequence` C++ class (`CCineMonster`) doesn't inherit `CBaseMonster` anymore. Instead, it's based on `CBaseDelay`.
 
 #### New options for existing parameters
 
@@ -26,6 +27,7 @@
 * `Search policy`. By default `scripted_sequence` is searching a monster by targetname and then by classname (using the name provided in `Target Monster`). This is usually redundant and can be unwanted. This parameter allows to set whether you want the script to search the monster by targetname only or by classname only.
 * `Apply search radius`. By default search radius is taken into account only when searching for a monster by a classname. This parameter allows to apply the same behavior when searching the monster by the targetname.
 * `TakeDamage policy` - set the monster to be invulnerable or not killable during the script.
+* `Master` - allows to prevent the monster possession until master entity is unlocked.
 
 #### New flags
 
