@@ -47,6 +47,8 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/spirit.png]] Particle system from Spirit.
 * [[images/cstrike.png]] Smoke effect (like smoke grenades from Counter Strike)
 * [[images/cstrike.png]] Rain and snow effects
+* [[images/cstrike.png]] Grass
+* [[images/svencoop.png]] Splash effects when firing at water (like in Sven Co-op or Day Of Defeat)
 * Support for bigger maps.
 * 3D Skybox implementation.
 * Custom HUD scaling depending on resolution. (implemented in Field Intensity, needs porting)
