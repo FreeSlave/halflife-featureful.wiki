@@ -176,6 +176,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 
 * [[images/svencoop.png]] New parameter `Start Inactive` to make teleport inactive until it's triggered by name.
 * [[images/svencoop.png]] New flags `Keep angles` and `Keep velocity` to keep player's angles and velocity upong teleporting.
+* [[images/svencoop.png]] New flag `Relative Teleport`.
 
 #### xen_spore, xen_plantlight, xen_hair, xen_tree
 
