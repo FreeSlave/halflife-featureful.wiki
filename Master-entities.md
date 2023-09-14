@@ -14,7 +14,7 @@ In Half-Life Featureful SDK global variables can be used as Master entities as w
 
 ### calc_state
 
-Another new entity that can act as a master. `calc_state` takes states of two other entities (e.g. `env_state` or `env_global`) and evaluate the resulting state using the specified logical operator (AND, OR, etc.). Aside from having a Master capability, `calc_state` also can trigger other entities depending on the result of the operation if it's triggered by something else. If `calc_state` is set to target the `env_state` then the latter is basically used as a variable to store the result of the operation, allowing to implement the arbitrary boolean expressions. The `env_global` can be used in a similar fashion if it has `Set State: Obey Use-type` as a trigger mode.
+Another new entity that can act as a master. `calc_state` takes states of two other entities (e.g. `env_state` or `env_global`) and evaluate the resulting state using the specified logical operator (AND, OR, etc.). Aside from having a Master capability, `calc_state` also can trigger other entities depending on the result of the operation if it's triggered by something else. If `calc_state` is set to target the `env_state` then the latter is basically used as a variable to store the result of the operation allowing for the arbitrary boolean expressions. The `env_global` can be used in a similar fashion if it has `Set State: Obey Use-type` as a trigger mode.
 
 ### Other entities as masters
 
