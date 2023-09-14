@@ -19,6 +19,8 @@
 
 * New parameter `Fireball Sprite` to configure the explosion sprite.
 * New parameter `Custom sprite scale` to configure the explosion sprite scale.
+* New flag `No sound` to prevent playing an explosion sound.
+* New flag `Activator is attacker` to send the entity's activator as an attacker when dealing damage (e.g. to make monsters angry at the activator).
 
 #### env_funnel
 
