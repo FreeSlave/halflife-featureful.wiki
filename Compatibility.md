@@ -1,4 +1,4 @@
-This page provides an overview on compatibility of this SDK with existing mods and addons.
+This page provides an overview on compatibility of Featureful SDK with existing mods and addons.
 
 ### [[images/opfor.png]] Opposing Force
 
