@@ -7,6 +7,8 @@
 
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
+* `set_global_state` - set a global variable state (off, on, dead). This is for debugging purposes and it's allowed only when sv_cheats is enabled.
+* `set_global_value` - set a number value associated with a global variable. This is for debugging purposes and it's allowed only when sv_cheats is enabled.
 
 ## Server cvars
 
@@ -14,7 +16,7 @@ The following features are currently implemented as cvars, but they might be cha
 
 * `pushablemode` controls how func_pushables are pushed by a player.
   - 0 is for default Half-Life behavior.
-  - 1 is for g-cont fix (used in some Xash3D mods). Allow player to push pushables by going back, left or right. Prevent excessive acceleration by limiting that `+use` can't be used with a regular push.
+  - 1 is for g-cont fix (used in some Xash3D mods). Allow player to push pushables by going back, left or right. Prevent excessive acceleration by ignoring the effect of `+use` when the regular forward push is applied.
   - 2 is for SoHL-like fix. Prevent excessive acceleration by decreasing the applied speed to the pushable.
 * `pickup_policy` controls how player can pick up items.
   - 0 is by touch only (like in Half-Life).
@@ -227,7 +229,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 * sk_soda - amount of health recovered by soda can. In Half-Life it's hardcoded as 1 for all difficulties.
 * sk_flashlight_drain_time - time in seconds for flashlight to fully drain its battery. By default it's 120 seconds (like in Half-Life).
-* sk_flashlight_charge_time - time in seconds for flashlight to fully recharge. By default its' 20 (like in Half-Life).
+* sk_flashlight_charge_time - time in seconds for flashlight to fully recharge. By default it's 20 (like in Half-Life).
 
 ## Experimental cvars
 
