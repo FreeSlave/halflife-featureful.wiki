@@ -40,3 +40,4 @@ There're few entities that can act as value storage for the result of `calc_eval
 
 * `game_counter` - the stored value will be cast to integer. The counter may fire its target and reste if it hit the limit.
 * `game_number` - the stored value will be preserved as is.
+* `env_global` with `Modify/Set value` trigger mode. The value will be cast to integer.
