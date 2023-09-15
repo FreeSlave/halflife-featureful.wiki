@@ -8,7 +8,7 @@ Featureful SDK adds a new entity `env_state` which is much easier to understand 
 
 ### Globals as masters
 
-In Half-Life Featureful SDK global variables can be used as Master entities as well. Use `env_global` with `Act as Master` spawnflag set. Then set the `env_global` targetname (the entity's name, not the associated global variable name!) as Master for other entity. If the associated global variable state is On, then the Master will be considered enabled. Otherwise (Off and Dead states, or if the global variable was not initialized) it's considered disabled. This allows to implement cross-level masters easily without resorting to using `multisource` or `trigger_auto`.
+In Half-Life Featureful SDK global variables can be used as Master entities as well. Use `env_global` with `Act as Master` spawnflag set. Then set the `env_global` targetname (the entity's name, not the underlying global variable name!) as Master for other entity. If the underlying global variable state is On, then the Master will be considered enabled. Otherwise (Off and Dead states, or if the global variable was not initialized) it's considered disabled. This allows to implement cross-level masters easily without resorting to using `multisource` or `trigger_auto`.
 
 ### calc_state
 
