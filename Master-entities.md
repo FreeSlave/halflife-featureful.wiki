@@ -4,7 +4,7 @@ The only entity capable of being Master in Half-Life is `multisource`. This enti
 
 ### env_state
 
-Half-Life Featureful SDK adds a new entity `env_state` which is much easier to understand and use as a master entity. The entity itself is implemented after the one of the same name from *Spirit Of Half-Life*.
+Featureful SDK adds a new entity `env_state` which is much easier to understand and use as a master entity. The entity itself is implemented after the one of the same name from *Spirit Of Half-Life*.
 
 ### Globals as masters
 
@@ -16,4 +16,4 @@ Another new entity that can act as a master. `calc_state` takes states of two ot
 
 ### Other entities as masters
 
-Most entities can't be used as masters. It's different in *Spirit of Half-Life* where every entity has the associated state and can be used as a master. In Half-Life Featureful SDK we still stick to more classic approach where only few entities have Master capability. This might change in future (preferably it should be a configurable feature though).
+Most entities can't be used as masters. It's different in *Spirit of Half-Life* where every entity has the associated state and can be used as a master. In Featureful SDK we still stick to more classic approach where only few entities have Master capability. This might change in future (preferably it should be a configurable feature though).
