@@ -14,7 +14,7 @@ All entities have a calculable value associated with them - the concept borrowed
 
 ### Locus Ratio
 
-Locus Ratio (or `LR` for short) is a type of entity parameter. `LR` can be either the constant number or a name of another entity. In the latter case the Calc Ratio result of another entity will be used as a number.
+Locus Ratio (or `LR` for short) is a type of entity parameter. In FGD file they're marked with `[LR]` suffix. `LR` parameter can be either a constant number or a name of another entity. In the latter case the Calc Ratio result of another entity will be used as a number.
 The entity that have `LR` parameters can behave differently depending on their values.
 
 Some examples of entities having `LR` parameters:
@@ -22,6 +22,7 @@ Some examples of entities having `LR` parameters:
 * `trigger_push` - can have a speed factor calculable from another entity.
 * `env_shooter` - can have a speed factor calculable from another entity.
 * `calc_ratio` - calculates its own Calc Ratio depending on `LR` parameter.
+* Vector related calc entities (e.g. `calc_subvelocity`) have `LR` parameter for factor. 
 * `calc_eval_number` - see [calc_eval_number](#calc_eval_number).
 * `trigger_compare` - when triggered, compares calculated values of two `LR` parameters and fire the targets accordingly to result.
 
