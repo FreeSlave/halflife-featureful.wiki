@@ -9,6 +9,8 @@
 * `entities_count` - print the current number of entities on the map at console.
 * `set_global_state` - set a global variable state (off, on, dead). This is for debugging purposes and it's allowed only when sv_cheats is enabled.
 * `set_global_value` - set a number value associated with a global variable. This is for debugging purposes and it's allowed only when sv_cheats is enabled.
+* `calc_ratio` - report a Calc Ratio of specified entity.
+* `calc_state` - report state of specified entity (On or Off).
 
 ## Server cvars
 
@@ -30,7 +32,7 @@ The following features are currently implemented as cvars, but they might be cha
 ## Client cvars
 
 * `cl_viewbob` - disable or enable weapon bobbing.
-* `cl_viewroll` - disable or enable view rolling when player goes sideways (deprecated. Rely on `cl_rollangle` cvar).
+* `cl_rollangle` - angle of view rolling when player goes sideways. Set to 0 to disable viewroll.
 * [[images/cstrike.png]] `cl_weapon_sparks` - whether to create sparks from the bullet impact on the walls.
 * [[images/cstrike.png]] `cl_weapon_wallpuff` - whether to create a puff from the bullet impact on the walls.
 * `cl_muzzlelight` - whether some player weapons produce a dynamic light upon firing.
