@@ -6,8 +6,8 @@ All entities have a calculable value associated with them - the concept borrowed
 
 * `game_counter` - the Calc Ratio is the current counter value. Note that `game_counter` holds integer values only.
 * `env_global` - since each global has an integer number associated with them in Featureful SDK, the `env_global` can be used to access this number.
-* Monsters. For them Calc Ratio is the *health* / *max health* fraction.
-* Wall rechargers (health and armor). For them Calc Ratio is the *juice left* / *max juice capacity* fraction.
+* Monsters. For them Calc Ratio is the *health* / *max health* fraction (the the number in [0..1] range).
+* Wall rechargers (health and armor). For them Calc Ratio is the *juice left* / *max juice capacity* fraction (the the number in [0..1] range).
 * `calc_ratio` - Calc Ratio is calculated based on Calc Ratio of another entity.
 * `calc_eval_number` - see [calc_eval_number](#calc_eval_number).
 * `game_number` - Calc Ratio is a stored floating point value.
