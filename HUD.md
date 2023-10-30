@@ -1,4 +1,4 @@
-This page describes various HUD features that can be enabled in compile-time.
+This page describes various HUD features added in Half-Life Featureful SDK.
 
 ### [[images/opfor.png]] [[images/cstrike.png]] Night vision
 
