@@ -22,3 +22,9 @@ mode_crouch     640 hud_mode    0       32      32      32
 mode_jump       640 hud_mode    32      32      32      32
 ```
 Don't forget to increase the value at the beginning of the file by 4! (because we added 4 lines)
+
+### Configuring HUD color
+
+Default HUD color is set by `hud_color` feature in **featureful_client.cfg**.
+There's a command `hud_color` available to a user to customize their HUD color.
+`hud_color default` resets the color to the default value.
