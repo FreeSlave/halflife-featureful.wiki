@@ -42,6 +42,7 @@ The following features are currently implemented as cvars, but they might be cha
 * `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter-Strike nightvision style.
 * `cl_nvgradius_cs` - radius of dynamic light of Counter-Strike like nightvision.
 * `cl_nvgradius_of` - radius of dynamic light of Opposing Force like nightvision.
+* `hud_min_alpha` - the minimum alpha values for HUD parameters like health, armor and ammo.
 
 ## Multiplayer cvars
 
