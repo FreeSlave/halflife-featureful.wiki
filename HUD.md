@@ -10,3 +10,15 @@ Night vision goggles can be enabled instead of standard flashlight. Comes in 2 v
 ### [[images/decay.png]] Move mode
 
 An icon that shows the current movement state of player like in PS2 version of Half-Life.
+In order to enable this icon:
+* Set `movemode.enabled_by_default` to true in **featureful_client.cfg** or set `movemode.configurable` to true. In the latter case whether the icon will be shown will depend on the value of the `hud_draw_movemode` client cvar.
+* Add `mode_stand`, `mode_run`, `mode_crouch` and `mode_jump` sprite definitions in **sprites/hud.txt**. These should refer to the sprite file in your mod and describe the dimensions.
+
+Example (considering the sprite is at **sprites/hud_mode.spr**)
+```
+mode_stand      640 hud_mode    0       0       32      32
+mode_run        640 hud_mode    32      0       32      32
+mode_crouch     640 hud_mode    0       32      32      32
+mode_jump       640 hud_mode    32      32      32      32
+```
+Don't forget to increase the value at the beginning of the file by 4! (because we added 4 lines)
