@@ -3,6 +3,8 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Features
 
 * Configurable layout of weapons slots and positions.
+* Configurable maximum ammo amounts.
+* Configurable amount of ammo loaded in the weapon.
 
 ## Monsters
 
