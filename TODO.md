@@ -22,6 +22,7 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Weapons
 
 * Support for 64 weapons
+* Increase the limit for maximum ammo amount.
 * [[images/svencoop.png]] weapon_minigun
 * [[images/svencoop.png]] weapon_uziakimbo
 * [[images/tfc.png]] Single barrel shotgun
