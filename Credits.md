@@ -12,7 +12,7 @@ In its turn some parts of **Half-Life Featureful SDK** are also based on other p
 
 * [FWGS Team](https://github.com/FWGS) (especially [nekonomicon](https://github.com/nekonomicon) who maintains the [hlsdk-portable](https://github.com/FWGS/hlsdk-portable) repository and gathered a lot of fixes of Half-Life SDK in one place).
 * Various authors who proposed Half-Life SDK fixes (the list is incomplete): [LevShisterov](https://github.com/LevShisterov), [malortie](https://github.com/malortie), [SamVanheer](https://github.com/SamVanheer).
-* **Laurie Cheers** - the original author of Spirit of Half-Life. **Half-Life Featureful SDK** uses a lot of code from SoHL 1.2.
+* **Laurie Cheers** - the original author of Spirit of Half-Life. **Half-Life Featureful SDK** uses a lot of code from SoHL 1.2 in order to implement SoHL entities.
 * Opposing Force entities reimplementations are based on:
 * * The result of the decompilation of the original Opposing Force code.
 * * Works done by [SamVanheer](https://github.com/SamVanheer) (also known as SoloKiller in the community). Especially the reimplementation of ropes.
