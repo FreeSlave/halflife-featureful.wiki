@@ -20,7 +20,7 @@ The comments start with `//`. Features are defined as key-value pairs separated 
 
 Boolean parameters can take values `true`, `yes`, `1` and `false`, `no`, `0`.
 
-Color parameters can be either the hexadecimal number (e.g. `0x00FFA000`) or RGB values separated by spacebars (e.g. `255 160 0`)
+Color parameters can be either the hexadecimal number (e.g. `0xFFA000`) or RGB values separated by spacebars (e.g. `255 160 0`)
 
 The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a bit different. The comments start with `//` and non-empty lines specify which weapons and monsters should be enabled in the mod.
 
