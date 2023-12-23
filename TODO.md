@@ -30,8 +30,11 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/tfc.png]] weapon_grenadelauncher
 * [[images/tfc.png]] weapon_nailgun
 * [[images/tfc.png]] weapon_railgun
+* [[images/tfc.png]] TFC sniper rifle
+* [[images/tfc.png]] Assault cannon
 * [[images/decay.png]] Vortigaunt hands
 * [[images/cstrike.png]] flash grenade - should also make monsters temporarily blind
+* [[images/cstrike.png]] Various weapons from Counter Strike (decide what are the most interesting)
 * [[images/svencoop.png]] Secondary attack for shock roach
 
 ## Other entities
