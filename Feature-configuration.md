@@ -16,7 +16,7 @@ If you modify these files you must restart the game in order for these changes t
 
 The format for **featureful_client.cfg** and **featureful_server.cfg** is basically the same.
 
-The comments start with `//`. Features are defined as key-value pairs separated by spacebars. There're boolean, integer, color and floating-point paramaters.
+The comments start with `//`. Features are defined as key-value pairs separated by spacebars. There're boolean, integer, color and floating-point parameters.
 
 Boolean parameters can take values `true`, `yes`, `1` and `false`, `no`, `0`.
 
@@ -24,7 +24,7 @@ Color parameters can be either the hexadecimal number (e.g. `0xFFA000`) or RGB v
 
 The format for **featureful_monsters.cfg** and **featureful_weapons.cfg** is a bit different. The comments start with `//` and non-empty lines specify which weapons and monsters should be enabled in the mod.
 
-**featureful_exec.cfg**, unlike others, is a real configuration file, i.e. it will be executed as other .cfg files by the engine. Thus it has a different format compared to other featureful file.
+**featureful_exec.cfg**, unlike others, is a real configuration file, i.e. it will be executed as other .cfg files by the engine server-side. Thus it has a different format compared to other featureful file. Usually you want to put some server cvars here. But remember that that these cvars can be overriden by a user's **game.cfg** or changed in console during the game. Our current philosophy regarding that is simple: if the user changes something in the console, he knows what he's doing. Still in future we might provide an option to remove undesired cvars and set the constant values instead.
 
 ## Distributing
 
