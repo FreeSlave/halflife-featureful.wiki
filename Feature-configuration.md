@@ -36,3 +36,23 @@ If some feature in the config file is omitted or commented out, the default beha
 You must disable weapons unused in your mod. Otherwise if you mod is lacking the resources for these weapons there will be a precache error.
 
 You also should disable unused monsters. Even if you don't use some non-standard monster on the mod maps, there can be some errors in console about missing cvars if skill cvars related to this monster are not present in skill.cfg.
+
+## Recommendations
+
+Some features are set by default to conform to the vanilla Half-Life behavior, so there's less chance of breaking the existing maps. However, if your mod utilizes its own maps, it's better to change some options to avoid undesired behaviors.
+
+Here's the list of recommendations for **featureful_server.cfg**:
+
+* Set `items_instant_drop` to `false` to make healthkits and batteries fall from the center of the `func_breakable` instead of appearing on the floor right away.
+* Set `monsters_spawned_named_wait_trigger` to `false` to fix problems with unresponsiveness of the monsters who come from monstermaker and have a targetname.
+* Set `vortigaunt_squad` to `true` so vortigaunts could form squads.
+* Set `bigmomma_wait_fix` to `true` so wait values of `info_bigmomma` are actually used.
+* Set `doors_blocked_recheck` to `true` so doors continue moving in case they crashed the monster to the gibs (instead of returning to "open" position).
+
+Some Half-Life behavior aspects were changed from vanilla to better alternatives by default, as these changes weren't observed to cause troubles. Still, if you're interested, here's the list of server features that are set to be non-vanilla by default (consult [featureful_server.cfg](../blob/featureful/features/featureful_server.cfg) for descriptions):
+
+* `satchels_pickable`
+* `monsters_delegate_squad_leadership`
+* `monsters_eat_for_health`
+* `sentry_retract`
+* Features related to new vortigaunts and bullsquid abilities.
