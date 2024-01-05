@@ -1,5 +1,14 @@
 This page describes various HUD features added in Half-Life Featureful SDK.
 
+### HUD scaling
+
+HUD scales depending on the `hud_scale` cvar. The value 1 means default rendering (no rescaling). The value 0 means autoscaling - the effective scaling will be chosen depending on the screen resolution. 
+
+Notes:
+
+* Rescaling is not available in Software Mode.
+* Xash3D has its own engine-side `hud_scale` cvar. If the engine provides its own cvar, the game library doesn't create one and relyies on the default sprite rendering.
+
 ### [[images/opfor.png]] [[images/cstrike.png]] Night vision
 
 Night vision goggles can be enabled instead of standard flashlight. Comes in 2 variants:
