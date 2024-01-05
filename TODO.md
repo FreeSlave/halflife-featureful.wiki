@@ -56,7 +56,6 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/svencoop.png]] Splash effects when firing at water (like in Sven Co-op or Day Of Defeat)
 * Support for bigger maps.
 * 3D Skybox implementation.
-* Custom HUD scaling depending on resolution. (implemented in Field Intensity, needs porting)
 * Optional frames for usable objects.
 * Ability to build game libraries with server-only weapons (e.g. for singleplayer-only mods)
 * Decorative dangling ropes.
