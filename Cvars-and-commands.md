@@ -42,7 +42,9 @@ The following features are currently implemented as cvars, but they might be cha
 * `cl_nvgstyle` - **0** means Opposing Force nightvision style. **1** means Counter-Strike nightvision style.
 * `cl_nvgradius_cs` - radius of dynamic light of Counter-Strike like nightvision.
 * `cl_nvgradius_of` - radius of dynamic light of Opposing Force like nightvision.
+* `cl_subtitles` - whether to show captions. For mods that use `sound/captions.txt` system.
 * `hud_min_alpha` - the minimum alpha values for HUD parameters like health, armor and ammo.
+* `hud_scale` - change the HUD sprites scale. 1 means original size. 0 means autoscale. Anything above 1 is upscale. Note that HUD scaling doesn't work in Software mode.
 
 ## Multiplayer cvars
 
