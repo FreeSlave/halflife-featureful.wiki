@@ -7,7 +7,7 @@ HUD scales depending on the `hud_scale` cvar. The value 1 means default renderin
 Notes:
 
 * Rescaling is not available in Software Mode.
-* Xash3D has its own engine-side `hud_scale` cvar. If the engine provides its own cvar, the game library doesn't create one and relyies on the default sprite rendering.
+* Xash3D has its own engine-side `hud_scale` cvar. If the engine provides its own cvar, the game library doesn't create one and relies on the default sprite rendering.
 * HUD scaling is not the same as high resolution HUD added in Half-Life anniversary update. Support for larger HUD sprite resolutions will be added to the codebase later.
 
 ### [[images/opfor.png]] [[images/cstrike.png]] Night vision
