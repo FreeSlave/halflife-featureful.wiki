@@ -17,9 +17,9 @@
 The following features are currently implemented as cvars, but they might be changed into the features configurable via `featureful_server.cfg` file.
 
 * `pushablemode` controls how func_pushables are pushed by a player.
-  - 0 is for default Half-Life behavior.
+  - -1 is for defaulf Half-Life behavior before the anniversary update (the excessive acceleration is present).
+  - 0 is for default Half-Life behavior in anniversary update.
   - 1 is for g-cont fix (used in some Xash3D mods). Allow player to push pushables by going back, left or right. Prevent excessive acceleration by ignoring the effect of `+use` when the regular forward push is applied.
-  - 2 is for SoHL-like fix. Prevent excessive acceleration by decreasing the applied speed to the pushable.
 * `pickup_policy` controls how player can pick up items.
   - 0 is by touch only (like in Half-Life).
   - 1 is by pressing +use only.
@@ -45,6 +45,8 @@ The following features are currently implemented as cvars, but they might be cha
 * `cl_subtitles` - whether to show captions. For mods that use `sound/captions.txt` system.
 * `hud_min_alpha` - the minimum alpha values for HUD parameters like health, armor and ammo.
 * `hud_scale` - change the HUD sprites scale. 1 means original size. 0 means autoscale. Anything above 1 is upscale. Note that HUD scaling doesn't work in Software mode.
+* `_satctrl` - the Satchel Charge control scheme. 0 is classic (secondary attack throws more satchels, the detonation is always on the primary attack), 1 is anniversary (throw by primary attack, detonate by secondary attack).
+* `_grenphys` - the Hand Grenade physics. 0 is classic, 1 is anniversary (higher velocity).
 
 ## Multiplayer cvars
 
