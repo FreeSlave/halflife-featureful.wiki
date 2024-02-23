@@ -38,6 +38,6 @@ When `calc_eval_number` is triggered by something else it can store the result o
 
 There're few entities that can act as value storage for the result of `calc_eval_number`.
 
-* `game_counter` - the stored value will be cast to integer. The counter may fire its target and reste if it hit the limit.
-* `game_number` - the stored value will be preserved as is.
+* `game_counter` - the stored value will be cast to integer. The counter may fire its target and reset if it hit the limit.
+* `game_number` - the stored value will be preserved as is. This entity just stores the value and it's expected to be accessed by other entities.
 * `env_global` with `Modify/Set value` trigger mode. The value will be cast to integer.
