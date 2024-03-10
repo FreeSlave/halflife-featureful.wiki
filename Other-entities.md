@@ -219,6 +219,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/spirit.png]] monster_target - a fake monster for other monsters to target as if it was their enemy.
 * [[images/spirit.png]] motion_manager - allows to sync a motion of one entity with another.
 * multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
+* multi_sequence - similar to multi_trigger, but delays are relative to the time the previous target is fired.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
 * [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
