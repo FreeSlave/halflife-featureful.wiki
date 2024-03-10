@@ -21,7 +21,6 @@ This is the list of features that would be nice to have in our codebase. You are
 ## Weapons
 
 * Support for 64 weapons
-* Increase the limit for maximum ammo amount.
 * [[images/svencoop.png]] weapon_minigun
 * [[images/svencoop.png]] weapon_uziakimbo
 * [[images/tfc.png]] Single barrel shotgun
@@ -48,7 +47,6 @@ This is the list of features that would be nice to have in our codebase. You are
 
 ## Client-related features and visual effects
 
-* Add Particle Man implementation into the client.
 * [[images/spirit.png]] Particle system from Spirit.
 * [[images/cstrike.png]] Smoke effect (like smoke grenades from Counter Strike)
 * [[images/cstrike.png]] Rain and snow effects
