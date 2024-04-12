@@ -18,4 +18,4 @@ Other parameters are "Min distance" and "Max distance" which are distances in wo
 
 The parameter "Move preference" allows to set a preferrable move activity (Auto, Walk, Run) where Auto means to chose the default move activity depending on the schedule. E.g. for "Cover or retreat from spot" it's "Run", while for others it's "Walk".
 
-The parameter "Spot preference" sets how to treat the spot entity. 'Entity' requires entity presense at the time the schedule is played. 'Position' means to calculate position of spot entity once and save it as spot for the schedule. This might matter if the spot entity itself can move (e.g. if it's another monster).
+The parameter "Spot preference" sets how to treat the spot entity. 'Entity' requires the presense of the spot entity at the time the schedule is played. 'Position' means to calculate position of spot entity once and save it as spot for the schedule. This might matter if the spot entity itself can move (e.g. if it's another monster).
