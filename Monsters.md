@@ -84,7 +84,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 
 * New parameter 'Gun state' allowing to spawn a security guard with gun drawn.
 * Checks for friendly fire when shooting.
-* Now use alert sentences (BA_ATTACK) when encountering enemy.
+* Now uses alert sentences (BA_ATTACK) when encountering enemy.
 
 #### Cleansuit scientist (monster_cleansuit_scientist) [[images/opfor.png]] [[images/svencoop.png]]
 
