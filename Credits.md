@@ -1,6 +1,6 @@
 ## Crediting Featureful SDK in your mod
 
-If you use **Half-Life Featureful SDK** as a base for your mod or if you borrow some features from this codebase, it's just a matter of good manners to leave the proper credits. There're several ways you can do so:
+If you use **Half-Life Featureful SDK** as a base for your mod or if you borrow some features from this codebase, it's just a matter of good manners to leave the proper credits. There're several ways you can do so (choose whichever you like):
 
 * Include the link to this repository in the *readme* file of your mod.
 * Include the mention of the **Half-Life Featureful SDK** in the ending credits of your mod.
