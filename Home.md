@@ -23,7 +23,7 @@ Half-Life Featureful is not just SDK in vacuum. It's a result of working on the 
 * [Half-Life: Hard Duty](https://www.moddb.com/mods/hard-duty-second-edition) - in development, demo available.
 * [The Big Boned and The Curious](https://www.moddb.com/mods/the-big-boned-and-the-curious) - in development, demo available.
 * [Half-Life: Recovery](https://www.moddb.com/mods/half-life-recovery) - in development.
-* [Half-Life: Military Duty: Operation Firestorm](https://www.moddb.com/mods/military-duty) - in development.
+* [Half-Life: Military Duty - Operation Firestorm](https://www.moddb.com/mods/military-duty) - in development.
 
 ## Compatibility with other mods and addons
 
