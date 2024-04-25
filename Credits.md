@@ -16,5 +16,6 @@ In its turn some parts of **Half-Life Featureful SDK** are also based on other p
 * Opposing Force entities reimplementations are based on:
 * * The result of the decompilation of the original Opposing Force code.
 * * Works done by [SamVanheer](https://github.com/SamVanheer) (also known as SoloKiller in the community). Especially the reimplementation of ropes.
+* ParticleMan re-implementtion is based on code by [SamVanheer](https://github.com/SamVanheer).
 
 If you decide to use the hwgrunt or babygarg models and sounds in your mod then don't forget to credit the Sven Co-op team and ask them for permission to use the resources.
