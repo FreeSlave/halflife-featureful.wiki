@@ -222,6 +222,8 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * multi_sequence - similar to multi_trigger, but delays are relative to the time the previous target is fired.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
+* player_hasitem - check if player has a specified item (suit, flashlight or longjump).
+* player_hasweapon - check if player has a specified weapon.
 * [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_change_class - dynamically change the classification of the monster.
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue - change the arbitrary value of entity by key. Note that it may bring unexpected results. Don't use this entity unless you absolutely have to.
