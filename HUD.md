@@ -32,9 +32,8 @@ Don't forget to increase the value at the beginning of the file by 4! (because w
 
 ### Configuring HUD color
 
-Default HUD color is set by `hud_color` feature in **featureful_client.cfg**.
-There's a command `hud_color` available for a user to customize their HUD color.
+Default HUD color is set by `hud_color` feature in **featureful_client.cfg**. Default HUD color when the player is low on health is set via `hud_color_critical` feature.
+
+There's also a client command `hud_color` available for a user to customize their HUD color.
 E.g. `hud_color 0 160 0` sets the HUD color to green.
 `hud_color default` resets the color to the default value.
-
-There's also `hud_color_critical` feature to set the default 'critical' color (when low on health).
