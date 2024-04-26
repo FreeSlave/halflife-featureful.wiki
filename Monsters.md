@@ -98,15 +98,9 @@ Security guard equipped with desert eagle. Has the same behavioral changes as a 
 
 #### Richard Keller (monster_wheelchair) [[images/decay.png]]
 
-#### Construction Worker (monster_gus, monster_gus_dead)
+#### Generic civilian (monster_civilian)
 
-Construction worker in orange suit, using `gus.mdl` model and scientist sentences. Compatible with Cleaner's Adventures.
-
-Note: this monster is disabled in code by default for the following reasons:
-* The name is questionable. Gus is actually the name of a forklift driver, not a construction worker. The entity name comes from Cleaner's Adventures.
-* Construction workers shouldn't use scientist voicelines in general, and official games don't provide any special voice for them (since they were cut from the game).
-
-If you want to use the construction worker as a monster, you can just use `monster_cleansuit_scientist` with a custom model (`monster_scientist` has an ability to heal the player which is not desirable to have by construction worker of course).
+Generic npc that acts like scientist but doesn't have an ability to heal the player. Requires configuration of model, body, skin and Speech. By default uses the scientist model and sentences. Suitable for making civilian npcs like construction workers, hostages from Counter Strike and unarmed male npcs from Condition Zero Deleted Scenes.
 
 #### Female security guard (monster_barniel, monster_barniel_dead)
 
