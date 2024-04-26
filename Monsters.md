@@ -112,9 +112,13 @@ If you want to use the construction worker as a monster, you can just use `monst
 
 Female security guard from Azure Sheep.
 
+Note: you'll need to add sentences with `BN_` prefix to your `sentences.txt` and put corresponding sounds to your mod directory.
+
 #### Kate (monster_kate, monster_kate_dead)
 
 Kate from Azure Sheep, with support for kick attack.
+
+Note: you'll need to add sentences with `KA_` prefix to your `sentences.txt` and put corresponding sounds to your mod directory.
 
 ### Xen creatures
 
