@@ -1,7 +1,7 @@
 ## Client Commands
 
 * `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
-* [[images/cstrike.png]] `nightvision` - toggle nightvision (useful if player has both flashlight and nightvision to differentiate between two. If player has nightvision only it gets toggled via the same impulse command as flashlight).
+* [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
 
 ## Server commands
