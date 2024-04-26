@@ -28,7 +28,7 @@ This entity can be used as a master. If player has a specified item, the state i
 
 ### player_hasweapon
 
-Similar to player_hasitem, but it checks if player has a specified weapon.
+Similar to `player_hasitem`, but it checks if player has a specified weapon.
 
 ### Other entities as masters
 
