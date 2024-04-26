@@ -1,6 +1,7 @@
 ## Client Commands
 
 * `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
+* `hud_color` - change the current HUD color.
 * [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
 
