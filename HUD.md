@@ -17,6 +17,11 @@ Night vision goggles can be enabled instead of standard flashlight. Comes in 2 v
 * Classic Opposing Force night vision.
 * Counter-Strike like night vision.
 
+In order to enable NVG set `suit_light` feature in **featureful_server.cfg** to `nvg`.
+You should also configure the `nvg_sound_on` and `nvg_sound_off` features - they must refer to sounds.
+
+In **featureful_client.cfg** you can configure the NVG parameters and whether the NVG style should be configurable by cvar.
+
 ### [[images/decay.png]] Move mode
 
 An icon that shows the current movement state of player like in PS2 version of Half-Life.
