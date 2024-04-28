@@ -71,4 +71,4 @@ Entity parameters that have the same meaning but different internal names (we su
 |------|---------|------------------|----------------------|
 |**env_funnel**|Custom sprite|`netname`|`sprite`|
 |**func_train**|Custom move sound|`custommovesnd`|`noise`|
-|**func_train**|Custom stop sound|`customstopsnd`|`noise`|
+|**func_train**|Custom stop sound|`customstopsnd`|`noise1`|
