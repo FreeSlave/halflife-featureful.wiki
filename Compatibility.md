@@ -6,14 +6,14 @@ This SDK implements all singleplayer Opposing Force features and can be compiled
 
 * All Opposing Force monsters, weapons and singleplayer entities are implemented.
 * Opfor nightvision is implemented.
-* The Opposing Force campaign is fully playable.
+* The Opposing Force campaign is fully playable (if SDK is configured right).
 * Third-party mods may experience some quirks when running on this SDK due to small differences in entity implementations, but should work for the most part.
 * CTF support is **not** implemented.
 * Client and server are **not** interchangable with ones from Opposing Force.
 
 ### [[images/bshift.png]] Blue Shift
 
-Blue Shift is fully playable. However if you want to run Blue Shift maps in your mod you need to convert them to regular bsp format with **BShiftBSPConverter**.
+Blue Shift is fully playable (if SDK is configured right). However if you want to run Blue Shift maps in your mod you need to convert them to regular bsp format with **BShiftBSPConverter**.
 
 ### [[images/spirit.png]] Spirit of Half-Life
 
@@ -60,7 +60,7 @@ There's a difference in default behavior of some entities.
 
 Some features exist in Spirit of Half-Life and Sven Co-op, but they are implemented using different means. When possible, we support both ways and that leads to duplication.
 
-|Entity|Feature|[[images/spirit.png]] Spirit implemenetation|[[images/svencoop.png]] Sven Co-op implemenetation|
+|Entity|Feature|[[images/spirit.png]] Spirit implementation|[[images/svencoop.png]] Sven Co-op implemenetation|
 |------|-------|--------------------------------------------|------------------------------------------------|
 |**func_door**|Configuring door to behave like if it didn't have a name|`Force Touchable` flag|`Ignore Targetname` parameter|
 
