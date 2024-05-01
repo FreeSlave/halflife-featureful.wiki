@@ -242,6 +242,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/svencoop.png]] trigger_random_time - an alias to trigger_random, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_random_unique - an alias to trigger_random, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_respawn - respawn player (in multiplayer).
+* trigger_skill_test - fire a trigger depending on the current game difficulty.
 * [[images/spirit.png]] trigger_sound
 * [[images/spirit.png]] trigger_startpatrol - makes a monster to start patrolling on path of path_corners.
 * trigger_timer - continuously fire the same target over random delays.
