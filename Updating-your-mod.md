@@ -12,7 +12,7 @@ The thing that you absolutely want to copy from the sample mod to your own mod d
 
 ### Step 2: using new fgd
 
-Make sure you use the new fgd provided with the sample mod (**halflife_featureful.fgd**).
+For mapping: make sure you use the new fgd provided with the sample mod (**halflife_featureful.fgd**).
 
 ### Step 3: applying new features
 
