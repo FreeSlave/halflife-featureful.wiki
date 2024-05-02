@@ -1,6 +1,6 @@
 Let's say, your mod is already based on Half-Life Featureful and the new version of SDK came out. You downloaded the new release and it might be tempting to just update the contents of your mod with the contents of **featureful** directory of the sample mod, but do not hurry!
 
-### Use your own mod directory
+### Step 0: use your own mod directory
 
 I hope you don't use the **featureful** directory for your mod development. There're several reasons not to do so.
 
@@ -8,7 +8,7 @@ You could have used the sample mod as a base for your own mod when you first dec
 
 ### Step 1: copy dlls
 
-The thing that you absolutely want to copy from the sample mod is **dlls** and **cl_dlls** directories. They contain game libraries that implement all the new features.
+The thing that you absolutely want to copy from the sample mod to your own mod directory is **dlls** and **cl_dlls** directories. They contain game libraries that implement all the new features.
 
 ### Step 2: using new fgd
 
