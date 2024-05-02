@@ -30,6 +30,10 @@ This entity can be used as a master. If player has a specified item, the state i
 
 Similar to `player_hasitem`, but it checks if player has a specified weapon.
 
+### trigger_compare
+
+The state depends on the result of chosen comparison.
+
 ### Other entities as masters
 
 Most entities can't be used as masters. It's different in *Spirit of Half-Life* where every entity has the associated state and can be used as a master. In Featureful SDK we still stick to more classic approach where only few entities have Master capability. This might change in future (preferably it should be a configurable feature though).
