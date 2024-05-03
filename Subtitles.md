@@ -1,5 +1,7 @@
 Half-Life Featureful has a subtitles (captions) system allowing for showing texts as the scripted voice line is played.
 
+Captions are not showing for the regular sentences spoken by monsters (e.g. idle voicelines) to avoid littering the screen with too much text.
+
 ### Defining captions profiles
 
 Caption profile defines the color of the captions.
