@@ -56,9 +56,9 @@ SC_EXAMPLE !15 ^3 sc This message is delayed by 3 seconds and forced to be shown
 
 Captions reside fully on the client. The server only sends the caption identifier and the duration. This allows different clients to have different captions (e.g. localized for their chosen language) in the multiplayer environment.
 
-### Configuring the font size
+### Configuring the font
 
-The captions are rendered with the same font as console and chat messages on the screen. This font is defined in the **resource/TrackerScheme.res** file. The `"EngineFont"` entry allows configuring the fond size depending on the client screen size.
+The captions are rendered with the same font as console and chat messages on the screen. This font is defined in the **resource/TrackerScheme.res** file. The `"EngineFont"` entry allows configuring the font size depending on the client screen size.
 
 Example:
 
