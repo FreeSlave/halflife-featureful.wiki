@@ -44,6 +44,8 @@ SENTENCE_NAME !duration ^delay profile Text
 
 `^delay` (optional) is the delay before showing the caption (in seconds). Useful if the start of the sentence doesn't include any words (e.g. in Half-Life: Induction it's used for phone calls as there're beep sounds at the start of the sentence).
 
+`profile` is a 2-letter profile name from **sound/captions_profiles.txt** (see above).
+
 Example:
 
 ```
