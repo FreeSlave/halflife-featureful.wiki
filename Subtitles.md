@@ -51,3 +51,7 @@ Example:
 ```
 SC_EXAMPLE !15 ^3 sc This message is delayed by 3 seconds and forced to be shown for 15 seconds despite its length or the duration defined in scripted_sentence.
 ```
+
+### Captions are client-side
+
+Captions reside fully on the client. The server only sends the caption identifier and the duration. This allows different clients to have different captions (e.g. localized for their chosen language) in the multiplayer environment.
