@@ -41,10 +41,11 @@ SENTENCE_NAME !duration ^delay profile Text
 ```
 
 `!duration` (optional) is the forced duration of the caption (in seconds). Use it if you don't want to rely on the duration specified in the `scripted_sentence` or automatic calculation of the hold time.
+
 `^delay` (optional) is the delay before showing the caption (in seconds). Useful if the start of the sentence doesn't include any words (e.g. in Half-Life: Induction it's used for phone calls as there're beep sounds at the start of the sentence).
 
 Example:
 
 ```
-SC_EXAMPLE !15 ^3 sc This message is delayed by 3 seconds and forced to be shown for 15 seconds.
+SC_EXAMPLE !15 ^3 sc This message is delayed by 3 seconds and forced to be shown for 15 seconds despite its length or the duration defined in scripted_sentence.
 ```
