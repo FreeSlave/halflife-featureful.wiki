@@ -34,7 +34,7 @@ For a quick start you can just copy **features/** subdirectory from a mod sample
 
 If you decided to start with a mod sample instead, the subdirectory should be already present.
 
-Read the [[Feature-configuration]] wiki page about the files format.
+From now you can configure various aspects of the game by editing the configuration files in **features/** directory (e.g. change the default HUD color or change the flashlight to NVG). Read the [[Feature-configuration]] wiki page about the files format.
 
 ### Enabling custom weapons
 
