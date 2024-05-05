@@ -53,7 +53,7 @@ Read [[Compatibility]] for more detailed overwiew.
 **A:** There's no strict roadmap, but you can look at the [[TODO]] list.
 
 **Q:** Is it well-tested?  
-**A:** The mod [Field Intensity](https://www.moddb.com/mods/field-intensity) is based on the same code, but the ability to adjust features via configuration files is a recent change and it's not present in the mod, so this particular detail needs to be tested better.
+**A:** The mods [Field Intensity](https://www.moddb.com/mods/field-intensity) and [Half-Life: Induction](https://www.moddb.com/mods/half-life-induction) are based on the same code. There're also several mods in development using this SDK. So one can say it's pretty well tested and continuously being tested in the new projects.
 
 **Q:** If Field Intensity uses the same codebase, why Featureful SDK lacks some of FI additions like objectives interface and improved squad mechanic?  
 **A:** Some of these features were quite experimental and not ready to be merged back into the main codebase. Some of them are made for Field Intensity only and probably won't be merged back at all.
