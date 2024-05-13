@@ -19,6 +19,8 @@ It's also recommended to set `Delay before spawn` parameter to define the delay 
 
 The `Warp at monster's...` allows to control the warpball effects position: at the center of the monster's body or at the monster's origin. The origin is usually at the monster's feet so it's better to leave it to be the center.
 
+Note: technically you can also use `env_xenmaker` as a warpball template. But this entity was added only for compatibility with Sven Co-op. Always prefer using `env_warpball`.
+
 ### New flags
 
 * [[images/svencoop.png]] `Auto size BBox` enables a more precise calculation of free area when checking if monster fits the area. This flag is ticked by default in fgd. Without this flag the monstermaker will use a rough calculation which often exaggerates the real size of the monster thus not allowing a monster to spawn even if they would have enough space to fit.
