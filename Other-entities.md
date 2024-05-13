@@ -118,17 +118,7 @@
 
 #### monstermaker
 
-* Flag `Start ON` is working now (was bugged in Half-Life).
-* [[images/svencoop.png]] New flag `Cyclic backlog` for keeping track of the number of monsters who could not be spawned at the time of monstermaker's calling in order to spawn them later.
-* [[images/svencoop.png]] New flag `Auto size BBox` for a more precise calculation of free area when checking if monster fits the area.
-* New parameter `warpball` to set a warpball template (either `env_warpball` or `env_xenmaker` entity) in order to automatically play teleportation effects on monster spawn.
-* Can set custom health, body, skin, blood color, relationship class, gibs and model for spawned monsters.
-* New flag `No ground check`. The hack to remove the check for space under the monstermaker. Useful for spawning flying monsters or monsters that should fall.
-* New parameter `Warp at monster's...` for better control of warpball effects position.
-* New parameter `Position to place monster at` for a dynamic monster spawn position.
-* New flag `Align to player` to make the spawned monster align towards the player.
-* Dead monsters no longer block the spawn point (this needs more testing).
-* New parameter `Spawn delay` to delay monster's spawning upon a monstermaker call. This allows the monstermaker to play its warpball effect before spawning a monster. While the delay is in effect the invisible hull is created to prevent other monsters and players from blocking the monster's spawn (note that other entities like doors and trains still can get in the way).
+See [[Monstermaker]].
 
 #### game_counter
 
