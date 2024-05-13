@@ -2,7 +2,7 @@ This page will describe the problems the modmaker can encounter while using Gold
 
 ## I can't find func_detail, info_texlights, etc. in the entity list
 
-You should add **zhlt.fgd** to your game profile configuration in the editor. `func_detail`, `info_texlights`, etc. are compiler-specific entities and the Featureful SDK doesn't intefere with what external utilities you want to use, so these entities are not included in the **halflife_featureful.fgd**.
+You should add **zhlt.fgd** to your game profile configuration in the editor. `func_detail`, `info_texlights`, etc. are compiler-specific entities and the Featureful SDK doesn't intefere with what external tools you want to use, so these entities are not included in the **halflife_featureful.fgd**.
 
 ## Model 'modelname' failed to precache because the item count is over the 512 limit
 
