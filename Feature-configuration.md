@@ -48,6 +48,7 @@ Here's the list of recommendations for **featureful_server.cfg**:
 * Set `vortigaunt_squad` to `true` so vortigaunts could form squads.
 * Set `bigmomma_wait_fix` to `true` so wait values of `info_bigmomma` are actually used.
 * Set `doors_blocked_recheck` to `true` so doors continue moving in case they crashed the monster to the gibs (instead of returning to "open" position).
+* Set `door_rotating_starts_open_fix` to `trure` to fix the bug with func_door_rotating becoming unresponsive after the first use if it has `Starts Open` spawnflag.
 
 Some Half-Life behavior aspects were changed from vanilla to better alternatives by default, as these changes weren't observed to cause troubles. Still, if you're interested, here's the list of server features that are set to be non-vanilla by default (consult [featureful_server.cfg](../blob/featureful/features/featureful_server.cfg) for descriptions):
 
