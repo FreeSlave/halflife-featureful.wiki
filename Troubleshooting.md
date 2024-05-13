@@ -14,3 +14,4 @@ If your map hits this limit, there's a number of ways to decrease the number of 
 * Merge some `func_wall` and `func_illusionary` entities into one entity if they have the same properties. E.g. you might have some nearby railing done with several `func_illusionary` - merge them into one entity. Thus it will be counted as only one model.
 * If your map uses a lot of prop models (i.e. static models made to fill the environment), you can combine these models into one model with many submodels (bodies). This require changing your resources so it's far from ideal.
 * Weapons are always getting precached (to allow them in the `impulse 101` command). And each weapon precaches at least 3 models (p_, v_ and w_). So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**)
+* Split the map into two. Sometimes there's just no other way to overcome GoldSource limitations.
