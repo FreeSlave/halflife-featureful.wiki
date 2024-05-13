@@ -1,0 +1,16 @@
+This page will describe the problems the modmaker can encounter while using GoldSource and the Featureful SDK specifically.
+
+## I can't find func_detail, info_texlights, etc. in the entity list
+
+You should add **zhlt.fgd** to your game profile configuration in the editor. `func_detail`, `info_texlights`, etc. are compiler-specific entities and the Featureful SDK doesn't intefere with what external utilities you want to use, so these entities are not included in the **halflife_featureful.fgd**.
+
+## Model 'modelname' failed to precache because the item count is over the 512 limit
+
+The engine has a limit on the number of models it can handle on a map. The more different models your map uses the more likely it will hit the limit. Each brush entity is counted to the limit as well since brush entities are also considered as models and they're precached by the engine just like .mdl models.
+
+If your map hits this limit, there's a number of ways to decrease the number of models used.
+
+* If some `func_wall` or `func_illusionary` doesn't have special properties (like custom render parameters or the targetname some other entities refer to them with) you can turn them info `func_detail`. It's not a real in-game entity, it exists only during the map compilation. Every `func_detail` becomes the part of the world geometry and thus they are precached as separate models.
+* Merge some `func_wall` and `func_illusionary` entities into one entity if they have the same properties. E.g. you might have some nearby railing done with several `func_illusionary` - merge them into one entity. Thus it will be counted as only one model.
+* If your map uses a lot of prop models (i.e. static models made to fill the environment), you can combine these models into one model with many submodels (bodies). This require changing your resources so it's far from ideal.
+* Weapons are always getting precached (to allow them in the `impulse 101` command). And each weapon precaches at least 3 models (p_, v_ and w_). So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**)
