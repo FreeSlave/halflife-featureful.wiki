@@ -4,6 +4,10 @@ This page will describe the problems the modmaker can encounter while using Gold
 
 You should add **zhlt.fgd** to your game profile configuration in the editor. `func_detail`, `info_texlights`, etc. are compiler-specific entities and the Featureful SDK doesn't intefere with what external tools you want to use, so these entities are not included in the **halflife_featureful.fgd**.
 
+## I got some invisible walls on the map and some brush entities got wrong render properties
+
+You probably recompiled the map with entities only (`-onlyents`). If the internal order of entities on the map has changed (e.g. you removed some entities) and you recompiled entities only, the brush entities might get properties of other brush entities. Try the standard compilation process and see if the issue is gone.
+
 ## Model 'modelname' failed to precache because the item count is over the 512 limit
 
 The engine has a limit on the number of models it can handle on a map. The more different models your map uses the more likely it will hit the limit. Each brush entity is counted to the limit as well since brush entities are also considered as models and they're precached by the engine just like .mdl models.
