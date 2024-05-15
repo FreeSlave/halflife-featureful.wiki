@@ -29,3 +29,7 @@ So, just add and configure those features that you find useful.
 Sometimes the new release of the sample mod includes new configuration files serving as example on configurataion of some new aspect introduced in Half-Life Featureful. For example, the sample mod contains **sound/captions.txt** related to the captions system. These files serve just as an example. You don't need to copy them to your mod, but it's good idea to examine these files to learn their format in case you find the feature useful.
 
 Again, new optional files are usually described in the changelog.
+
+### Notes
+
+The new version of Half-Life Featureful is generally not compatible with the save files created previously. It means that you shouldn't expect the old saves to work correctly. If your mod has been released already and you want to update it with the new release of Half-Life Featureful, you should warn users about possible breakage of the save files.
