@@ -51,6 +51,8 @@
 * New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
 * `Relative to attack` option is now working as intended (was buggy in Half-Life).
 * `Not solid` flag to make breakable non-solid (can be destroyed only with trigger).
+* `Smoke trails on gibs` flag to add gray particle trails on gibs (using the default effect from the engine).
+* `Transparent gibs` flag to make gibs semi-transparent.
 
 #### func_button, func_rot_button
 
