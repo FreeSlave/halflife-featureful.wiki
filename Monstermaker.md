@@ -7,19 +7,7 @@ Monstermaker got many new parameters and capabilities in **Featureful SDK**.
 
 ### Warpball effects
 
-A warpball is a visual teleportation effect often used in Half-Life series when the alien monster spawns. In Half-Life such effect usually was implemented as a combination of `env_sprite`, `env_beam` and a couple of `ambient_generic` entities. Featureful SDK aims at helping the mapper so it implements the `env_warpball` - a single entity that can produce all the needed effects. Then, it goes even further - providing a way to link the monstermaker to the warpball, so the effect will play automatically on each monster spawn.
-
-1. Place an `env_warpball` entity somewhere.
-2. Give it a name.
-3. Put this name in the `Warpball template` parameter of the monstermaker.
-
-The same warpball template can be reused among many monstermakers. So you can place one env_warpball that will be used, for example, by vortigaunts and bullsquids spawns. Then place another env_warpball, configure it to be smaller or a different color and use it with all monstermakers that spawn headcrabs and houndeyes.
-
-It's also recommended to set `Delay before spawn` parameter to define the delay between the start of the warpball effect and the monster spawn. The player will have some time to react to the incoming portal before the actual monster appears. The numbers between 0.3 and 0.5 are good. While the delay is in effect the invisible hull is created to prevent other monsters and players from blocking the monster's spawn (note that other entities like doors and trains still can get in the way).
-
-The `Warp at monster's...` allows to control the warpball effects position: at the center of the monster's body or at the monster's origin. The origin is usually at the monster's feet so it's better to leave it to be the center.
-
-Note: technically you can also use `env_xenmaker` as a warpball template. But this entity was added only for compatibility with Sven Co-op. Always prefer using `env_warpball`.
+Read [[Warpball templates]]
 
 ### New flags
 
