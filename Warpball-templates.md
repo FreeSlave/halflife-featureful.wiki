@@ -46,7 +46,9 @@ Example:
 
 The `monstermaker` which has `auto` as a value for the `Warpball template` parameter will choose the template depending on the monster's classname it's going to spawn. In this particular example the monstermakers that spawn alien grunts will use a `xen_big` warpball template and the monstermakers that spawn headcrabs will use a `xen_small` template. The `default` property allows to define which template should be used if the monster's classname is not in the list.
 
-This allows a level designer to care less about the template they want to choose for the particular monster as they can just rely on the `auto`.
+Entity mappings allow a level designer to care less about the template they want to choose for the particular monster as they can just rely on one mapping, e.g. `auto`.
+
+The `auto` is not some hardcoded property. The user can give it a different name or define other entity mappings.
 
 ### Templates
 
