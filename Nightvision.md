@@ -3,14 +3,16 @@
 Featureful SDK implements two styles of Night vision goggles:
 
 * Classic Opposing Force night vision (requires **sprites/of_nv_b.spr** resource in the mod directory).
-* Counter-Strike like night vision.
+* Counter Strike like night vision.
+
+The Counter Strike style is usually better accepted by players, so it's the default option in Featureful SDK.
 
 ### Enabling and configuring NVG
 
 In order to let player have NVG instead of the flashlight set `suit_light` feature in **featureful_server.cfg** to `nvg`.
 You should also configure the `nvg_sound_on` and `nvg_sound_off` features - they must refer to sounds.
 
-In **featureful_client.cfg** you can configure the NVG parameters (like color, brightness) and whether the NVG style can be chosen by player with the help of the `cl_nvgstyle` cvar. Opposing Force and Counter Striker NVG parameters are configured separately.
+In **featureful_client.cfg** you can configure the NVG parameters (like color, brightness) and whether the NVG style can be chosen by player with the help of the `cl_nvgstyle` cvar. Opposing Force and Counter Strike NVG parameters are configured separately.
 
 ### Allowing both flashlight and NVG
 
