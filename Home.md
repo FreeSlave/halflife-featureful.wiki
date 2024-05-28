@@ -12,6 +12,7 @@ Read how to [[Base the mod on Featureful SDK]].
 * Introduced many new entities and additional parameters for standard Half-Life entities useful for a mapper. Timers, trigger randomizers. Useful properties for [[monstermaker|Monstermaker]], [[scripted_sequence|Scripted-Sequences]] and [[scripted_sentence|Other-entities#scripted_sentence]]. Precise configuration of some [[behavior aspects and properties of monsters|Monsters#new-common-features]], including per-monster [[sound replacement|Sound-replacement]].
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
 * A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
+* Configurable [[warpball effects|Warpball-templates]] for monstermakers.
 * [[Subtitles]] system.
 * [[HUD scaling|HUD#hud-scaling]]
 * Crossplatform. Support for GoldSource (including old pre-SDL2 versions) and Xash3D-FWGS engines. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
