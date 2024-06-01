@@ -133,20 +133,31 @@ Example of the named template:
 `light` defines parameters for the dynamic light.
 
 * `color` - RGB value.
-* `radius`
+* `radius` (default provided or inherited if not explicitly set)
+* `life` - duration in seconds (default provided or inherited if not explicitly set)
 
 Set "light" to null if you don't want a dynamic light effect.
 
 `shake` defines the shake effect.
 
 * `radius`
-* `duration`
+* `duration` (must be higher than 0 to enable the shake).
 * `frequency`
 * `amplitude`
 
 Refer to [env_shake](https://twhl.info/wiki/page/env_shake) documentation to understand the meaning of these parameters.
 
-Set "shake" to null if you don't want the shaking effect.
+By default the warpball effect doesn't have shake.
+
+`ai_sound` defines the optional AI sound produced when the effect starts (e.g. to attract other monsters' attention).
+
+* `type` - the type of AI sound. Possible values are `combat` and `danger`.
+* `duration` - duration of sound.
+* `radius` - the effective radius.
+
+By default the warpball effect doesn't make AI sounds.
+
+"sound1", "sound2", "sprite1", "sprite2", "light", "shake" and "ai_sound" can be set to `null` to disable the particular aspect of the warpball effect inherited from the base template.
 
 `spawn_delay` - the delay (in seconds) between the start of the warpball effect and the spawn of the monster. This is not a part of the visual or sound effects, but it's convenient to define it in the template, so all monstermakers that use the warpball template will have this delay before monster spawn.
 The `monstermaker` instance can redefine the delay by providing the `Delay before spawn` parameter.
