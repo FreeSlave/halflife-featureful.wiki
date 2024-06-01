@@ -222,6 +222,6 @@ The RGB color can be defined in three ways:
 
 #### Range
 
-Each range property can be either a number or a string that consists of two numbers separated by `,` symbol, e.g. "95,100" where the first number is a minumum value and the second number is a maximum value. If there're two numbers define the result will be randomized using the provided minimum and maximum values.
+Each range property can be either a number or a string that consists of two numbers separated by `,` symbol, e.g. "95,100" where the first number is a minumum value and the second number is a maximum value. If there're two numbers defined the result will be randomized using the provided minimum and maximum values.
 
 The ranges can be either integer or floating (allowing fractional numbers). E.g. "pitch" in sound definitions should be integer, and "life" in the beam definition can be fractional.
