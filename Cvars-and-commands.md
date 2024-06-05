@@ -50,7 +50,7 @@ The following features are currently implemented as cvars, but they might be cha
 * `hud_scale` - change the HUD sprites scale. 1 means original size. 0 means autoscale. Anything above 1 is upscale. Note that HUD scaling doesn't work in Software mode.
 * `_satctrl` - the Satchel Charge control scheme. 0 is classic (secondary attack throws more satchels, the detonation is always on the primary attack), 1 is anniversary (throw by primary attack, detonate by secondary attack).
 * `_grenphys` - the Hand Grenade physics. 0 is classic, 1 is anniversary (higher velocity).
-* `cl_motd_vgui` - whether the VGUI MOTD interface is preferred over the non-VGUI one (used in multiplayer).
+* `cl_motd_vgui` - whether the VGUI interface is preferred for MOTD (Message Of The Day) over the non-VGUI one (used in multiplayer). The client library must be built with VGUI support.
 
 ## Multiplayer cvars
 
