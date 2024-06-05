@@ -1,0 +1,89 @@
+The inventory is a part of player's data. Each inventory item has a name and the associated item count and can be rendered in HUD as a sprite.
+
+Inventory items don't affect the gameplay on their own. It's just a tool for the level designer to introduce the custom player resource. Such examples include security cards and other quest items which usefullness is fully defined by the mapper.
+
+![inventory](https://github.com/FreeSlave/halflife-featureful/assets/5596503/03b459cb-a0ac-494a-9075-9796ecf88c08)
+
+Note that the current system is designed with only singleplayer in mind. There's no way for a player to drop an item, there's no way to check if the player who carries the item has left the game, etc.
+
+### Defining inventory items
+
+Inventory items are defined in the **templates/inventory.json**. Currently the only parameter configurable about how the inventory items are handled is the item max count.
+
+Example:
+
+```json
+{
+    "items": {
+        "longjump": {
+            "max_count": 1
+        },
+        "battery_blue": {
+            "max_count": 5
+        },
+        "battery_red": {
+            "max_count": 5
+        },
+        "security_card": {
+            "max_count": 4
+        }
+    }
+}
+```
+
+This example defines 4 inventory items. The `max_count` defines how many duplicates of the item player normally is allowed to obtain. By default the max count is unlimited. It's not required to define the inventory item in the **templates/inventory.json** but it's the only way to set the max count limit per item.
+
+Note that currently the number of *different* items player can carry at the same time is 8.
+
+### HUD
+
+The way the inventory items are shown in HUD is defined in the **sprites/hud_inventory.json**. This allows to set the associated HUD sprite, its color and (to some extent) its position on the screen.
+
+Example:
+
+```json
+{
+    "default_sprite_alpha": 225,
+    "text_alpha": 200,
+    "items": {
+        "battery_blue": {
+            "sprite": "item_battery",
+            "position": "bottom",
+            "color": "0 100 255"
+        },
+        "battery_red": {
+            "sprite": "item_battery",
+            "position": "bottom",
+            "color": "255 0 0"
+        },
+        "longjump": {
+            "sprite": "item_longjump",
+            "position": "topleft"
+        },
+        "security_card": {
+            "sprite": "item_security",
+            "position": "topright"
+        }
+    }
+}
+```
+
+This example defines the default sprite alpha (opacity), the text alpha (opacity for item counts) render parameters for 4 items.
+
+The `sprite` property should refer to the name from the **sprites/hud.txt**.
+
+The `color` can be either 3 RGB numbers or hexadecimal value starting with `#` or `0x`, e.g. "#00C864".
+
+The `position` can be `topleft`, `topright`, `bottom` and `hide`. The `topleft` is the default position. The `topright` means that the item icon will be displayed on the right side under the flashlight (or under the move mode if it's enabled). The `bottom` means that the item icon will be displayed on the bottom center.
+
+If the map utilizes some inventory item that is not defined in the **sprites/hud_inventory.json** the game will try to find a HUD sprite by the item name and show it with default parameters (e.g. the item named `item_helmet` will use `item_helmet` as a HUD sprite and will render with a player's HUD color).
+
+If the player has several duplicates of the same item it will be shown as a number next to the item icon.
+
+### Controlling the player's inventory
+
+The `player_inventory` allows to add or remove inventory items for the player.
+
+The `player_hasinventory` allows to check if the player has at least one item of the specified type.
+
+The `player_calc_ratio` with type `Inventory item count` allows to track the number of item duplicates the player carries (and use it in `trigger_compare`).
