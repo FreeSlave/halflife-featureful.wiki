@@ -58,7 +58,8 @@ Example:
         },
         "longjump": {
             "sprite": "item_longjump",
-            "position": "topleft"
+            "position": "topleft",
+            "show_in_history": false
         },
         "security_card": {
             "sprite": "item_security",
@@ -75,6 +76,8 @@ The `sprite` property should refer to the name from the **sprites/hud.txt**.
 The `color` can be either 3 RGB numbers or hexadecimal value starting with `#` or `0x`, e.g. "#00C864".
 
 The `position` can be `topleft`, `topright`, `bottom` and `hide`. The `topleft` is the default position. The `topright` means that the item icon will be displayed on the right side under the flashlight (or under the move mode if it's enabled). The `bottom` means that the item icon will be displayed on the bottom center.
+
+The `show_in_history` allows to configure whether the icon should appear in the pickup history. This is true by default.
 
 If the map utilizes some inventory item that is not defined in the **sprites/hud_inventory.json** the game will try to find a HUD sprite by the item name and show it with default parameters (e.g. the item named `item_helmet` will use `item_helmet` as a HUD sprite and will render with a player's HUD color).
 
