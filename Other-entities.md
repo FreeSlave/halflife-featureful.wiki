@@ -179,6 +179,10 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * [[images/svencoop.png]] New flag `Drop to Floor`.
 * [[images/svencoop.png]] New flag `Non Solid`.
 
+## Player related entities
+
+[[Player entities]]
+
 ## New entities
 
 * ambient_random - like ambient_generic, but plays a random sound from the set.
@@ -214,8 +218,6 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * multi_sequence - similar to multi_trigger, but delays are relative to the time the previous target is fired.
 * [[images/opfor.png]] op4mortar
 * [[images/opfor.png]] pitworm_gibshooter
-* player_hasitem - check if player has a specified item (suit, flashlight or longjump).
-* player_hasweapon - check if player has a specified weapon.
 * [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_change_class - dynamically change the classification of the monster.
 * [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue - change the arbitrary value of entity by key. Note that it may bring unexpected results. Don't use this entity unless you absolutely have to.
@@ -227,9 +229,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 * trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
 * trigger_look - a brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
 * [[images/spirit.png]] trigger_motion - sync a motion of one entity with another.
-* [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze - disable player movement and take away the weapon control.
 * trigger_mp3audio - plays mp3 audio file from the mod directory.
-* trigger_player_teleport - teleport player from its current position to destination point
 * [[images/svencoop.png]] trigger_random - fire a random target out of the defined set of targets.
 * [[images/svencoop.png]] trigger_random_time - an alias to trigger_random, for compatibility with Sven Co-op.
 * [[images/svencoop.png]] trigger_random_unique - an alias to trigger_random, for compatibility with Sven Co-op.
