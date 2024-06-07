@@ -94,4 +94,5 @@ The `player_calc_ratio` with type `Inventory item count` allows to track the num
 ### FAQ
 
 **Q:** Why there're two files describing the items?
+
 **A:** The **templates/inventory.json** is read server-side and includes game logic parameters and the **sprites/hud_inventory.json** is read client-side and defines only how the inventory item is rendered in the client's HUD. If you were making a multiplayer mod the user could configure what the inventory would look like in their HUD.
