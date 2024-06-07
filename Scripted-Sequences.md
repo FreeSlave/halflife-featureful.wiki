@@ -1,5 +1,8 @@
 `scripted_sequence` sometimes is very clunky to use in Half-Life. **Featureful SDK** provides a lot of new parameters and flags to get around its limitations, while preserving the original behavior for the sake of compatibility.
 
+This page describes only changes introduced in **Featureful SDK**.
+Entity reference for standard Half-Life parameters and spawnflags can be found on [twhl wiki](https://twhl.info/wiki/page/scripted_sequence).
+
 #### Non-parametric changes
 
 * The game doesn't crash anymore if `scripted_sequence` is deleted while script is played.
@@ -29,7 +32,7 @@
 * `TakeDamage policy` - set the monster to be invulnerable or not killable during the script.
 * `Master` - allows to prevent the monster possession until master entity is unlocked.
 
-#### New flags
+#### New spawnflags
 
 * [[images/opfor.png]] `Continuous animation` allows a smooth transition between animations that are meant to play one after another.
 * `Apply new angles`. If monster turns during the animation, set new angles after sequence finished (example: houndeye's jumpwindow animation).
