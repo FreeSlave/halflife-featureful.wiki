@@ -244,7 +244,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 ### Player cvars
 
-* sk_plr_armor_strength - the armor strength relative to health strength. By default in Half-Life each armor point has the same value as 2 health points.
+* sk_plr_armor_strength - the armor strength relative to health strength. By default in Half-Life 1 armor point has the same strength as 2 health points.
 
 ## Experimental cvars
 
