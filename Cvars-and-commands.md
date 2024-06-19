@@ -242,6 +242,10 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 * sk_flashlight_drain_time - time in seconds for flashlight to fully drain its battery. By default it's 120 seconds (like in Half-Life).
 * sk_flashlight_charge_time - time in seconds for flashlight to fully recharge. By default it's 20 (like in Half-Life).
 
+### Player cvars
+
+* sk_plr_armor_strength - the armor strength relative to health strength. By default in Half-Life each armor point has the same value as 2 health points.
+
 ## Experimental cvars
 
 These should be used with care as they change some fundamental behavior. The use of the experimental cvars is discouraged.
