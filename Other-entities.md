@@ -185,60 +185,330 @@ See [[Scripted Sequences|Scripted-Sequences]]
 
 ## New entities
 
-* ambient_random - like ambient_generic, but plays a random sound from the set.
-* [[images/spirit.png]] calc_position
-* [[images/spirit.png]] calc_ratio
-* [[images/spirit.png]] calc_subvelocity
-* [[images/spirit.png]] calc_velocity_path
-* [[images/spirit.png]] calc_velocity_polar
-* [[images/opfor.png]] env_blowercannon - shoots various projectiles (e.g. spores or shockbeams).
-* [[images/opfor.png]] env_electrified_wire
-* [[images/opfor.png]] env_rope - Opposing Force climbable rope.
-* [[images/spirit.png]] env_decal - dynamically creates a decal.
-* [[images/spirit.png]] env_dlight - creates a dynamic light.
-* [[images/spirit.png]] [[images/cstrike.png]] env_fog
-* [[images/spirit.png]] env_model
-* env_modeltrain - similar to func_train, but always non-solid and represented by a single model instead of brushes.
-* [[images/opfor.png]] env_spritetrain - similar to func_train, but always non-solid and represented by a single sprite instead of brushes.
-* [[images/spirit.png]] env_shockwave - creates various wave effects (similar to houndeye's wave attack).
-* env_soundmark - allows to insert a world sound or smell. Some monsters are aware of those.
-* [[images/spirit.png]] env_state - a simpler alternative to multisource, can be used as a master to lock some entities.
-* env_streak - generate streaks.
-* [[images/bshift.png]] env_warpball - easy way to create a teleportation effect for monster spawns. Also can be set as a template effect for monstermaker.
-* [[images/svencoop.png]] env_xenmaker - teleportation effect + optional monster spawn. Can be set as a template effect for monstermaker. This entity was added for compatibility with Sven Co-op. Prefer using env_warpball on your maps.
-* func_breakable_effect - invisible non-solid brush entity that can be triggered to create the same effect as from breaking the func_breakable, i.e. sounds and gibs.
-* func_illusionary_toggle - similar to func_wall_toggle, but non-solid.
-* [[images/opfor.png]] info_displacer_earth_target - can be turned on and off.
-* [[images/opfor.png]] info_displacer_xen_target - can be turned on and off.
-* [[images/opfor.png]] info_pitworm_steam_lock
-* [[images/spirit.png]] locus_beam - create a beam between two Locus Positions.
-* [[images/spirit.png]] monster_target - a fake monster for other monsters to target as if it was their enemy.
-* [[images/spirit.png]] motion_manager - allows to sync a motion of one entity with another.
-* multi_trigger - alternative to multi_manager for which J.A.C.K. can show connections to its targets.
-* multi_sequence - similar to multi_trigger, but delays are relative to the time the previous target is fired.
-* [[images/opfor.png]] op4mortar
-* [[images/opfor.png]] pitworm_gibshooter
-* [[images/svencoop.png]] squadmaker - just an alias for monstermaker, for compatibility with Sven Co-op.
-* [[images/svencoop.png]] trigger_change_class - dynamically change the classification of the monster.
-* [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue - change the arbitrary value of entity by key. Note that it may bring unexpected results. Don't use this entity unless you absolutely have to.
-* [[images/spirit.png]] trigger_command - execute server command.
-* trigger_configure_monster - configure monster's parameters during the game.
-* [[images/svencoop.png]] trigger_entity_iterator (constant and multi-threaded modes are not implemented yet)
-* [[images/opfor.png]] trigger_geneworm_hit
-* [[images/svencoop.png]] trigger_hurt_remote - a point entity, alternative to the trigger_hurt that can deal damage to a specific target.
-* trigger_killmonster - kill monster (possibly gibbing), playing random death animation.
-* trigger_look - a brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
-* [[images/spirit.png]] trigger_motion - sync a motion of one entity with another.
-* trigger_mp3audio - plays mp3 audio file from the mod directory.
-* [[images/svencoop.png]] trigger_random - fire a random target out of the defined set of targets.
-* [[images/svencoop.png]] trigger_random_time - an alias to trigger_random, for compatibility with Sven Co-op.
-* [[images/svencoop.png]] trigger_random_unique - an alias to trigger_random, for compatibility with Sven Co-op.
-* [[images/svencoop.png]] trigger_respawn - respawn player (in multiplayer).
-* trigger_skill_test - fire a trigger depending on the current game difficulty.
-* [[images/spirit.png]] trigger_sound
-* [[images/spirit.png]] trigger_startpatrol - makes a monster to start patrolling on path of path_corners.
-* trigger_timer - continuously fire the same target over random delays.
-* [[images/opfor.png]] trigger_xen_return
+### ambient_random
+
+Similar to `ambient_generic`, but plays a random sound from the set. It's not recommended to play sentences via this entity.
+
+### [[images/spirit.png]] calc_position
+
+Calculates a position value. Can be used in `LP` parameters.
+
+### [[images/spirit.png]] calc_ratio
+
+Calculates a number value. Can be used in `LR` parameters.
+
+### [[images/spirit.png]] calc_subvelocity
+
+Calculates a velocity vector value. Can be used in `LV` parameters.
+
+### [[images/spirit.png]] calc_velocity_path
+
+Calculates a vector between start position and destination. Can be used as offset in `LV` parameters.
+
+### [[images/spirit.png]] calc_velocity_polar
+
+Calculates a vector value using the other vector and angle offset. Can be used as offset in `LV` parameters.
+
+### [[images/opfor.png]] env_blowercannon
+
+Shoots various projectiles (e.g. spores or shockbeams).
+
+Reaction to use-type:
+
+* The use-type is ignored. The entity is always getting toggled.
+
+### [[images/opfor.png]] env_electrified_wire
+
+An electrified segmented wire with physics simulation.
+
+Reaction to use-type:
+
+* Always percieved as `Toggle` (due to Opposing Force compatibility) unless `Obey Trigger Mode` spawnflag is ticked - in this case the entity handles `On` and `Off` use-types as well. Changing the state makes electricity to turn off or on.
+
+### [[images/opfor.png]] env_rope - Opposing Force climbable rope.
+
+A segmented climbable rope with physics simulation.
+
+### [[images/spirit.png]] env_decal
+
+Dynamically creates a decal.
+
+Reaction to use-type:
+
+* The use-type is ignored. The entity always spawns a decal upon activation.
+
+### [[images/spirit.png]] env_dlight
+
+Creates a dynamic light.
+
+Reaction to use-type:
+
+* Handles use-types to turn the light off or on.
+* It's not possible to prolong the dynamic light lifetime when it's already active.
+
+### [[images/spirit.png]] [[images/cstrike.png]] env_fog
+
+Creates a global fog.
+
+Reaction to use-type:
+
+* Handles use-types to turn the fog off or on.
+
+Notes:
+
+* Duе to changes introduced in Half-Life anniversary update customizing the Fog Type won't work when shaders are enabled. The OpenGL fog mode depends on the fragment shader (gl_shaders/fs_world.frag) and it's always Exponential 2 unless the shader is edited.
+
+### [[images/spirit.png]] env_model
+
+The (optionally) animated model that can play two different sequences depending on its state.
+
+Reaction to use-type:
+
+* Handles use-types to switch the animation depending on its state.
+
+### env_modeltrain
+
+Similar to func_train, but always non-solid and represented by a .mdl model instead of brushes.
+
+Reaction to use-type:
+
+* Always percieved as `Toggle` (due to compatibility with Half-Life trains) unless `Obey Trigger Mode` parameter is enabled. Activates or stops the train.
+
+### [[images/opfor.png]] env_spritetrain
+
+Similar to func_train, but always non-solid and represented by a sprite instead of brushes.
+
+Reaction to use-type:
+
+* Always percieved as `Toggle` (due to compatibility with Half-Life trains) unless `Obey Trigger Mode` parameter is enabled. Activates or stops the train.
+
+Notes:
+
+* If render amount is not specified or 0 it's set automatically to 255.
+* If render mode is not specified or 0 it's set automatically to Additive (Opposing Force compatibility).
+
+### [[images/spirit.png]] env_shockwave
+
+Creates various wave effects (similar to houndeye's wave attack).
+
+### env_soundmark
+
+Allows to insert a world sound or smell. Some monsters are aware of those.
+
+### [[images/spirit.png]] env_state
+
+A simpler alternative to multisource, can be used as a master to lock some entities.
+
+Reaction to use-type:
+
+* Handles use-type to change its state.
+* When going to `Off` state `env_state` fires its target with `Off` use-type (SoHL compatibility).
+* When going to `On` state `env_state` fires its target with `On` use-type (SoHL compatibility).
+
+### env_streak
+
+Generates streaks - temprary effects similar to sparks or traces.
+
+### [[images/bshift.png]] env_warpball
+
+Easy way to create a teleportation effect for monster spawns. Also can be set as a template effect for monstermaker.
+
+Read [[Warpball-templates]]
+
+### [[images/svencoop.png]] env_xenmaker
+
+Teleportation effect + optional monster spawn. Can be set as a template effect for monstermaker.
+
+Notes:
+
+* This entity was added for compatibility with Sven Co-op. Prefer using `env_warpball` on your maps.
+
+### func_breakable_effect
+
+Invisible non-solid brush entity that can be triggered to create the same effect as from breaking the `func_breakable`, i.e. sounds and gibs.
+
+### func_illusionary_toggle
+
+Similar to func_wall_toggle, but non-solid.
+
+### [[images/opfor.png]] info_displacer_earth_target
+
+The earth destination for displacer teleportation. Use it together with `trigger_xen_return`.
+
+Reaction to use-type:
+
+* Can be turned on and off (unlike Opposing Force where it wasn't triggerable).
+
+### [[images/opfor.png]] info_displacer_xen_target
+
+The Xen destination for displacer teleportation.
+
+Reaction to use-type:
+
+* Can be turned on and off (unlike Opposing Force where it wasn't triggerable).
+
+Notes:
+
+* If there're no enabled destination points on the map, the displacer will refuse to teleport the player. Disable all Xen destination points in situations when you need to ensure the player shouldn't be able to displace themselves to Xen.
+
+### [[images/opfor.png]] info_pitworm_steam_lock
+
+Special entity for constrolling the pit worm position.
+
+### [[images/spirit.png]] locus_beam
+
+Create a beam between two Locus Positions.
+
+Reaction to use-type:
+
+* Creates a new beam independently of the use-type.
+
+### [[images/spirit.png]] monster_target, monster_bullseye
+
+A fake monster for other monsters to target as if it was their enemy.
+
+Reaction to use-type:
+
+* Handles the use-type to change its state.
+
+See also: [npc_bullseye in Source games](https://developer.valvesoftware.com/wiki/Npc_bullseye)
+
+### [[images/spirit.png]] motion_manager
+
+Allows to sync a motion of one entity with another.
+
+Reaction to use-type:
+
+* `Off` stops the motion syncing.
+* `Toggle` and `On` enable the motion syncing (TODO: this needs to be revisited).
+
+### multi_trigger
+
+An alternative to `multi_manager` for which J.A.C.K. can show connections to its targets.
+
+### multi_sequence
+
+Similar to `multi_trigger`, but delays are relative to the time the previous target is fired.
+
+### [[images/opfor.png]] op4mortar
+
+The player controllable mortar weapon. Use it with `func_op4mortarcontroller`.
+
+### [[images/opfor.png]] pitworm_gibshooter
+
+Spawns Pitworm gibs. Used in Opposing Force after the Pitworm is defeated.
+
+### [[images/svencoop.png]] squadmaker
+
+Just an alias for monstermaker, for compatibility with Sven Co-op.
+
+### [[images/svencoop.png]] trigger_change_class
+
+Dynamically change the classification of the monster. This entity was added for compatibility with Sven Co-op and it's recommended to use `trigger_configure_monster` instead.
+
+See also: [trigger_change_class on svenmanor](https://www.svenmanor.com/entity-guide/trigger_change_class)
+
+### [[images/spirit.png]] [[images/svencoop.png]] trigger_changevalue
+
+Change the arbitrary value of entity by key.
+
+Notes:
+
+* Using `trigger_changevalue` may bring unexpected results. Don't use this entity unless you absolutely have to.
+* The current implementation is not as rich as the one from Sven Co-op.
+
+See also: [trigger_changevalue on svenmanor](https://www.svenmanor.com/entity-guide/trigger_changevalue)
+
+### [[images/spirit.png]] trigger_command
+
+Executes server command.
+
+Notes:
+
+* We don't recommend executing server commands by entities because their effect might not persist on the save-restore.
+
+### trigger_configure_monster
+
+Configures monster's parameters during the game.
+
+### [[images/svencoop.png]] trigger_entity_iterator
+
+Allows you to simulate one or multiple entities triggering a specific other entity.
+
+Notes:
+
+* Constant and multi-threaded modes from Sven Co-op are not implemented.
+
+See also: [trigger_entity_iterator on svenmanor](https://www.svenmanor.com/entity-guide/trigger_entity_iterator)
+
+### [[images/opfor.png]] trigger_geneworm_hit
+
+A brush entity that marks the area of Geneworm melee hit.
+
+### [[images/svencoop.png]] trigger_hurt_remote
+
+A point entity, alternative to the `trigger_hurt` that can deal damage to a specific target.
+
+See also: [trigger_hurt_remote on svenmanor](https://www.svenmanor.com/entity-guide/trigger_hurt_remote)
+
+### trigger_killmonster
+
+Kills a monster playing random death animation (or gibbing depending on the option).
+
+### trigger_look
+
+A brush entity used to trigger something when the player look at something while standing in the trigger area. Similar to the Source entity of the same name.
+
+See also: [trigger_look in Source games](https://developer.valvesoftware.com/wiki/Trigger_look)
+
+### [[images/spirit.png]] trigger_motion
+
+Syncs a motion of one entity with another one time per activation.
+
+### trigger_mp3audio
+
+Plays mp3 audio file from the mod directory using the Music volume set by client.
+
+### [[images/svencoop.png]] trigger_random
+
+Fires a random target out of the defined set of targets.
+
+See also: [trigger_random on svenmanor](https://www.svenmanor.com/entity-guide/trigger_random)
+
+Notes:
+
+* `trigger_random_time` and `trigger_random_unique` exist for Sven Co-op compatibility.
+
+### [[images/svencoop.png]] trigger_respawn
+
+Respawns players (in multiplayer).
+
+See also: [trigger_respawn on svenmanor](https://www.svenmanor.com/entity-guide/trigger_respawn)
+
+### trigger_skill_test
+
+Fire a trigger depending on the current game difficulty.
+
+### [[images/spirit.png]] trigger_sound
+
+A brush trigger that changes the player's room type upon touching. An alternative to `env_sound`.
+
+### [[images/spirit.png]] trigger_startpatrol
+
+Makes a monster to start patrolling on path of path_corners.
+
+Notes:
+
+* `path_corner` `Wait here` parameter is respected - it's the time the monster will wait at the patrol point.
+* If `path_corner` speed is 200 or above, the monster will run instead of walking.
+
+### trigger_timer
+
+Continuously fires the same target over random delays.
+
+### [[images/opfor.png]] trigger_xen_return
+
+A brush entity that teleports player to `info_displacer_earth_target`, playing the teleportation sound and resetting gravity to default  value on Earth.
 
 ## Note about ropes
 
