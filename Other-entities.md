@@ -442,7 +442,7 @@ Invisible non-solid brush entity that can be triggered to create the same effect
 
 Similar to func_wall_toggle, but non-solid.
 
-### Monsters and combat related
+### NPC and combat related
 
 #### env_soundmark
 
