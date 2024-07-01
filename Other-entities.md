@@ -422,7 +422,7 @@ A fake monster for other monsters to target as if it was their enemy.
 
 Reaction to use-type:
 
-* Handles the use-type to change its state.
+* Handles the use-type to change its state. When the `monster_target` is off, it's invisible to other monsters.
 
 See also: [npc_bullseye in Source games](https://developer.valvesoftware.com/wiki/Npc_bullseye)
 
