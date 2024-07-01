@@ -240,6 +240,14 @@ Calculates a vector between start position and destination. Can be used as offse
 
 Calculates a vector value using the other vector and angle offset. Can be used as offset in `LV` parameters.
 
+#### calc_eval_number
+
+Evaluates a binary operation on two `LR` operands. See [[Math#calc_eval_number]].
+
+#### trigger_compare 
+
+Compares two `LR` operands and fires appropriate targets.
+
 ### Effect entities
 
 #### [[images/spirit.png]] env_decal
@@ -358,6 +366,10 @@ The player controllable mortar weapon. Use it with `func_op4mortarcontroller`.
 
 ### Triggers, states, logic
 
+#### calc_state
+
+Calculates state (`On` or `Off`) using logical operators on two operands. See [[Master entities]].
+
 #### [[images/spirit.png]] env_state
 
 A simpler alternative to multisource, can be used as a master to lock some entities.
@@ -375,6 +387,14 @@ An alternative to `multi_manager` for which J.A.C.K. can show connections to its
 #### multi_sequence
 
 Similar to `multi_trigger`, but delays are relative to the time the previous target is fired.
+
+#### trigger_check_state
+
+Tests the state of another entity and fires the appropriate targets.
+
+Notes:
+
+* Use `trigger_check_state` with [[Master entities]] capable of reporting their state.
 
 #### [[images/svencoop.png]] trigger_entity_iterator
 
