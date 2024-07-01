@@ -17,8 +17,10 @@
 
 #### env_explosion
 
+* New parameter `Initial position` to define a dynamic explosion position.
 * New parameter `Fireball Sprite` to configure the explosion sprite.
 * New parameter `Custom sprite scale` to configure the explosion sprite scale.
+* New parameter `Custom Smoke Sprite` to configure the smoke sprite.
 * New flag `No sound` to prevent playing an explosion sound.
 * New flag `Activator is attacker` to send the entity's activator as an attacker when dealing damage (e.g. to make monsters angry at the activator).
 
@@ -26,6 +28,13 @@
 
 * [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
 * [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
+
+#### env_global
+
+* New spawnflag `Act as Master`. See [[Master entities]]
+* New `Trigger Mode` options: `Modify/Set value` (See [[Math]]) and `Set State: Obey Use-type`.
+
+See also: [env_global on twhl wiki](https://twhl.info/wiki/page/env_global)
 
 #### env_render
 
