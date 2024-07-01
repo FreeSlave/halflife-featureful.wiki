@@ -2,7 +2,7 @@ This page provides an overview on compatibility of Featureful SDK with existing 
 
 ### [[images/opfor.png]] Opposing Force
 
-This SDK implements all singleplayer Opposing Force features and can be compiled in Opposing Force support mode.
+This SDK implements all singleplayer Opposing Force features and can be configured to support Opposing Force.
 
 * All Opposing Force monsters, weapons and singleplayer entities are implemented.
 * Opfor nightvision is implemented.
