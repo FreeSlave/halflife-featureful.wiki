@@ -209,7 +209,7 @@ Plays mp3 audio file from the mod directory using the Music volume set by client
 
 A brush trigger that changes the player's room type upon touching. An alternative to `env_sound`.
 
-### Position and direction calculations
+### Position, direction and number calculations
 
 #### [[images/spirit.png]] calc_position
 
@@ -232,14 +232,6 @@ Calculates a vector between start position and destination. Can be used as offse
 Calculates a vector value using the other vector and angle offset. Can be used as offset in `LV` parameters.
 
 ### Effect entities
-
-#### [[images/opfor.png]] env_blowercannon
-
-Shoots various projectiles (e.g. spores or shockbeams).
-
-Reaction to use-type:
-
-* The use-type is ignored. The entity is always getting toggled.
 
 #### [[images/spirit.png]] env_decal
 
@@ -328,6 +320,10 @@ Create a beam between two Locus Positions.
 Reaction to use-type:
 
 * Creates a new beam independently of the use-type.
+
+#### particle_shooter
+
+Produces particles. Can be used to create a constant source of smoke/steam/etc. Designed after the Day Of Defeat entity of the same name.
 
 ### World objects
 
@@ -505,6 +501,20 @@ See also: [trigger_respawn on svenmanor](https://www.svenmanor.com/entity-guide/
 #### trigger_skill_test
 
 Fire a trigger depending on the current game difficulty.
+
+### Projectiles
+
+#### [[images/opfor.png]] env_blowercannon
+
+Shoots various projectiles (e.g. spores or shockbeams).
+
+Reaction to use-type:
+
+* The use-type is ignored. The entity is always getting toggled.
+
+#### env_stompshooter 
+
+Generates Gargantua stomps on each fire. Should be placed on the floor.
 
 ### Displacer related
 
