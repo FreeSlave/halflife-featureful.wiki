@@ -169,6 +169,8 @@ See [[Scripted Sequences|Scripted-Sequences]]
 #### trigger_camera
 
 * The camera view is getting restored on save/restore.
+* New spawnflag `Alive player only` to prevent camera activating on the dead player (which is possible in Half-Life).
+* New spawnflag `Don't fire look target` to prevent firing the entity the camera looks at (we keep this weird behavior from Half-Life by default in order to maintain compatibility).
 
 #### trigger_multiple, trigger_once
 
