@@ -2,7 +2,7 @@ This page describes player related entities.
 
 ### game_playerspawn
 
-`game_playerspawn` is not an entity by itself. But entities with such targetname will be triggered upon player spawn. E.g. you call `multi_manager` a `game_playerspawn` and trigger other entities with it. This can be used to configure some player parameters. It also means that the map was loaded via console or a *Start game* menu and not through the changelevel.
+`game_playerspawn` is not an entity by itself. But entities with such targetname will be triggered upon player spawn with player being an activator. This can be used to configure some player parameters. It also can serve as an indicator that the map was loaded via a *Start game* menu or a console command and not through the changelevel.
 
 In original Half-Life entities named `game_playerspawn` are triggered only in multiplayer. Featureful SDK calls them in singleplayer as well.
 
@@ -10,7 +10,7 @@ In original Half-Life entities named `game_playerspawn` are triggered only in mu
 
 This entity allows to give weapons to player, configure player's health, armor and some other settings.
 
-The `game_player_settings` without a name is triggered automatically when player spawns unless the map .cfg file exists (then it takes the priority and contents of `game_player_settings` are ignored).
+The `game_player_settings` without a targetname is triggered automatically when player spawns unless the map .cfg file exists (then it takes the priority and contents of `game_player_settings` are ignored).
 
 ### player_capabilities
 
