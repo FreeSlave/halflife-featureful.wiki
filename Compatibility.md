@@ -19,7 +19,7 @@ Blue Shift is fully playable (if SDK is configured right). However if you want t
 
 The full compatibility is not planned. We mainly aim at support of Spirit 1.2, but some minor features from later versions are included. So far the sdk includes following Spirit features:
 
-* Locus system is implemented and some entities support it (check fgd).
+* [[Locus system]] is implemented and some entities support it (check fgd).
 * Some Spirit entities, parameters and flags are implemented. Look at Spirit markers on [Other entities](Other-entities) and other pages.
 
 Things that are **NOT** yet implemented:
