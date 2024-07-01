@@ -24,7 +24,7 @@ If `calc_state` is set to target the `env_state` then the latter is basically us
 
 ### player_hasitem, player_hasweapon, player_hasinventory
 
-See [[Player-entities]]
+See [[Player entities]]
 
 ### trigger_compare
 
