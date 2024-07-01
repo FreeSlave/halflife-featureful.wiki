@@ -27,6 +27,13 @@
 * [[images/spirit.png]] [[images/svencoop.png]] `Repeatable` flag.
 * [[images/spirit.png]] [[images/svencoop.png]] Custom particle sprite.
 
+#### env_render
+
+* [[images/spirit.png]] New parameter `Scale` - change the object scale (applies to sprites and models).
+* [[images/spirit.png]] New parameter `Fade Time` - the time in seconds during which the object render parameters gradually change to the specified ones. Also affects the `Scale` change if it's specified.
+* [[images/spirit.png]] New parameter `Fade Coarseness` - time in seconds between the fading updates.
+* [[images/spirit.png]] New parameter `Trigger after fading` - fire after the object render parameter have changed.
+
 #### env_shooter
 
 * New flag `Don't wait till land`, so the spawned gibs may start fading out before landing.
