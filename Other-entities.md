@@ -222,6 +222,8 @@ A brush trigger that changes the player's room type upon touching. An alternativ
 
 ### Position, direction and number calculations
 
+See also: [[Locus system]], [[Math]].
+
 #### [[images/spirit.png]] calc_position
 
 Calculates a position value. Can be used in `LP` parameters.
