@@ -1,4 +1,4 @@
-`scripted_schedule` is an entity that allows to make a monster to play a limited set of schedules. The schedule is a list of tasks the monster performs as part of its AI.
+`scripted_schedule` is an entity that allows to request a monster to play a schedule from a limited set. The schedule is a list of tasks the monster performs as part of its AI.
 
 Note that currently monsters don't keep their schedules between save-loads. So the monster will forget the schedule set via `scripted_schedule` on the reload.
 
