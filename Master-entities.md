@@ -22,13 +22,9 @@ Aside from having a Master capability, `calc_state` also can trigger other entit
 
 If `calc_state` is set to target the `env_state` then the latter is basically used as a variable to store the result of the operation allowing for the arbitrary boolean expressions. The `env_global` can be used in a similar fashion if it has `Set State: Obey Use-type` as a trigger mode.
 
-### player_hasitem
+### player_hasitem, player_hasweapon, player_hasinventory
 
-This entity can be used as a master. If player has a specified item, the state is On, otherwise the state is Off. For example, you can lock a door or a button depending on whether the player has HEV suit or not.
-
-### player_hasweapon
-
-Similar to `player_hasitem`, but it checks if player has a specified weapon.
+See [[Player-entities]]
 
 ### trigger_compare
 
