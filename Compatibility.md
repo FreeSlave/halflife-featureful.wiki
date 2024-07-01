@@ -26,7 +26,7 @@ Things that are **NOT** yet implemented:
 
 * Move-with is missing (it's being worked in the [separate branch](https://github.com/FreeSlave/hlsdk-xash3d/tree/movewith)). You still can use motion_manager.
 * Aurora particle system is not implemented (you're free to contribute!).
-* In Spirit almost any entity had a state and could be a master entity for something else. We still stick to only certain entities like `multisource`, `env_state` and some others having a master capability. This is subject to change in future.
+* In Spirit almost any entity had a state and could be a master entity for something else. We still stick to only certain entities like `multisource`, `env_state` and some others having a master capability. See [[Master-entities]]
 
 ### [[images/svencoop.png]] Sven Co-op
 
