@@ -167,12 +167,15 @@ See [[Scripted Sequences|Scripted-Sequences]]
 #### trigger_relay
 
 * [[images/svencoop.png]] New flag `Forward activator` flag to pass the original activator when triggering targets.
+* [[images/svencoop.png]] New parameter `Delay Before Reset`. Time, in seconds, the trigger_relay can fire it's target again after being triggered. Flag "Remove on fire" must be disabled for this to work.
 
 #### trigger_teleport
 
 * [[images/svencoop.png]] New parameter `Start Inactive` to make teleport inactive until it's triggered by name.
 * [[images/svencoop.png]] New flags `Keep angles` and `Keep velocity` to keep player's angles and velocity upong teleporting.
 * [[images/svencoop.png]] New flag `Relative Teleport`.
+
+See also: [trigger_teleport on svenmanor](https://www.svenmanor.com/entity-guide/trigger_teleport)
 
 #### xen_spore, xen_plantlight, xen_hair, xen_tree
 
