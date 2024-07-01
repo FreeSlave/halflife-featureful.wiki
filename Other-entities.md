@@ -410,6 +410,10 @@ See also: [trigger_entity_iterator on svenmanor](https://www.svenmanor.com/entit
 
 Fires a random target out of the defined set of targets.
 
+Reaction to use-type:
+
+* Ignores the use-type. If the `trigger_random` is timed, it toggles its state. Otherwise it just fires a random target.
+
 See also: [trigger_random on svenmanor](https://www.svenmanor.com/entity-guide/trigger_random)
 
 Notes:
@@ -419,6 +423,10 @@ Notes:
 #### trigger_timer
 
 Continuously fires the same target over random delays.
+
+Reaction to use-type:
+
+* Respects the use-type. When going to `Off` it stops firing its targets and resets the trigger counter to 0. When going to `On` it starts firing the targets periodically.
 
 ### Brush entities
 
