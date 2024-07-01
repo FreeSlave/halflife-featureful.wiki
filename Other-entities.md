@@ -167,13 +167,13 @@ See [[Scripted Sequences|Scripted-Sequences]]
 #### trigger_relay
 
 * [[images/svencoop.png]] New flag `Forward activator` flag to pass the original activator when triggering targets.
-* [[images/svencoop.png]] New parameter `Delay Before Reset`. Time, in seconds, the trigger_relay can fire it's target again after being triggered. Flag "Remove on fire" must be disabled for this to work.
+* [[images/svencoop.png]] New parameter `Delay Before Reset`. Time, in seconds, the trigger_relay can fire its target again after being triggered. Flag "Remove on fire" must be disabled for this to work.
 
 #### trigger_teleport
 
 * [[images/svencoop.png]] New parameter `Start Inactive` to make teleport inactive until it's triggered by name.
 * [[images/svencoop.png]] New flags `Keep angles` and `Keep velocity` to keep player's angles and velocity upong teleporting.
-* [[images/svencoop.png]] New flag `Relative Teleport`.
+* [[images/svencoop.png]] New flag `Relative Teleport`. The player's destination will be the location of the destination plus his offset from the trigger_teleport's origin in the moment of the player entering the trigger. If you decide to use this, you need to add an origin brush to your trigger_teleport.
 
 See also: [trigger_teleport on svenmanor](https://www.svenmanor.com/entity-guide/trigger_teleport)
 
