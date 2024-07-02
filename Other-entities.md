@@ -17,7 +17,7 @@
 
 #### env_explosion
 
-* New parameter `Initial position` to define a dynamic explosion position.
+* [[images/spirit.png]] New parameter `Initial position` to define a dynamic explosion position.
 * New parameter `Fireball Sprite` to configure the explosion sprite.
 * New parameter `Custom sprite scale` to configure the explosion sprite scale.
 * New parameter `Custom Smoke Sprite` to configure the smoke sprite.
