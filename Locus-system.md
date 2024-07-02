@@ -16,7 +16,11 @@ Examples:
 * `env_shooter` has a `At velocity [LV]` parameter to set the velocity for gibs from another source instead of using the `env_shooter` angles.
 * `trigger_push` has a `Push speed multiplier [LR]` parameter which allows to dynamically change the push speed depending on the state of another entity.
 
-Special name `!activator` allows to refer to the activator of the trigger chain. In many cases it's a player but it's not always so. This allows to use the activator as a position to play some effect. E.g. if you set the `Position (blank = here) [LP]` of `env_shockwave` to the `!activator` the effect will be played at the origin of the activator.
+Special name `!activator` allows to refer to the activator of the trigger chain. In many cases it's a player but it's not always so. This allows to use the activator as a position to play some effect. 
+
+Example:
+
+* Set the `Position (blank = here) [LP]` of `env_shockwave` to the `!activator`, so the effect will be played at the origin of the activator.
 
 Some entity parameters have `[LE]` suffix in their names, for *Locus Entity*. It means that this parameter supports the `!activator` syntax as a way to refer to another entity.
 
