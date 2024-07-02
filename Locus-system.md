@@ -1,12 +1,12 @@
 Featureful SDK borrows the locus concept from Spirit of Half-Life.
 
-### Locus parameters
-
 Each entity has three values associated with them: `Position`, `Velocity` (direction) and `Ratio`, the first two being vectors, and the third being a scalar.
 
 * The `Position` is the origin for the most entities.
 * The `Velocity` is the velocity for the most entities.
 * The `Ratio` is 0 for the most entities, but there're [[some exceptions|Math#Calc Ratio]].
+
+### Locus parameters
 
 Some entity parameters allow to make their behavior depend on the `Position`, `Velocity` or `Ratio` of another entity. These parameters are usually marked with `[LP]`, `[LV]` and `[LR]` suffixes (for *Locus Position*, *Locus Velocity* and *Locus Ratio* respectively) and expect the targetname of another entity as their value.
 
