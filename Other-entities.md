@@ -65,6 +65,7 @@ See also: [env_global on twhl wiki](https://twhl.info/wiki/page/env_global)
 
 * [[images/spirit.png]] env_sprite can be attached to entity (or an attachment point).
 * [[images/svencoop.png]] `Once + Remove` flag to remove sprite after playing it once.
+* New parameter `Start frame` to configure the starting frame. Useful if you want to desync animations of several `env_sprites` located in the same area (e.g. waterfall splatters). Negative values mean the random starting frame.
 
 #### func_breakable
 
@@ -292,6 +293,9 @@ Notes:
 #### [[images/spirit.png]] env_model
 
 The (optionally) animated model that can play two different sequences depending on its state.
+
+* New parameter `Start frame` to configure the starting frame. Useful if you want to desync animations of several `env_sprites` located in the same area (e.g. waterfall splatters). Negative values mean the random starting frame.
+* New parameters `Framerate when on` and `Framerate when off` to configure the animation framerate.
 
 Reaction to use-type:
 
