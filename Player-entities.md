@@ -50,7 +50,7 @@ Can be used as a master. If player has a specified weapon, the master state is O
 
 #### player_inventory
 
-Add, remove or set the specified count of the specific inventory item. Read [[Player-inventory]].
+Add, remove or set the specified count of the specific inventory item. Read [[Player inventory]].
 
 #### player_hasinventory
 
