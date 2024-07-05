@@ -124,7 +124,7 @@ Note: you'll need to add sentences with `KA_` prefix to your `sentences.txt` and
 #### Bullsquid (monster_bullchicken)
 
 * Spit projectile precision depends on difficulty level.
-* Can spit an alternative projectile - the slow poisonous ball. This feature can be disabled in compile-time.
+* Can spit an alternative projectile - the slow poisonous ball. Depends on **sk_bullsquid_toxicity** cvar.
 * Restores health when eating.
 
 #### Houndeye (monster_houndeye)
