@@ -375,6 +375,17 @@ Reaction to use-type:
 
 * Always percieved as `Toggle` (due to Opposing Force compatibility) unless `Obey Trigger Mode` spawnflag is ticked - in this case the entity handles `On` and `Off` use-types as well. Changing the state makes electricity to turn off or on.
 
+#### [[images/decay.png]] item_eyescanner
+
+A modelled eye scanner from PS2 version of HL.
+
+* By default eye scanner will not unlock for the player and will play the *denied* sound.
+* The mapper can provide custom *Granted*, *Denied* and *Beep* sounds.
+* The mapper also can provide the *Granted* and *Denied sentences.
+* Set `Unlockers name` to `player` to allow eye scanner activation by players.
+* If `Unlockers name` is not defined, the eye scanner will unlock for any activator besides player. If it's defined it will unlock only if the activator has a targetname or classname equal to the specified name.
+* If the `item_eyescanner` is called without an activator the caller will be used instead.
+
 #### [[images/opfor.png]] op4mortar
 
 The player controllable mortar weapon. Use it with `func_op4mortarcontroller`.
