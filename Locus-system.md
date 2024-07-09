@@ -10,7 +10,7 @@ Each entity has three values associated with them: `Position`, `Velocity` (direc
 
 Some entity parameters allow to make their behavior depend on the `Position`, `Velocity` or `Ratio` of another entity. These parameters are usually marked with `[LP]`, `[LV]` and `[LR]` suffixes (for *Locus Position*, *Locus Velocity* and *Locus Ratio* respectively) and expect the targetname of another entity as their value.
 
-Such parameters also support literal values, e.g. "0 0 16" for vectors (without quotes) or single number for ratio parameters.
+Such parameters also support literal values, e.g. `0 0 16` for vectors (`[LP]` and `[LV]` parameters) or single number for ratio parameters (`[LR]`).
 
 Examples:
 
@@ -35,7 +35,6 @@ Notes:
 * The special name `!activator` comes from Sven Co-op and Source games.
 * The special name `!caller` is not supported yet.
 * The special name `*locus` from Spirit of Half-Life is supported and synonymous to `!activator`.
-* Instead of names the literal values are accepted as well. For `[LP]` and `[LV]` parameters it must be 3 numbers separated by spaces, e.g. `0 0 0`. For `[LR]` it's a single number value.
 
 ### Calculations
 
