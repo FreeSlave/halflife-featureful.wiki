@@ -2,7 +2,7 @@ Half-Life has a very limited number of entities to do math operations. They're `
 
 ### Calc Ratio
 
-All entities have a calculable value associated with them - the concept borrowed from *Spirit of Half-Life*, where it's called Calc Ratio (see also: [[Locus-system]]. While most entities have a constant zero value as Calc Ratio, there're few entities that actually implement this concept in Featureful SDK:
+All entities have a calculable value associated with them - the concept borrowed from *Spirit of Half-Life*, where it's called Calc Ratio (see also: [[Locus-system]]). While most entities have a constant zero value as Calc Ratio, there're few entities that actually implement this concept in Featureful SDK:
 
 * `game_counter` - the Calc Ratio is the current counter value. Note that `game_counter` holds integer values only.
 * `env_global` - since each global has an integer number associated with them in Featureful SDK, the `env_global` can be used to access this number.
