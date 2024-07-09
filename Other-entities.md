@@ -47,16 +47,6 @@ See also: [env_global on twhl wiki](https://twhl.info/wiki/page/env_global)
 
 * New flag `Don't wait till land`, so the spawned gibs may start fading out before landing.
 
-#### env_smoker
-
-* `env_smoker` existed in Half-Life, but was an auxiliary entity, not intended for use by level-designers. Now it got proper implementation and additional parameters.
-* If the `Scale unit type` is not set, the scale should be specified in deciles (tenths), i.e. scale 10 means the sprite of scale 1. This is to keep compatibility with original Half-Life entity. If `Scale unit type` is set to `Normal` the scale value is percieved normally, like in other entities.
-* Use `Target to smoke at` parameter to set the direction of the smoke.
-* If `Target to smoke at` is omitted and `Directed` spawnflag is set, the entity will use its angles to emit smoke.
-* It's recommended to use sprites which have a natural fading in their animation. With other sprites you can force a gradual fading by setting the `Fade sprite` spawnflag.
-* The life duration of each smoke depends on the framerate and number of frames.
-* You can use [particle_shooter](#particle_shooter) as an alternative.
-
 #### env_spark
 
 * [[images/spirit.png]] New flag `Cyclic` for playing spark effect once on triggering.
@@ -309,6 +299,21 @@ Reaction to use-type:
 
 * Always percieved as `Toggle` (due to compatibility with Half-Life trains) unless `Obey Trigger Mode` parameter is enabled. Activates or stops the train.
 
+#### [[images/spirit.png]] env_shockwave
+
+Creates various wave effects (similar to houndeye's wave attack).
+
+#### env_smoker
+
+Technically the `env_smoker` existed in Half-Life, but it was an auxiliary entity, not intended for use by level-designers. Now it got proper implementation and additional parameters.
+
+* If the `Scale unit type` is not set, the scale should be specified in deciles (tenths), i.e. scale 10 means the sprite of scale 1. This is to keep compatibility with original Half-Life entity. If `Scale unit type` is set to `Normal` the scale value is percieved normally, like in other entities.
+* Use `Target to smoke at` parameter to set the direction of the smoke.
+* If `Target to smoke at` is omitted and `Directed` spawnflag is set, the entity will use its angles to emit smoke.
+* It's recommended to use sprites which have a natural fading in their animation. With other sprites you can force a gradual fading by setting the `Fade sprite` spawnflag.
+* The life duration of each smoke depends on the framerate and number of frames.
+* You can use [particle_shooter](#particle_shooter) as an alternative.
+
 #### [[images/opfor.png]] env_spritetrain
 
 Similar to func_train, but always non-solid and represented by a sprite instead of brushes.
@@ -321,10 +326,6 @@ Notes:
 
 * If render amount is not specified or 0 it's set automatically to 255.
 * If render mode is not specified or 0 it's set automatically to Additive (Opposing Force compatibility).
-
-#### [[images/spirit.png]] env_shockwave
-
-Creates various wave effects (similar to houndeye's wave attack).
 
 #### env_streak
 
