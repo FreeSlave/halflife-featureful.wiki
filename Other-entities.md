@@ -384,7 +384,7 @@ A modelled eye scanner from PS2 version of HL.
 * The mapper also can provide the *Granted* and *Denied sentences.
 * Set `Unlockers name` to `player` to allow eye scanner activation by players.
 * If `Unlockers name` is not defined, the eye scanner will unlock for any activator besides player. If it's defined it will unlock only if the activator has a targetname or classname equal to the specified name.
-* If the `item_eyescanner` is called without an activator the caller will be used instead.
+* If the `item_eyescanner` is called without an activator the caller will be used instead to detect whether it should grant or deny.
 
 #### [[images/opfor.png]] op4mortar
 
