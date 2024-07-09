@@ -10,6 +10,8 @@ Each entity has three values associated with them: `Position`, `Velocity` (direc
 
 Some entity parameters allow to make their behavior depend on the `Position`, `Velocity` or `Ratio` of another entity. These parameters are usually marked with `[LP]`, `[LV]` and `[LR]` suffixes (for *Locus Position*, *Locus Velocity* and *Locus Ratio* respectively) and expect the targetname of another entity as their value.
 
+Such parameters also support literal values, e.g. "0 0 16" for vectors (without quotes) or single number for ratio parameters.
+
 Examples:
 
 * `env_explosion` has the `Initial position (blank = here) [LP]` parameter. Set the targetname of another entity to change where the explosion will take place. E.g. you can set the name of the monster and explosion will appear at their origin when `env_explosion` is triggered.
@@ -39,6 +41,6 @@ Notes:
 
 Sometimes you want to calculate position, velocity or scalar in a more complex way, e.g. add some shift to the origin, multiply the velocity by scalar, or add up two scalars. That's where the `calc_` entities come in handy. They calculate their `Position`, `Velocity` and `Ratio` values depending on `Position`, `Velocity` and `Ratio` of other entities.
 
-E.g. `calc_position` can take the `Position` value of another entity and add another vector to calculate a shifted position. Then some other entity can set the name of the `calc_position` entity as a source value for one of its `[LP]` parameters.
+E.g. `calc_position` can find another entity, calculate the chosen position from it (*Eyes*, *Origin*, etc.) and add another vector as `Add offset` parameter. Then some other entity can set the targetname of the `calc_position` entity as a source value for one of its `[LP]` parameters.
 
 You can find some Spirit of Half-Life tutorials related to the locus system online. For the most part they will be applicable to Featureful SDK as well.
