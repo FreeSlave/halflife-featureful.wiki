@@ -11,6 +11,7 @@ All entities have a calculable value associated with them - the concept borrowed
 * `calc_ratio` - Calc Ratio is calculated based on Calc Ratio of another entity.
 * `calc_eval_number` - see [calc_eval_number](#calc_eval_number).
 * `game_number` - Calc Ratio is a stored floating point value.
+* `player_calc_ratio` - report some player related values like current health, armor and ammo.
 
 ### Locus Ratio
 
