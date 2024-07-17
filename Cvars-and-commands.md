@@ -1,9 +1,11 @@
 ## Client Commands
 
 * `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
-* `hud_color` - change the current HUD color.
+* `hud_color` - change the current HUD color (only available if `hud_color.configurable` feature is enabled).
 * [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
+* `recruit_followers` - make nearby allies follow the player.
+* `disband_followers` - call off all following allies.
 
 ## Server commands
 
