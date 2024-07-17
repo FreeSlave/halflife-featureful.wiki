@@ -542,6 +542,7 @@ Change the arbitrary value of entity by key.
 
 Notes:
 
+* Actions that require the old value are valid only for entvars properties (like `health`, `max_health`, etc.). Reading of arbitrary parameters is not supported.
 * Using `trigger_changevalue` may bring unexpected results. Don't use this entity unless you absolutely have to.
 * The current implementation is not as rich as the one from Sven Co-op.
 
