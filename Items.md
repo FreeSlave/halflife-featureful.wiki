@@ -33,6 +33,7 @@
 
 * [[images/bshift.png]] item_armorvest
 * [[images/bshift.png]] item_helmet
+* item_pickup - generic item that can be picked by a player. Can also give inventory item if specified.
 * item_flashlight - alternative way to acquire flashlight without acquiring a suit.
 * item_nvgs - acquire Night-vision goggles. This is an auxiliary entity that can be spawned via `give` cheat. It doesn't have its own model.
 
