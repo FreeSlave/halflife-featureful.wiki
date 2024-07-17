@@ -309,8 +309,8 @@ Creates various wave effects (similar to houndeye's wave attack).
 Technically the `env_smoker` existed in Half-Life, but it was an auxiliary entity, not intended for use by level-designers. Now it got proper implementation and additional parameters.
 
 * If the `Scale unit type` is not set, the scale should be specified in deciles (tenths), i.e. scale 10 means the sprite of scale 1. This is to keep compatibility with original Half-Life entity. If `Scale unit type` is set to `Normal` the scale value is percieved normally, like in other entities.
-* Use `Target to smoke at` parameter to set the direction of the smoke.
-* If `Target to smoke at` is omitted and `Directed` spawnflag is set, the entity will use its angles to emit smoke.
+* Use `Target to smoke at` or `Direction` parameter to set the direction of the smoke.
+* If `Target to smoke at` and `Direction` are omitted and `Directed` spawnflag is set, the entity will use its angles to emit smoke.
 * It's recommended to use sprites which have a natural fading in their animation. With other sprites you can force a gradual fading by setting the `Fade sprite` spawnflag.
 * The life duration of each smoke depends on the framerate and number of frames.
 * You can use [particle_shooter](#particle_shooter) as an alternative.
