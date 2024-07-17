@@ -22,7 +22,7 @@ In original Half-Life entities named `game_playerdie` are triggered only in mult
 
 #### game_player_settings
 
-This entity allows to give weapons to player, configure player's health, armor and some other settings.
+This entity allows to give/remove weapons and ammo to the player, configure player's health, armor and some other settings.
 
 The `game_player_settings` without a targetname is triggered automatically when player spawns unless the map .cfg file exists (then it takes the priority and contents of `game_player_settings` are ignored).
 
