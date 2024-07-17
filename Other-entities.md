@@ -166,6 +166,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 #### trigger_camera
 
 * The camera view is getting restored on save/restore.
+* [[images/svencoop.png]] New spawnflag `Player Invulnerable` to make player invulnerable to attacks while they're using the camera.
 * New spawnflag `Alive player only` to prevent camera activating on the dead player (which is possible in Half-Life).
 * New spawnflag `Don't fire look target` to prevent firing the entity the camera looks at (we keep this weird behavior from Half-Life by default in order to maintain compatibility).
 
