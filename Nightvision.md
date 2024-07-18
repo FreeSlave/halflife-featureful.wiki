@@ -2,8 +2,8 @@
 
 Featureful SDK implements two styles of Night vision goggles:
 
-* Classic Opposing Force night vision (requires **sprites/of_nv_b.spr** resource in the mod directory).
-* Counter Strike like night vision.
+* [[images/opfor.png]] Classic Opposing Force night vision (requires **sprites/of_nv_b.spr** resource in the mod directory).
+* [[images/cstrike.png]] Counter Strike like night vision.
 
 The Counter Strike style is usually better accepted by players, so it's the default option in Featureful SDK.
 
