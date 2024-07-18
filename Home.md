@@ -14,6 +14,7 @@ Read how to [[Base the mod on Featureful SDK]].
 * A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
 * Configurable [[warpball effects|Warpball-templates]] for monstermakers.
 * [[Subtitles]] system.
+* Simple [[Player Inventory]] system.
 * [[HUD scaling|HUD#hud-scaling]]
 * Crossplatform. Support for GoldSource (including old pre-SDL2 versions) and Xash3D-FWGS engines. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
 
