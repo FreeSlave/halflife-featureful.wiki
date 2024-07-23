@@ -452,6 +452,7 @@ See also: [trigger_random on svenmanor](https://www.svenmanor.com/entity-guide/t
 Notes:
 
 * `trigger_random_time` and `trigger_random_unique` exist for Sven Co-op compatibility.
+* For timer capability prefer using [trigger_timer](#trigger_timer)
 
 #### trigger_timer
 
