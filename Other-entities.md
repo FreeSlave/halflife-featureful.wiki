@@ -219,7 +219,7 @@ A brush trigger that changes the player's room type upon touching. An alternativ
 
 See also: [[Locus system]], [[Math]].
 
-#### calc_numfromvec
+#### [[images/spirit.png]] calc_numfromvec
 
 Calculates a single numeric value from the vector. Can be used in `LR` parameters.
 
