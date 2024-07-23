@@ -357,7 +357,7 @@ Produces particles. Can be used to create a constant source of smoke/steam/etc. 
 
 ### World objects
 
-#### [[images/opfor.png]] env_rope - Opposing Force climbable rope.
+#### [[images/opfor.png]] env_rope
 
 A segmented climbable rope with physics simulation.
 
