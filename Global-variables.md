@@ -23,6 +23,8 @@ See also: [env_global on twhl wiki](https://twhl.info/wiki/page/env_global)
 
 #### Accessing global variables via console
 
+To see the output of the following commands you must set `developer` cvar to 1 or higher.
+
 * `impulse 104` is used to output all existing global variables.
 * `set_global_state` - set a global variable state (`off`, `on`, `dead`). This is for debugging purposes and it's allowed only when `sv_cheats` is enabled.
 * `set_global_value` - set a number value associated with a global variable. This is for debugging purposes and it's allowed only when `sv_cheats` is enabled.
