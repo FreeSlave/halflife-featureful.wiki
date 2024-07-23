@@ -12,8 +12,8 @@
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
 * `set_global_state` and `set_global_value` - see [[Global variables]].
-* `calc_ratio` - report a Calc Ratio of specified entity.
-* `calc_state` - report state of specified entity (On or Off).
+* `calc_ratio` - report a Calc Ratio of specified entity. See [[Math]] and [[Locus system]].
+* `calc_state` - report state of specified entity (On or Off). See [[Master entities]].
 
 ## Server cvars
 
