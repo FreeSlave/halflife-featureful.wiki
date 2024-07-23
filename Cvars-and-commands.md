@@ -9,6 +9,8 @@
 
 ## Server commands
 
+To see the output of the following commands you must set `developer` cvar to 1 or higher.
+
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
 * `set_global_state` and `set_global_value` - see [[Global variables]].
