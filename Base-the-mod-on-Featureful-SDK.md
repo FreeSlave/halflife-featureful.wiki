@@ -123,3 +123,7 @@ There's also a `featureful_exec.cfg` file which is getting executed by the engin
 ### Configuring client-side features
 
 You can edit some client-side features via `featureful_client.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
+
+### Shipping the mod
+
+If you're ready to publish the mod, read this first: [[Shipping your mod]]
