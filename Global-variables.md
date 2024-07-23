@@ -1,6 +1,6 @@
 Global variables are named variables accessible across multiple levels. This feature existed in original Half-Life and has been extended in Featureful SDK.
 
-In addition to **State** each global variable has an associated numeric *integer* **Value**.
+In addition to **State** (which can be `On`, `Off` or `Dead`) each global variable has an associated numeric *integer* **Value**.
 
 Just like in original HL, global variables can be set and read via `env_global` entity. It got some new parameters in Featureful SDK.
 
