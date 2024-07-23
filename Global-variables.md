@@ -9,6 +9,7 @@ Just like in original HL, global variables can be set and read via `env_global` 
 * New spawnflag `Act as Master`. See [[Master entities]]
 * New `Trigger Mode` options: `Modify/Set value` (See [[Math]]) and `Set State: Obey Use-type`.
 * New parameter `Initial Value` to set the initial numeric value of the global variable.
+* When used as `[LR]` parameter it reports the numeric value of the global variable. See [[Locus system]] and [[Math]].
 
 Reaction to use-type:
 
