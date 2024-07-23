@@ -11,8 +11,7 @@
 
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
-* `set_global_state` - set a global variable state (off, on, dead). This is for debugging purposes and it's allowed only when sv_cheats is enabled.
-* `set_global_value` - set a number value associated with a global variable. This is for debugging purposes and it's allowed only when sv_cheats is enabled.
+* `set_global_state` and `set_global_value` - see [[Global variables]].
 * `calc_ratio` - report a Calc Ratio of specified entity.
 * `calc_state` - report state of specified entity (On or Off).
 
