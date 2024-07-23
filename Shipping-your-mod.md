@@ -26,7 +26,7 @@ There're several auto-generated files that you might consider to exclude just to
 
 * logos/remapped.bmp
 * models/player/remapped.bmp
-* buffer.data
+* buffer.dat
 * custom.hpk
 * tempdecal.wad
 * voice_ban.dt
