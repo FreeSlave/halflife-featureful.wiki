@@ -29,7 +29,7 @@ Half-Life Featureful is not just SDK in vacuum. It's a result of working on the 
 * [Half-Life: Recovery](https://www.moddb.com/mods/half-life-recovery) - in development.
 * [Half-Life: Military Duty - Operation Firestorm](https://www.moddb.com/mods/military-duty) - in development.
 * [X - Conundrum](https://www.moddb.com/mods/x-conundrum) - in development, demo available.
-* [[Half-Life: Deep Cover](https://www.moddb.com/mods/half-life-deep-cover)](https://www.moddb.com/mods/half-life-deep-cover) - in development, demo available.
+* [Half-Life: Deep Cover](https://www.moddb.com/mods/half-life-deep-cover) - in development, demo available.
 
 ## Compatibility with other mods and addons
 
