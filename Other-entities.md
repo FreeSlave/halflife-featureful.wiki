@@ -219,6 +219,10 @@ A brush trigger that changes the player's room type upon touching. An alternativ
 
 See also: [[Locus system]], [[Math]].
 
+#### calc_numfromvec
+
+Calculates a single numeric value from the vector. Can be used in `LR` parameters.
+
 #### [[images/spirit.png]] calc_position
 
 Calculates a position value. Can be used in `LP` parameters.
@@ -230,6 +234,10 @@ Calculates a number value. Can be used in `LR` parameters.
 #### [[images/spirit.png]] calc_subvelocity
 
 Calculates a velocity vector value. Can be used in `LV` parameters.
+
+#### calc_vecfromnums
+
+Calculates the vector from three numeric values. Can be used in `LV` and `LP` parameters.
 
 #### [[images/spirit.png]] calc_velocity_path
 
