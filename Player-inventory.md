@@ -87,6 +87,8 @@ If the player has several duplicates of the same item it will be shown as a numb
 
 The `player_inventory` allows to add or remove inventory items for the player.
 
+The `item_pickup` allows to put an item in the world. Such item can be picked up by a player like others (e.g. item_battery) and it will give the inventory item and disappear.
+
 The `player_hasinventory` allows to check if the player has at least one item of the specified type.
 
 The `player_calc_ratio` with type `Inventory item count` allows to track the number of item duplicates the player carries (and use it in `trigger_compare`).
