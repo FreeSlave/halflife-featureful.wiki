@@ -53,7 +53,7 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 * New flag `Don't greet player` that prevents a monster saying hello to the player.
 * New flag `Don't idle talk to player` to disallow idle speaking to the player.
 * If monster does not have a question sentence group or it's missing from sentences.txt, the monster will not try to start a conversation with other friend. In Half-Life talkmonsters could start conversations even in the absence of question sentences that led to weird situations when other monster answered to unspoken questions.
-* If player is attacked by the enemy monster, the ally soldiers (Opposing Force human grunts) following the player will instantly know about the attacker even if they didn't see the enemy yet.
+* [[images/opfor.png]]  If player is attacked by the enemy monster, the ally soldiers (Opposing Force human grunts) following the player will instantly know about the attacker even if they didn't see the enemy yet.
 
 ## Monsters by faction
 
