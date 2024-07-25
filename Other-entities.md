@@ -274,18 +274,6 @@ Reaction to use-type:
 * Handles use-types to turn the light off or on.
 * It's not possible to prolong the dynamic light lifetime when it's already active.
 
-#### [[images/spirit.png]] [[images/cstrike.png]] env_fog
-
-Creates a global fog.
-
-Reaction to use-type:
-
-* Handles use-types to turn the fog off or on.
-
-Notes:
-
-* Duе to changes introduced in Half-Life anniversary update customizing the Fog Type won't work when shaders are enabled. The OpenGL fog mode depends on the fragment shader (gl_shaders/fs_world.frag) and it's always Exponential 2 unless the shader is edited.
-
 #### [[images/spirit.png]] env_model
 
 The (optionally) animated model that can play two different sequences depending on its state.
@@ -362,6 +350,10 @@ Reaction to use-type:
 #### particle_shooter
 
 Produces particles. Can be used to create a constant source of smoke/steam/etc. Designed after the Day Of Defeat entity of the same name.
+
+### Weather effects
+
+For `env_fog`, `env_rain` and `env_snow` see [[Weather]].
 
 ### World objects
 
