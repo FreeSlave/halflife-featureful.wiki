@@ -1,6 +1,10 @@
+## Cheat commands
+
+* `buddha` - Alternative to `god`. Player can take damage, but their health never gets lower than 1hp.
+* `give_inventory` and `remove_inventory` - give or remove [[player inventory|Player-inventory]] item.
+
 ## Client Commands
 
-* `buddha` - Alternative to `god`, available only when cheats are on. Player can take damage, but their health never gets lower than 1hp.
 * `hud_color` - change the current HUD color (only available if `hud_color.configurable` feature is enabled).
 * [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
