@@ -120,6 +120,7 @@ Note: you'll need to add sentences with `KA_` prefix to your `sentences.txt` and
 #### Barnacle (monster_barnacle)
 
 * [[images/svencoop.png]] New skill value **sk_barnacle_health** allows to configure barnacle's health.
+* Barnacles won't grab monsters in Non-interruptible scripts.
 
 #### Bullsquid (monster_bullchicken)
 
