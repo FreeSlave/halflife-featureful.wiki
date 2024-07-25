@@ -386,7 +386,7 @@ A modelled eye scanner from PS2 version of HL.
 
 #### [[images/opfor.png]] item_generic
 
-A static model. A simple alternative to [env_model](#env_model). Despite the name this item is neither pickable nor usable in any way.
+A static model. A simple alternative to [env_model](#-env_model). Despite the name this item is neither pickable nor usable in any way.
 
 * By default `item_generic` stays at the same spot as it's set in the editor. Set `Drop to floor` to make the model automatically drop when the level is loaded.
 
