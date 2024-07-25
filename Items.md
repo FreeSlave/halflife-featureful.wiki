@@ -41,11 +41,11 @@
 
 While these are not pickable entities, they share the `item_` prefix in their names.
 
-* [[images/opfor.png]] [[images/svencoop.png]] item_generic
-* [[images/opfor.png]] item_nuclearbomb
-* [[images/decay.png]] item_eyescanner
-* [[images/decay.png]] item_healthcharger
-* [[images/decay.png]] item_recharge
+* [[images/opfor.png]] [[images/svencoop.png]] item_generic - a static prop. See [[Other-entities#-item_generic]].
+* [[images/opfor.png]] item_nuclearbomb - a bomb used near the end of Opposing Force. Makes beeping sounds, can be turned off.
+* [[images/decay.png]] item_eyescanner - a modelled eye scanner. See [[Other-entities#-item_eyescanner]].
+* [[images/decay.png]] item_healthcharger - a modelled health charger.
+* [[images/decay.png]] item_recharge - a modelled armor charger.
 
 ## New ammo items
 
