@@ -162,10 +162,13 @@ See [[Scripted Sequences|Scripted-Sequences]]
 
 #### trigger_camera
 
-* The camera view is getting restored on save/restore.
+* The camera view is getting restored on save/restore (was bugged in Half-Life).
 * [[images/svencoop.png]] New spawnflag `Player Invulnerable` to make player invulnerable to attacks while they're using the camera.
+* [[images/svencoop.png]] New spawnflag `Ignore Hold Time`.
 * New spawnflag `Alive player only` to prevent camera activating on the dead player (which is possible in Half-Life).
 * New spawnflag `Don't fire look target` to prevent firing the entity the camera looks at (we keep this weird behavior from Half-Life by default in order to maintain compatibility).
+* New parameter `Stop by player input` - allow player to press '+use' in order to stop watching at the camera.
+* [[images/svencoop.png]] New parameter `Target when turned off`.
 
 #### trigger_multiple, trigger_once
 
@@ -180,6 +183,7 @@ See [[Scripted Sequences|Scripted-Sequences]]
 #### trigger_relay
 
 * [[images/svencoop.png]] New flag `Forward activator` flag to pass the original activator when triggering targets.
+* New `Pass caller as activator` flag to pass the caller as activator when triggering the target. This has higher priority than `Forward activator`.
 * [[images/svencoop.png]] New parameter `Delay Before Reset`. Time, in seconds, the trigger_relay can fire its target again after being triggered. Flag "Remove on fire" must be disabled for this to work.
 
 #### trigger_teleport
@@ -449,7 +453,7 @@ See also: [trigger_random on svenmanor](https://www.svenmanor.com/entity-guide/t
 Notes:
 
 * `trigger_random_time` and `trigger_random_unique` exist for Sven Co-op compatibility.
-* For timer capability prefer using [trigger_timer](#trigger_timer)
+* For timed firing capability prefer using [trigger_timer](#trigger_timer)
 
 #### trigger_timer
 
@@ -457,7 +461,7 @@ Continuously fires the same target over random delays.
 
 Reaction to use-type:
 
-* Respects the use-type. When going to `Off` it stops firing its targets and resets the trigger counter to 0. When going to `On` it starts firing the targets periodically.
+* Respects the use-type. When going to `Off` it stops firing its targets and resets the trigger counter to 0 (unless `Don't reset trigger counter on deactivation` spawnflag is set). When going to `On` it starts firing the targets periodically.
 
 ### Brush entities
 
