@@ -31,7 +31,7 @@ By default monstermaker creates a monster using its own origin as a spawn point.
 You can also randomize the spawn position:
 
 1. Create multiple `info_target` entities
-2. Give them the same name.
+2. Give them the identical targetname to all of them.
 3. Set this name as `Spawn position [LP]` value prepending the name with `@` symbol (e.g. if you name info_targets *position*, set the parameter value to *@position*).
 
 This is useful if monstermaker can spawn multiple monsters and you want them to appear in different places on each spawn.
