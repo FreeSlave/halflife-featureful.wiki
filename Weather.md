@@ -41,8 +41,8 @@ The particle parameters like sprite, color, lifetime and speed can be configured
 The way how the particles are lit depends on the light mode parameter:
 
 * `Light doesn't affect color` - surrounding light won't effect the color (this also makes particles visible even in the complete darkness).
-* `Light color affects color` - the resulting particle color will be mixed with the surrounding light.
-* `Light intensity affects color` - the resulting particle color will be scaled by the surrounding light intensity.
+* `Light color affects color` - the resulting particle color will be mixed with color of the surrounding light.
+* `Light intensity affects color` - the resulting particle color will be scaled by the surrounding light intensity (sum of color components).
 
 Raindrops and winpuffs are affected by the global wind. The wind changes its strength and direction randomly. There's currently no way to configure the wind (will be implemented later).
 
