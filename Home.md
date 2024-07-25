@@ -16,6 +16,7 @@ Read how to [[Base the mod on Featureful SDK]].
 * [[Subtitles]] system.
 * Simple [[Player Inventory]] system.
 * [[HUD scaling|HUD#hud-scaling]]
+* [[Weather]] effects like rain and snow.
 * Crossplatform. Support for GoldSource (including old pre-SDL2 versions) and Xash3D-FWGS engines. VGUI and VGUI-less builds. SDK potentially may work on mobile platforms, but it needs to be tested.
 
 ## SDK usage in real projects
