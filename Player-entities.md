@@ -56,6 +56,8 @@ Add, remove or set the specified count of the specific inventory item. Read [[Pl
 
 Check if player has a specified inventory item.
 
+Can be used as a master. If player has a specified inventory item, the master state is On.
+
 #### player_calc_ratio
 
 The entity which reports the specified player value as its Locus Ratio. Can report the current health, armor, ammo amount and the inventory item count. Use it together with `trigger_compare` to implement the map logic that depends on these player parameters.
