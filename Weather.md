@@ -44,6 +44,8 @@ The way how the particles are lit depends on the light mode parameter:
 * `Light color affects color` - the resulting particle color will be mixed with the surrounding light.
 * `Light intensity affects color` - the resulting particle color will be scaled by the surrounding light intensity.
 
+Raindrops and winpuffs are affected by the global wind. The wind changes its strength and direction randomly. There's currently no way to configure the wind (will be implemented later).
+
 Hints:
 
 * Use different color to create the "acid" rain.
@@ -51,7 +53,9 @@ Hints:
 
 ### env_snow
 
-Similar to `env_rain`, but spawns snowflakes instead of raindrops. Doesn't have any extra effects besides snowflakes.
+Similar to `env_rain`, but spawns snowflakes instead of raindrops. Doesn't have any extra effects besides snowflakes. Like rain, snow is affected by the global wind.
+
+The snowflake default sprite is **sprites/effects/snowflake.spr**.
 
 Hints:
 
