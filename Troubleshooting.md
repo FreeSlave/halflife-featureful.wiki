@@ -10,7 +10,7 @@ You probably recompiled the map with entities only (`-onlyents`). If the interna
 
 ## Model 'modelname' failed to precache because the item count is over the 512 limit
 
-The engine has a limit on the number of models it can handle on a map. The more *different* models your map uses the more likely it will hit the limit.
+The engine has a limit on the number of models and sprites it can handle on a map. The more *different* models your map uses the more likely it will hit the limit.
 
 Note: each brush entity is counted to the limit as well since brush entities are also considered as models and they're precached by the engine just like .mdl models.
 
