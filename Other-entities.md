@@ -155,6 +155,7 @@ See [[Monstermaker]].
 * New parameter `Target's Activator` allows to set activator to either script itself or the speaking monster when triggering the script target.
 * `Speaker` can be `*locus` (`!activator`) for chained scripted sentences.
 * `Require listener` flag to make sentence playable only if listener is present.
+* Buttons and cyclers can be speakers for scripted sentences (like in HL anniversary).
 
 #### scripted_sequence
 
