@@ -47,6 +47,9 @@ See [[Global variables]].
 #### env_spark
 
 * [[images/spirit.png]] New flag `Cyclic` for playing spark effect once on triggering.
+* Sound volume and radius are now configurable.
+* Configurable spark sprite, duration and scale.
+* Configurable number of streaks.
 
 #### env_sprite
 
@@ -56,6 +59,7 @@ See [[Global variables]].
 
 #### func_breakable
 
+* Fixed `func_breakable` taking damage from some attacks even if `Only Trigger` spawnflag is set (original Half-Life bug).
 * [[images/svencoop.png]] Most of spawnobject values are compatible with those in Sven Co-op.
 * [[images/svencoop.png]] New flag `Explosive Only` to make the breakable resistant to any non-explosive damage.
 * New flag `Op4Mortar only` to make the breakable resistant to anything besides op4mortar shells.
