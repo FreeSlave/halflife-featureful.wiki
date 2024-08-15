@@ -1,6 +1,8 @@
 Featureful SDK uses the same materials system as in Half-Life: the mapping between the material type and textures is defined in the `sound/materials.txt`.
 
-[[images/opfor.png]] [[images/cstrike.png]] The only difference is that the snow material is supported. Snow material is denoted either by **N** (Counter Strike compatible) or **O** (Opposing Force compatible) character.
+The maximum number of materials has been increased from 512 to 1024.
+
+[[images/opfor.png]] [[images/cstrike.png]] The snow material is now supported. Snow material is denoted either by **N** (Counter Strike compatible) or **O** (Opposing Force compatible) character.
 
 The following step sounds must be provided if your mod uses snow material:
 
