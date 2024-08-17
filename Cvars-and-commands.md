@@ -2,6 +2,7 @@
 
 * `buddha` - Alternative to `god`. Player can take damage, but their health never gets lower than 1hp.
 * `give_inventory` and `remove_inventory` - give or remove [[player inventory|Player-inventory]] item.
+* `fire` - trigger entity(ies) by name (the first argument) or the entity in front of the player (if the argument is not provided). The special name `!cross` also means the entity in front of the player. The second argument is either `on`, `off` or `set`. If the second argument is `set`, the third argument is expected which is a number to set (can be used to set the value for `game_counter`, etc.).
 
 ## Client Commands
 
