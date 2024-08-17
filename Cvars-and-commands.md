@@ -164,7 +164,7 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 #### Female assassin
 
-* sk_hassassin_cloaking - whether the cloaking is enabled.
+* sk_hassassin_cloaking - whether the cloaking is enabled. By default it's set to 0 on easy and normal, and to 1 on hard difficulty (replicating the behavior from Half-Life).
 
 #### Pitdrone
 
