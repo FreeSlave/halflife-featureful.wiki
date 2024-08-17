@@ -50,6 +50,7 @@ See [[Global variables]].
 * Sound volume and radius are now configurable.
 * Configurable spark sprite, duration and scale.
 * Configurable number of streaks.
+* `env_spark` entities no longer transit to other level by default. The server feature `env_spark_transit` controls the behavior.
 
 #### env_sprite
 
