@@ -223,6 +223,10 @@ A smaller version of Gargantua monster.
 
 ### Blackops
 
+#### Female assassin (monster_human_assassin)
+
+* Added cvar `sk_hassassin_cloaking` to control whether assassin can go invisible.
+
 #### Male assassin (monster_male_assassin, monster_assassin_repel) [[images/opfor.png]] [[images/svencoop.png]]
 
 * When assassin checks for friendly fire he takes into account all allies, not only those who are in the same squad as him.
