@@ -11,6 +11,7 @@
 * `test_particles` - produce some particles. This is for ParticleMan testing.
 * `recruit_followers` - make nearby allies follow the player.
 * `disband_followers` - call off all following allies.
+* `dump_ammo_types_client` - report ammo types as known to the client. Used for debugging.
 
 ## Server commands
 
@@ -21,6 +22,9 @@ To see the output of the following commands you must set `developer` cvar to 1 o
 * `set_global_state` and `set_global_value` - see [[Global variables]].
 * `calc_ratio` - report a Calc Ratio of specified entity. See [[Math]] and [[Locus system]].
 * `calc_state` - report state of specified entity (On or Off). See [[Master entities]].
+* `dump_ammo_types` - report registered ammo types.
+* `dump_precached_models` and `dump_precached_sounds` - show the count and the list of precached models (including sprites and brush models) or sounds. Useful to keep track of the number of precached resources and to see what's exactly is being precached.
+* `dump_sound_replacements` - report sound replacements in use.
 
 ## Server cvars
 
