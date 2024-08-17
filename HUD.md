@@ -14,6 +14,10 @@ Notes:
 
 See [[Nightvision]].
 
+### Drawing armor icon next to health
+
+The cvar `hud_armor_near_health` lets user to choose whether the armor should be drawn near the health like in HL 25 anniversary.
+
 ### [[images/decay.png]] Move mode
 
 An icon that shows the current movement state of player like in PS2 version of Half-Life.
