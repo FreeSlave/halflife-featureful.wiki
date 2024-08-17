@@ -157,6 +157,10 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 * [[images/opfor.png]] sk_massassin_kick
 * [[images/opfor.png]] sk_massassin_gspeed
 
+#### Female assassin
+
+* sk_hassassin_cloaking - whether the cloaking is enabled.
+
 #### Pitdrone
 
 * [[images/opfor.png]] [[images/svencoop.png]] sk_pitdrone_health
