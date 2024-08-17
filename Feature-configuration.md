@@ -7,6 +7,9 @@ The list of featureful configuration files:
 * [featureful_monsters.cfg](../blob/featureful/features/featureful_monsters.cfg) is the list of enabled custom monsters (i.e. non-standard for the original Half-Life).
 * [featureful_weapons.cfg](../blob/featureful/features/featureful_weapons.cfg) is the list of enabled custom weapons (i.e. non-standard for the original Half-Life).
 * [featureful_exec.cfg](../blob/featureful/features/featureful_exec.cfg) is the config file that gets executed on game dll initialization.
+* [ammo_amounts.cfg](../blob/featureful/features/ammo_amounts.cfg) - configuring default ammo amounts per weapon and ammo entities.
+* [hud_weapon_layout.cfg](../blob/featureful/features/hud_weapon_layout.cfg) - configuring layout of weapons in HUD (slots and positions).
+* [maxammo.cfg](../blob/featureful/features/maxammo.cfg) - configuring max ammo amount for each ammo type.
 
 These files must be placed in the **features/** subdirectory of your mod.
 
