@@ -34,11 +34,14 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/cstrike.png]] Various weapons from Counter Strike (decide what are the most interesting)
 * [[images/svencoop.png]] Secondary attack for shock roach
 
+## Player upgrades/effects
+
+A generic way to describe player upgrades/effects should be implemented. It should support creation of something similar to DMC artifacts and Opposing Force CTF runes.
+
 ## Other entities
 
 * [[images/spirit.png]] env_beamtrail
 * [[images/spirit.png]] env_elight
-* [[images/spirit.png]] env_rain
 * [[images/tfc.png]] nail grenade
 * [[images/tfc.png]] MIRV grenade
 * [[images/tfc.png]] Dispenser
