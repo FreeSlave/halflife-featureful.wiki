@@ -1,8 +1,11 @@
 ## Cheat commands
 
+Cheat commands can be quite useful while testing the maps.
+
 * `buddha` - Alternative to `god`. Player can take damage, but their health never gets lower than 1hp.
-* `give_inventory` and `remove_inventory` - give or remove [[player inventory|Player-inventory]] item.
 * `fire` - trigger entity(-ies) by name (the first argument) or the entity in front of the player (if the argument is not provided). The special name `!cross` also means the entity in front of the player. The second (optional) argument is either `on`, `off` or `set` allows to change the input trigger type. If the second argument is `set`, the third argument is expected which is a number to set (can be used to set the value for `game_counter`, etc.).
+* `give_inventory` and `remove_inventory` - give or remove [[player inventory|Player-inventory]] item.
+* `set_global_state` and `set_global_value` - see [[Global variables]].
 
 ## Client Commands
 
@@ -18,7 +21,6 @@ To see the output of the following commands you must set `developer` cvar to 1 o
 
 * `report_ai_state` - report AI state of all monsters with provided classname.
 * `entities_count` - print the current number of entities on the map at console.
-* `set_global_state` and `set_global_value` - see [[Global variables]].
 * `calc_ratio` - report a Calc Ratio of specified entity. See [[Math]] and [[Locus system]].
 * `calc_state` - report state of specified entity (On or Off). See [[Master entities]].
 * `dump_ammo_types` - report registered ammo types.
