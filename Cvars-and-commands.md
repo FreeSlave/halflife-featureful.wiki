@@ -9,11 +9,18 @@ Cheat commands can be quite useful while testing the maps.
 
 ## Client Commands
 
+Some client commands are executed purely on client side without interacting with the server. Others are sent from client to the server (and usually can be bound to keyboard or mouse buttons).
+
+Pure client commands:
+
 * `hud_color` - change the current HUD color (only available if `hud_color.configurable` feature is enabled).
-* [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
-* `recruit_followers` and `disband_followers` - fast ally recruiting, see [[Followers]].
 * `dump_ammo_types_client` - report ammo types as known to the client. Used for debugging.
+
+Client commands sent to server:
+
+* [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
+* `recruit_followers` and `disband_followers` - fast ally recruiting, see [[Followers]].
 
 ## Server commands
 
