@@ -215,7 +215,7 @@ See also: [trigger_teleport on svenmanor](https://www.svenmanor.com/entity-guide
 
 #### ambient_random
 
-Similar to `ambient_generic`, but plays a random sound from the set. It's not recommended to play sentences via this entity.
+Similar to `ambient_generic`, but plays a random .wav sound from the set.
 
 #### trigger_mp3audio
 
@@ -263,7 +263,7 @@ Evaluates a binary operation on two `LR` operands. See [[Math#calc_eval_number]]
 
 #### trigger_compare 
 
-Compares two `LR` operands and fires appropriate targets.
+Compares two `LR` operands and fires appropriate targets. Can be used as a master.
 
 ### Effect entities
 
@@ -363,7 +363,7 @@ Produces particles. Can be used to create a constant source of smoke/steam/etc. 
 
 ### Weather effects
 
-For `env_fog`, `env_rain` and `env_snow` see [[Weather]].
+[[images/cstrike.png]] For `env_fog`, `env_rain` and `env_snow` see [[Weather]].
 
 ### World objects
 
@@ -467,7 +467,9 @@ Continuously fires the same target over random delays.
 
 Reaction to use-type:
 
-* Respects the use-type. When going to `Off` it stops firing its targets and resets the trigger counter to 0 (unless `Don't reset trigger counter on deactivation` spawnflag is set). When going to `On` it starts firing the targets periodically.
+* Respects the use-type.
+* When going to `Off` it stops firing its targets and resets the trigger counter to 0 (unless `Don't reset trigger counter on deactivation` spawnflag is set).
+* When going to `On` it starts firing the targets periodically (the first fire is not delayed if `Don't delay first fire` spawnflag is set).
 
 ### Brush entities
 
@@ -512,6 +514,11 @@ Configures monster's parameters during the game.
 #### [[images/svencoop.png]] trigger_hurt_remote
 
 A point entity, alternative to the `trigger_hurt` that can deal damage to a specific target.
+
+Reaction to use-type:
+
+* If set to `Constant` mode, it respects the use-type, starting or stopping dealing damage.
+* If not in `Constant` mode it deals damage once per activation, unless the input use-type is Off.
 
 See also: [trigger_hurt_remote on svenmanor](https://www.svenmanor.com/entity-guide/trigger_hurt_remote)
 
