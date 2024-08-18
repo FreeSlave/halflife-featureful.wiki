@@ -9,8 +9,7 @@
 * `hud_color` - change the current HUD color (only available if `hud_color.configurable` feature is enabled).
 * [[images/cstrike.png]] `nightvision` - toggle nightvision (see [[Nightvision]]).
 * `test_particles` - produce some particles. This is for ParticleMan testing.
-* `recruit_followers` - make nearby allies follow the player.
-* `disband_followers` - call off all following allies.
+* `recruit_followers` and `disband_followers` - fast ally recruiting, see [[Followers]].
 * `dump_ammo_types_client` - report ammo types as known to the client. Used for debugging.
 
 ## Server commands
