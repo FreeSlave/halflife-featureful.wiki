@@ -12,3 +12,5 @@ The following step sounds must be provided if your mod uses snow material:
 * **player/pl_snow4.wav**
 
 You can take step sounds either from Counter Strike or from Opposing Force.
+
+See also: [TWHL article on materials.txt](https://twhl.info/wiki/page/materials.txt)
