@@ -3,9 +3,11 @@
 Cheat commands can be quite useful while testing the maps.
 
 * `buddha` - Alternative to `god`. Player can take damage, but their health never gets lower than 1hp.
-* `fire` - trigger entity(-ies) by name (the first argument) or the entity in front of the player (if the argument is not provided). The special name `!cross` also means the entity in front of the player. The second (optional) argument is either `on`, `off` or `set` allows to change the input trigger type. If the second argument is `set`, the third argument is expected which is a number to set (can be used to set the value for `game_counter`, etc.).
+* `fire` - trigger entity(-ies) by name (the first argument) or the entity in front of the player (if the argument is not provided). The special name `!cross` also means the entity in front of the player. The second (optional) argument is either `on`, `off` or `set` allows to change the input trigger type. If the second argument is `set`, the third argument is expected which is a number to set (can be used to set the value for `game_counter`, etc.). Note: the player is passed as an *activator*.
 * `give_inventory` and `remove_inventory` - give or remove [[player inventory|Player-inventory]] item.
 * `set_global_state` and `set_global_value` - see [[Global variables]].
+
+See also: [TWHL article about cheats in Half-Life](https://twhl.info/wiki/page/VERC%3A_Half-Life_Cheats)
 
 ## Client Commands
 
