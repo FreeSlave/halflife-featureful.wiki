@@ -19,6 +19,8 @@ Notes:
 
 ### env_rain
 
+Featureful SDK implements rain effect similar to one used in Counter Strike and Condition Zero (e.g. de_aztec map).
+
 Use `env_rain` to put rain on the map. The raindrops will appear around the player giving the illusion of global rain. To make rain localized in the certain area independent of player position you can use `Localized` spawnflag. By default raindrops appear only under the sky. To allow them in the indoor areas tick the `Allow indoor` spawnflag (that will make it look like raindrops appear from the ceiling).
 
 To turn off/on the rain, give `env_rain` a name and call it by some trigger.
@@ -53,7 +55,9 @@ Hints:
 
 ### env_snow
 
-Similar to `env_rain`, but spawns snowflakes instead of raindrops. Doesn't have any extra effects besides snowflakes. Like rain, snow is affected by the global wind.
+Featureful SDK implements snow effect similar to one used in Counter Strike and Condition Zero (cs_office_cz).
+
+`env_snow ` is similar to `env_rain`, but spawns snowflakes instead of raindrops. It doesn't have any extra effects besides snowflakes. Like rain, snow is affected by the global wind.
 
 The snowflake default sprite is **sprites/effects/snowflake.spr**.
 
