@@ -8,7 +8,7 @@
 
 #### ambient_generic
 
-* [[images/spirit.png]] New parameters `Entity to play from` and `Channel to use for that entity`.
+* [[images/spirit.png]] New parameters `Entity to play from` and `Channel to use for that entity`. This allows to play a sound on the channel of another entity. Note that the entity can override the played sound through its own behavior if they decide to play something else on the selected channel. If `ambient_generic` plays a looped sound on another entity, the channel *must* be Static.
 
 #### env_beverage
 
