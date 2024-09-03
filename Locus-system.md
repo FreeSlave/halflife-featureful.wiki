@@ -35,6 +35,7 @@ Notes:
 * The special name `!activator` comes from Sven Co-op and Source games.
 * The special name `!caller` is not supported yet.
 * The special name `*locus` from Spirit of Half-Life is supported and synonymous to `!activator`.
+* The special name `*player` allows to refer to the player. In singleplayer it always refers to the player. In multiplayer it works the same way as `!activator`.
 
 ### Calculations
 
