@@ -274,6 +274,11 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 
 * sk_plr_armor_strength - the armor strength relative to health strength. By default in Half-Life 1 armor point has the same strength as 2 health points.
 
+### World objects cvars
+
+* sk_zaptrap_sense_radius - the distance at which the `env_energy_ball_trap` starts to sense the player.
+* sk_zaptrap_respawn_time - the respawn time of the projectile.
+
 ## Experimental cvars
 
 These should be used with care as they change some fundamental behavior. The use of the experimental cvars is discouraged.
