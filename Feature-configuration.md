@@ -11,7 +11,7 @@ The list of featureful configuration files:
 * [hud_weapon_layout.cfg](../blob/featureful/features/hud_weapon_layout.cfg) - configuring layout of weapons in HUD (slots and positions).
 * [maxammo.cfg](../blob/featureful/features/maxammo.cfg) - configuring max ammo amount for each ammo type.
 
-These files must be placed in the **features/** subdirectory of your mod.
+These files should be placed in the **features/** subdirectory of your mod. All the featureful configuration files are optional.
 
 If you modify these files you must restart the game in order for these changes to take effect.
 
