@@ -543,6 +543,16 @@ Alien grunts also use `hornet` soundscripts.
 * **Otis.Die** - death sound. Derived from **Barney.Die**
 * **Otis.FireDesertEagle** - firing Desert Eagle. Derived from **NPC.DesertEagle**
 
+### monster_panthereye
+
+* **PantherEye.Idle** - idle sounds.
+* **PantherEye.Alert** - alert sounds. Empty by default.
+* **PantherEye.Pain** - pain sounds. Empty by default.
+* **PantherEye.Die** - death sounds.
+* **PantherEye.Attack** - roar on melee attack.
+* **PantherEye.AttackHit** - melee attack hit. Derived from **NPC.AttackHit**
+* **PantherEye.AttackMiss** - melee attack miss. Derived from **NPC.AttackMiss**
+
 ### monster_pitdrone
 
 * **PitDrone.Idle** - idle sounds.
@@ -573,6 +583,14 @@ Note: the pitdrone uses a lot of sounds in the sequence events. These sounds can
 
 * **Recruit.Pain** - pain sound.
 * **Recruit.Die** - death sound.
+
+### monster_robocop
+
+* **RoboCop.Die** - death sound.
+* **RoboCop.Fist** - fist attack.
+* **RoboCop.Charge** - charging laser attack.
+* **RoboCop.Laser** - laser sound.
+* **RoboCop.Step** - step sounds.
 
 ### monster_robogrunt
 
