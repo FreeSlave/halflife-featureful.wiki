@@ -35,6 +35,7 @@ To see the output of the following commands you must set `developer` cvar to 1 o
 * `dump_ammo_types` - report registered ammo types.
 * `dump_precached_models` and `dump_precached_sounds` - show the count and the list of precached models (including sprites and brush models) or sounds. Useful to keep track of the number of precached resources and to see what's exactly is being precached.
 * `dump_sound_replacements` - report sound replacements in use. See [[Sound replacement]]
+* `dump_soundscripts` - report soundscripts. See [[soundscript debugging|Soundscripts#debugging]]
 
 ## Server cvars
 
