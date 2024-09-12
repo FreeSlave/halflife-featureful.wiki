@@ -57,6 +57,8 @@ Talkmonsters are monsters who talk to each other and a player and can follow the
 
 ## Monsters by faction
 
+Note: this list contains only new added monsters and prominent changes to the original monsters (comparing to Half-Life).
+
 * [Black Mesa Personnel](#black-mesa-personnel)
 * [Xen creatures](#xen-creatures)
 * [HECU Military](#hecu-military)
@@ -128,6 +130,23 @@ Note: you'll need to add sentences with `KA_` prefix to your `sentences.txt` and
 * Can spit an alternative projectile - the slow poisonous ball. Depends on **sk_bullsquid_toxicity** cvar.
 * Restores health when eating.
 
+#### Floater (monster_floater)
+
+An alien creature cut from Half-Life with no clearly defined canonical behavior.
+The current implementation is taken from Field Intensity - floaters are suicidal flyers who come to enemies and explode. Take the model from Field Intensity to enable glowing sprites attached to the floater (with the standard model from Half-Life glowing sprites won't spawn).
+
+The sounds used by floaters can be configured via [[Soundscripts|soundscripts#monster_floater]].
+
+[[Skill variables|Cvars-and-commands#Floater]]
+
+#### Flybee (monster_flybee)
+
+The fast moving flying creature with range attacks. Ported from Half-Life Invasion.
+
+By default it uses ichthyosaur sounds. The sounds can be configured via [[soundscripts|Soundscripts#monster_flybee]].
+
+[[Skill variables|Cvars-and-commands#Flybee]]
+
 #### Houndeye (monster_houndeye)
 
 * Squad leader can play `leaderlook` animation (a feature missing in Half-Life).
@@ -135,6 +154,14 @@ Note: you'll need to add sentences with `KA_` prefix to your `sentences.txt` and
 * Like a bullsquid, seeks for something tasty to eat.
 * Restores health when eating.
 * New flag `Start sleeping` to put houndeyes to sleep at the start without a need for scripted_sequence.
+
+#### Panthereye (monster_panthereye)
+
+An alien creature cut from Half-Life.
+
+The sounds used by panthereyes can be configured via [[soundscripts|Soundscripts#monster_panthereye]].
+
+[[Skill variables|Cvars-and-commands#Panthereye]]
 
 #### Alien slave aka Vortigaunt (monster_alien_slave)
 
@@ -220,6 +247,12 @@ A smaller version of Gargantua monster.
 #### Turrets (monster_sentry, monster_turrent, monster_miniturret)
 
 * `Death` and `50% Health Remaining` trigger conditions now work for turrets.
+
+#### RoboCop (monster_robocop)
+
+A boss robot ported from Poke646. Note: the resources for this NPC are not included in the sample mod. You can take them from Poke646.
+
+[[Skill variables|Cvars-and-commands#RoboCop]]
 
 ### Blackops
 
