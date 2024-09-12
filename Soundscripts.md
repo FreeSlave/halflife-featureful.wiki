@@ -335,6 +335,26 @@ Alien grunts also use `hornet` soundscripts.
 * **DrillSergeant.Pain** - pain sound.
 * **DrillSergeant.Die** - death sound.
 
+### monster_floater
+
+* **Floater.Idle** - idle sounds. Empty by default.
+* **Floater.Alert** - alert sounds. Empty by default.
+* **Floater.Pain** - pain sounds.
+* **Floater.Howl** - howling sound (played when floaters move).
+* **Floater.Bloat** - start bloating.
+* **Floater.Explode** - explosion sound.
+
+### monster_flybee
+
+* **Flybee.Idle** - idle sounds.
+* **Flybee.Alert** - alert sounds.
+* **Flybee.Pain** - pain sounds.
+* **Flybee.Die** - death sounds.
+* **Flybee.Attack** - starting chasing the enemy.
+* **Flybee.Bite** - melee attack.
+* **Flybee.Beam** - beam attack.
+* **Flybee.Electro** - ball projectile impact. Emitted from the projectile.
+
 ### monster_flyer_flock and monster_flyer
 
 * **FlockingFlyer.Idle** - idle sounds.
