@@ -36,13 +36,13 @@ The files should be put in the **features/** subdirectory of your mod directory.
 If a feature config file doesn't exist the default parameters will be used in game.
 If some feature in the config file is omitted or commented out, the default behavior will be used.
 
-You must disable weapons unused in your mod. Otherwise if you mod is lacking the resources for these weapons there will be a precache error.
+You must disable weapons unused in your mod. Otherwise if your mod is lacking the resources for these weapons there will be a precache error.
 
 You also should disable unused monsters. Even if you don't use some non-standard monster on the mod maps, there can be some errors in console about missing cvars if skill cvars related to this monster are not present in skill.cfg.
 
 ## Recommendations
 
-Some features are set by default to conform to the vanilla Half-Life behavior, so there's less chance of breaking the existing maps. However, if your mod utilizes its own maps, it's better to change some options to avoid undesired behaviors.
+Some features are set by default to conform to the vanilla Half-Life behavior, so there's less chance of breaking the existing maps. However, if your mod utilizes its own maps (I hope so!), it's better to change some options to avoid undesired behaviors.
 
 Here's the list of recommendations for **featureful_server.cfg**:
 
@@ -66,3 +66,5 @@ There're also some cvars that you might be interested in changing in [featureful
 * `npc_forget_enemy_time`
 * `npc_tridepth`
 * `npc_active_after_combat`
+
+Be mindful when deciding on what custom weapons and monsters should be enabled in your mod. Featureful SDK provides many new weapons and monsters, but it's not the reason to throw all of them into your mod! First think of what actually belongs to the campaign you're making. It's better to utilize less to its full extent instead of turning your mod into a zoo.
