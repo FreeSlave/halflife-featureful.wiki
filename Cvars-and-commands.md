@@ -122,6 +122,23 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 * sk_bullsquid_dmg_toxic_poison - the amount of poison damage inflicted by toxic projectile. If not specified, it depends on the sk_bullsquid_dmg_spit value.
 * sk_bullsquid_dmg_toxic_impact - the amount of acid damage inflicted by toxic projectile on impact. If not specified, it depends on the sk_bullsquid_dmg_spit value.
 
+#### Floater
+
+* sk_floater_health
+* sk_floater_explode - the explosion damage.
+
+#### Flybee
+
+* sk_flybee_health
+* sk_flybee_dmg_kick - melee attack damage.
+* sk_flybee_dmg_beam - beam damage.
+* sk_flybee_dmg_flyball - damage of every flyball projectile.
+
+#### Panthereye
+
+* sk_panthereye_health
+* sk_panthereye_dmg_claw
+
 #### Scientist
 
 * sk_scientist_heal_time - delay before scientist can heal again. In Half-Life it's hardcoded as 60 seconds.
@@ -224,6 +241,13 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 #### Robogrunt 
 
 * [[images/svencoop.png]] sk_rgrunt_explode
+
+#### Robocop
+
+* sk_robocop_health
+* sk_robocop_dmg_mortar - explosion damage on beam attack.
+* sk_robocop_dmg_fist - fist attack damage.
+* sk_robocop_sw_radius - radius of fist attack wave.
 
 #### Zombified security guard
 
