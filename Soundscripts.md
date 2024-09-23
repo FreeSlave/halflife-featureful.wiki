@@ -48,9 +48,9 @@ Each entry in the file may have the following properties:
 
 * `channel` - the channel to play the sound on. Possible values: `"auto"`, `"weapon"`, `"voice"`, `"item"`, `"body"`, `"static"`. Note: generally it's not recommended to redefine the sound channel as entities are designed to play certain sounds on certain channels for a reason.
 * `waves` - the array of paths to sound files. When the soundscript is played the wave is choosen randomly from the array. The maximum number of waves is 10.
-* `volume` - the numeric value or range between 0.0 and 1.0 to define a sound volume. If it's a range the volume value will be randomized on each play. Example of range: `[0.7, 0.9]`.
+* `volume` - the numeric value or [[range|JSON-property-types#range]] between 0.0 and 1.0 to define a sound volume. If it's a range the volume value will be randomized on each play. Example of range: `[0.7, 0.9]`.
 * `attenuation` - the numberic value to define a sound attenuation (i.e. how fast the volume will decrease with the distance between the sound origin and the listener). The normal value is 0.8. The value 0.0 means no atenuation (play everywhere). The following string aliases are supported as well instead of numeric values: `"norm"` (large radius), `"static"` (medium radius), `"idle"` (small radius), `"none"` (play everywhere).
-* `pitch` - the integer value or range to define a sound pitch, where 100 is the normal pitch. The values higher than 100 mean high pitch, and the values below 100 mean lowered pitch. If it's a range the pitch value will be randomized on each play. Example of range: `[95, 105]`
+* `pitch` - the integer value or [[range|JSON-property-types#range_int]] to define a sound pitch, where 100 is the normal pitch. The values higher than 100 mean high pitch, and the values below 100 mean lowered pitch. If it's a range the pitch value will be randomized on each play. Example of range: `[95, 105]`
 
 ## Debugging
 
