@@ -30,7 +30,7 @@ secure "0"
 
 The main point of Featureful SDK is being configurable via a set of configuration files. 
 
-For a quick start you can just copy **features/** subdirectory from a mod sample or an automated build to the directory of your mod.
+For a quick start you can just copy **features/** subdirectory from a mod sample to the directory of your mod.
 
 If you decided to start with a mod sample instead, the subdirectory should be already present.
 
