@@ -110,6 +110,11 @@ geneworm
 
 drillsergeant
 recruit
+
+floater
+flybee
+panthereye
+robocop
 ```
 
 `featureful_monsters.cfg` defines the list of enabled monsters. To configure the aspects of monster behavior, edit the `featureful_server.cfg`.
