@@ -126,6 +126,12 @@ Read some [[recommendations|Feature-configuration#recommendations]] on configuri
 
 You can edit some client-side features via `featureful_client.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
 
+### Development
+
+During development it's recommended to launch your mod in the developer mode to see all diagnostics messages shown on the game or level start up and during the mod testing. This might help you to trace the issues with the mod configuration or with the levels.
+
+To launch the game in the developer mode add `+developer 1` to your mod launch options. Set `+developer 4` to see even more diagnostic messages (mostly related to monsters AI).
+
 ### Shipping the mod
 
 If you're ready to publish the mod, read this first: [[Shipping your mod]]
