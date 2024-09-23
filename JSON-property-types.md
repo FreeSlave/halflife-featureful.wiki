@@ -2,7 +2,7 @@ Various .json files that can be used by a mod based on Featureful SDK share a ha
 
 ## alpha
 
-The brigtness or opacity.
+The brightness or opacity.
 
 The value of this type must be an integer number between 0 and 255. Example: `"alpha": 200`
 
