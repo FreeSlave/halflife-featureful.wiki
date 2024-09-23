@@ -120,6 +120,8 @@ You can edit some server-side features via `featureful_server.cfg`. The file pro
 
 There's also a `featureful_exec.cfg` file which is getting executed by the engine and needs to be in the regular `.cfg` format (like server.cfg or skill.cfg). In this file you can set some cvars to values specific for your mod for features that are currently implemented as cvars only (e.g. `pushablemode` cvar).
 
+Read some [[recommendations|Feature-configuration#recommendations]] on configuring the mod.
+
 ### Configuring client-side features
 
 You can edit some client-side features via `featureful_client.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
