@@ -106,33 +106,33 @@ Example of the named template:
 `sprite1` and `sprite2` define sprites to be played. Each can define:
 
 * `sprite` - path to the sprite.
-* `color` - RGB value.
-* `alpha` - opacity.
-* `scale`
+* `color` - [[RGB value|JSON-property-types#color]].
+* `alpha` - [[opacity|JSON-property-types#alpha]].
+* `scale` - the sprite scale.
 * `framerate` - the animation speed (frames per second).
 
 `sound1` and `sound2` define sounds to be played. Each can define:
 
 * `sound` - path to the sound in *sound* directory.
 * `volume` - the max is 1.0.
-* `pitch` - the norm is 100. This can be range - string of two values separated by `,`. E.g. "95,105". Used for the pitch randomization.
+* `pitch` - the norm is 100. [[Integer range|JSON-property-types#range_int]].
 * `attenuation` (i.e. how the sound's volume decreases depending on the distance. 0.8 means large radius, 1.25 means medium radius)
 
 `beam` defines the parameters of beams to be played.
 
 * `sprite` - path to the sprite used as a beam texture.
-* `color` - RGB value.
-* `alpha` - opacity.
+* `color` - [[RGB value|JSON-property-types#color]].
+* `alpha` - [[opacity|JSON-property-types#alpha]].
 * `width` - how wide the beam is. The max is 255.
-* `noise` - the amplitude of the beam. The max is 255)
-* `life` - for how long (in seconds) the beams will render. This can be range - string of two values separated by `,`. E.g. "0.5,1.5". Used for the randomization.
+* `noise` - the amplitude of the beam. The max is 255.
+* `life` - for how long (in seconds) the beams will render. [[Range|JSON-property-types#range]].
 
 `beam_radius` - the maximum length of the beams. When the effect is played beams will try to reach the surrounding walls.
-`beam_count` - the number of the beams to spawn. This can be range - string of two values separated by `,`. E.g. "10,20". Used for the randomization.
+`beam_count` - the number of the beams to spawn. [[Integer range|JSON-property-types#range_int]]
 
 `light` defines parameters for the dynamic light.
 
-* `color` - RGB value.
+* `color` - [[RGB value|JSON-property-types#color]].
 * `radius` (default provided or inherited if not explicitly set)
 * `life` - duration in seconds (default provided or inherited if not explicitly set)
 
@@ -157,7 +157,7 @@ By default the warpball effect doesn't have shake.
 
 By default the warpball effect doesn't make AI sounds.
 
-"sound1", "sound2", "sprite1", "sprite2", "light", "shake" and "ai_sound" can be set to `null` to disable the particular aspect of the warpball effect inherited from the base template.
+`sound1`, `sound2`, `sprite1`, `sprite2`, `light`, `shake` and `ai_sound` can be set to `null` to disable the particular aspect of the warpball effect inherited from the base template.
 
 `spawn_delay` - the delay (in seconds) between the start of the warpball effect and the spawn of the monster. This is not a part of the visual or sound effects, but it's convenient to define it in the template, so all monstermakers that use the warpball template will have this delay before monster spawn.
 The `monstermaker` instance can redefine the delay by providing the `Delay before spawn` parameter.
@@ -207,21 +207,3 @@ Example:
 The template "xen_big" copies all parameters from "xen" tempalte and overrides the scale of the sprites, the attenuation of the sounds, the beam radius and also adds a shake effect.
 
 Use `inherits` property to specify another template as a base.
-
-### Property types
-
-Most properties are just strings (e.g. path to files) and numbers (integer or floating). But some may special meaning
-
-#### Color
-
-The RGB color can be defined in three ways:
-
-1. The string of three numbers separated by spaces. Each number must be in 0-255 range corresponding to Red, Green and Blue components. Example: " 0 200 100".
-2. The string representing the hexadecimal value like "#00C864" (web notation).
-3. The string representing the hexadecimal value like "0x00C864" (C++ notation).
-
-#### Range
-
-Each range property can be either a number or a string that consists of two numbers separated by `,` symbol, e.g. "95,100" where the first number is a minumum value and the second number is a maximum value. If there're two numbers defined the result will be randomized using the provided minimum and maximum values.
-
-The ranges can be either integer or floating (allowing fractional numbers). E.g. "pitch" in sound definitions should be integer, and "life" in the beam definition can be fractional.
