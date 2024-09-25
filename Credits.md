@@ -18,5 +18,7 @@ In its turn some parts of **Half-Life Featureful SDK** are also based on other p
 * * Works done by [SamVanheer](https://github.com/SamVanheer) (also known as SoloKiller in the community). Especially the reimplementation of ropes.
 * ParticleMan re-implementation is based on code by [SamVanheer](https://github.com/SamVanheer).
 * Rain and snow implementations are based on code by [SamVanheer](https://github.com/SamVanheer) from now discontinued HLEnhanced project.
+* The RoboCop implementation is reverse-engineered from Poke646 by [malortie](https://github.com/malortie) and [nekonomicon](https://github.com/nekonomicon).
+* The Flybee impmenetation is taken from Half-Life: Invasion code.
 
 If you decide to use the hwgrunt or babygarg models and sounds in your mod then don't forget to credit the Sven Co-op team and ask them for permission to use the resources.
