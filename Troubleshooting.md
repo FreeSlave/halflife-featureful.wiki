@@ -20,7 +20,7 @@ If your map hits this limit, there's a number of ways to decrease the quantity o
 
 * If some `func_wall` or `func_illusionary` doesn't have special properties (like custom render parameters or the targetname some other entities refer to them with) you can turn them info `func_detail`. It's not a real in-game entity, it exists only during the map compilation. Every `func_detail` becomes the part of the world geometry and thus they are not precached as separate models.
 * Merge some `func_wall` and `func_illusionary` entities into one entity if they have the same properties. E.g. you might have some nearby railing done with several `func_illusionary` - merge them into one entity. Thus it will be counted as only one model.
-* If your map uses a lot of prop models (i.e. static models made to fill the environment), you can combine these models into one model with many submodels (bodies). This require changing your resources so it's far from ideal.
+* If your map uses a lot of prop models (i.e. static models made to fill the environment), you can combine these models into one model with many submodels (bodies). This requires changing your resources so it's far from ideal.
 * Weapons are always getting precached (to allow them in the `impulse 101` command). And each weapon precaches at least 3 models (p_, v_ and w_). So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**).
 * Set `weapon_p_models` to false in **features/featureful_server.cfg** - this will decrease the number of used models. This is suitable if your campaign doesn't show the player from a third person (e.g. through the camera).
 * Split the map into two. Sometimes there's just no other way to overcome GoldSource limitations.
@@ -35,5 +35,4 @@ If your map hits this limit, there's a number of ways to decrease the quantity o
 
 * Weapons are always getting precached and usually each weapon precaches its own unique sounds. So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**).
 * Change the map so it uses less sounds. E.g. remove some ambient_generics or monster classes.
-* Configure the [[soundscripts]] for monsters to use less sounds. For example `monster_rosenberg` uses 9 pain sounds by default. You can redefine it to include less sounds.
-
+* Configure the [[soundscripts]] to use less sounds. For example `monster_rosenberg` uses 9 pain sounds by default. You can redefine it to include less sounds.
