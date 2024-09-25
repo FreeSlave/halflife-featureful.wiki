@@ -16,7 +16,7 @@ Note: each brush entity is counted to the limit as well since brush entities are
 
 You can track the number of precached models by using the `dump_precached_models` command (in developer mode) which shows the number and lists all the models.
 
-If your map hits this limit, there's a number of ways to decrease the number of models used.
+If your map hits this limit, there's a number of ways to decrease the quantity of models used.
 
 * If some `func_wall` or `func_illusionary` doesn't have special properties (like custom render parameters or the targetname some other entities refer to them with) you can turn them info `func_detail`. It's not a real in-game entity, it exists only during the map compilation. Every `func_detail` becomes the part of the world geometry and thus they are not precached as separate models.
 * Merge some `func_wall` and `func_illusionary` entities into one entity if they have the same properties. E.g. you might have some nearby railing done with several `func_illusionary` - merge them into one entity. Thus it will be counted as only one model.
@@ -31,7 +31,7 @@ The engine has a limit on the number of sounds it can handle on a map. The more 
 
 You can track the number of precached models by using the `dump_precached_sounds` command (in developer mode) which shows the number and lists all the sounds.
 
-If your map hits this limit, there's a number of ways to decrease the number of sounds used:
+If your map hits this limit, there's a number of ways to decrease the quantity of sounds used:
 
 * Weapons are always getting precached and usually each weapon precaches its own unique sounds. So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**).
 * Change the map so it uses less sounds. E.g. remove some ambient_generics or monster classes.
