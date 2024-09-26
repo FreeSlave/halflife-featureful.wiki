@@ -57,7 +57,7 @@ Each entry in the file may have the following properties:
 If you're unsure about applied soundscript properties, you can check them by the `dump_soundscripts` command in the console (the `developer` mode must be enabled and some map should be loaded).
 
 * Type `dump_soundscripts` to get all currently registered soundscripts and their properties (so e.g. if there were no Garg on a map, his soundscripts won't be shown).
-* Provide arguments to get only the ones soundscripts you're interested in, e.g. `dump_soundscripts Barney.Pain Barney.Die`.
+* Provide arguments to get only the soundscripts you're interested in, e.g. `dump_soundscripts Barney.Pain Barney.Die`.
 * If the provided argument ends with `.` the command will show all sound entries starting with this string. E.g. `dump_soundscripts Barney. Otis.` prints all registered soundscripts which names start with `Barney.` and `Otis.`.
 
 ## Disabling a soundscript
