@@ -1,6 +1,4 @@
-# Soundscripts
-
-## Overview and reasoning
+# Overview and reasoning
 
 Originally in Half-Life the sound names used by NPCs and items are explicitly written in the code as file paths, along with the properties these sounds should be played with like volume, attenuation and pitch. This leaves the mod author no other choice than changing the code or replacing the .wav files (the latter only changes the sound files, not the audio properties. It also doesn't allow to change the number of sounds to choose from when playing a random sound).
 
@@ -52,7 +50,7 @@ Each entry in the file may have the following properties:
 * `attenuation` - the numberic value to define a sound attenuation (i.e. how fast the volume will decrease with the distance between the sound origin and the listener). The normal value is 0.8. The value 0.0 means no atenuation (play everywhere). The following string aliases are supported as well instead of numeric values: `"norm"` (large radius), `"static"` (medium radius), `"idle"` (small radius), `"none"` (play everywhere).
 * `pitch` - the integer value or [[range|JSON-property-types#range_int]] to define a sound pitch, where 100 is a normal pitch. The values higher than 100 mean high pitch, and the values below 100 mean lowered pitch. If it's a range the pitch value will be randomized on each play. Example of range: `[95, 105]`
 
-## Debugging
+# Debugging
 
 If you're unsure about applied soundscript properties, you can check them by the `dump_soundscripts` command in the console (the `developer` mode must be enabled and some map should be loaded).
 
@@ -72,7 +70,7 @@ If you want some soundscript to not play at all, redefine it with an empty `wave
 }
 ```
 
-## Derived soundscripts
+# Derived soundscripts
 
 Some soundscripts are based on other ones. That means that they inherit the properties of the base soundscript and optionally replace some of them (e.g. pitch).
 
@@ -95,11 +93,11 @@ This soundscript replaces the sound set for **Otis.Pain**. The other properties 
 
 Note: if **Barney.Pain** is redefined and **Otis.Pain** is not explicitly defined Otis will use the redefined version of **Barney.Pain** soundscript for pain sounds.
 
-## Sequence events
+# Sequence events
 
 NPC play some sounds on animation events. Events are properties attached to the specific frames of the sequence. Some events explicitly define what sound should be played, i.e. the sound name is stored in the model. As such sounds don't go through the soundscript system, you can't affect them by customizing the soundscripts.
 
-## The list of entity soundcripts
+# The list of entity soundcripts
 
 Notes:
 
