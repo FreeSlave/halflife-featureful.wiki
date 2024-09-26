@@ -40,7 +40,7 @@ Unlike Source the default soundscript definitions are still present in the game 
 
 **Barney.Pain** will use the custom set of waves and the custom pitch, but will retain default values for other properties like channel, volume, attenuation.
 
-## Format of soudscripts.json
+# Format of soudscripts.json
 
 Each entry in the file may have the following properties:
 
