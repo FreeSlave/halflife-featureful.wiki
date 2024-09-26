@@ -64,6 +64,10 @@ If you're unsure about applied visual properties, you can check them by the `dum
 
 Some visuals act as a base for others. It means that through customization of the base visual you provide customized parameters for those visuals that depend on the base one. E.g **Houndeye.WaveBase** defines beam parameters (except the color) for **Houndeye.Wave1**, **Houndeye.Wave2**, **Houndeye.Wave3** and **Houndeye.Wave4** which define their own color on top of the base parameters. This is done to ease the configuration of some visuals. The developer still has the right to decide to configure parameters of each derived visual separately, e.g. provide a different sprite for each kind of houndeye's wave.
 
+## The list of entity visuals
+
+All names are case-insensitive. For example **Houndeye.WaveBase** and **houndeye.wavebase** refer to the same visual.
+
 ## NPC
 
 ### monster_alien_slave
@@ -177,7 +181,7 @@ Note: when customizing the wave color you usually want to configure it for each 
 
 * **Turret.Glow** - the turret sprite (red by default).
 
-## Projctiles
+## Projectiles
 
 ### hornet
 
@@ -197,4 +201,4 @@ Shared visuals:
 
 ### env_energy_ball_trap
 
-* **ZapTrap.EnergyBall** - the sprite of the trap. Should be consistent with **Controller.HeadBall**.
+* **ZapTrap.EnergyBall** - the sprite of the trap. Derived from **Controller.HeadBall**.
