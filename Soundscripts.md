@@ -18,7 +18,7 @@ Example:
         "pitch": "90,110",
     },
     "Garg.Pain": {
-        "voice"
+        "channel": "voice",
         "waves": ["garg/gar_pain1.wav", "garg/gar_pain2.wav", "garg/gar_pain3.wav"],
         "volume": 1.0,
         "attenuation": "norm",
