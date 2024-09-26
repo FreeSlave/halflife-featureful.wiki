@@ -1,6 +1,4 @@
-# Visuals
-
-## Overview and reasoning
+# Overview and reasoning
 
 Originally in Half-Life the sprites, models and the parameters they're drawn with (like color, alpha value, etc.) are explicitly defined in the game code. This means that without changing the code the mod author can't, for example, change the color of alien controller's projectiles or parameters of vortigaunt's beams.
 
@@ -31,7 +29,7 @@ Example:
 
 This redefines the look of vortigaunts's zap beams and bullsquid's spit sprite. If some parameters are omitted, the default ones are used. This allows to configure only certain aspects of the visuals without a need for providing all parameters.
 
-## Format of visuals.json
+# Format of visuals.json
 
 The document is an object where each property presents a visual.
 Each entry in the document may have the following properties:
@@ -52,7 +50,7 @@ Each entry in the document may have the following properties:
 
 Some parameters are applied only to certain types of visuals (e.g. beam specific parameters are used by beams only). Defining these parameters has no effect if the visual doesn't use them.
 
-## Debugging
+# Debugging
 
 If you're unsure about applied visual properties, you can check them by the `dump_visuals` command in the console (the `developer` mode must be enabled and some map should be loaded).
 
@@ -60,11 +58,11 @@ If you're unsure about applied visual properties, you can check them by the `dum
 * Provide arguments to get only the visuals you're interested in, e.g. `dump_visuals Vortigaunt.ZapBeam Vortigaunt.PowerupBeam`.
 * If the provided argument ends with `.` the command will show all visuals starting with this string. E.g. `dump_visuals Vortigaunt. Bullsquid.` prints all registered visuals which names start with `Vortigaunt.` and `Bullsquid.`.
 
-## Shared visuals
+# Shared visuals
 
 Some visuals act as a base for others. It means that through customization of the base visual you provide customized parameters for those visuals that depend on the base one. E.g **Houndeye.WaveBase** defines beam parameters (except the color) for **Houndeye.Wave1**, **Houndeye.Wave2**, **Houndeye.Wave3** and **Houndeye.Wave4** which define their own color on top of the base parameters. This is done to ease the configuration of some visuals. The developer still has the right to decide to configure parameters of each derived visual separately, e.g. provide a different sprite for each kind of houndeye's wave.
 
-## The list of entity visuals
+# The list of entity visuals
 
 All names are case-insensitive. For example **Houndeye.WaveBase** and **houndeye.wavebase** refer to the same visual.
 
