@@ -7,6 +7,30 @@ Originally in Half-Life the sprites, models and the parameters they're drawn wit
 **Featureful SDK** introduces a concept of *visuals* which allows to modify some parameters without digging into the game code.
 Entities refer to *visuals* that can be defined in the outer file - **templates/visuals.json**. Each visual has a name that entities use to refer to them. Visuals define a set of properties related to rendering like the sprite/model in use, the render mode, the color and others.
 
+Example:
+
+```json
+{
+    "Vortigaunt.ZapBeam": {
+        "color": [242, 0, 213],
+        "alpha": 200,
+        "sprite": "sprites/xsmoke3.spr",
+        "noise": 40,
+        "width": 60
+    },
+    "Bullsquid.Spit": {
+        "sprite": "sprites/e-tele1.spr",
+        "scale": 0.25,
+        "rendermode": "Additive",
+        "alpha": 180,
+        "renderfx": "Constant Glow",
+        "framerate": 15.0
+    }
+}
+```
+
+This redefines the look of vortigaunts's zap beams and bullsquid's spit sprite. If some parameters are omitted, the default ones are used. This allows to configure only certain aspects of the visuals without a need for providing all parameters.
+
 ## Format of visuals.json
 
 The document is an object where each property presents a visual.
@@ -27,6 +51,14 @@ Each entry in the document may have the following properties:
 * `radius` - the dynamic/entity light radius. Used by some dynamic or entity lights.
 
 Some parameters are applied only to certain types of visuals (e.g. beam specific parameters are used by beams only). Defining these parameters has no effect if the visual doesn't use them.
+
+## Debugging
+
+If you're unsure about applied visual properties, you can check them by the `dump_visuals` command in the console (the `developer` mode must be enabled and some map should be loaded).
+
+* Type `dump_visuals` to get all currently registered visuals and their properties (so e.g. if there were no Garg on a map, his visuals won't be shown).
+* Provide arguments to get only the visuals you're interested in, e.g. `dump_visuals Vortigaunt.ZapBeam Vortigaunt.PowerupBeam`.
+* If the provided argument ends with `.` the command will show all visuals starting with this string. E.g. `dump_visuals Vortigaunt. Bullsquid.` prints all registered visuals which names start with `Vortigaunt.` and `Bullsquid.`.
 
 ## Shared visuals
 
