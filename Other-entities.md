@@ -458,6 +458,7 @@ See also: [trigger_random on svenmanor](https://www.svenmanor.com/entity-guide/t
 
 Notes:
 
+* Unlike Sven Co-op the `Target Count` parameter is not required. If it's omitted or set to 0, the `trigger_random` automatically calculates the target count from the defined targets.
 * `trigger_random_time` and `trigger_random_unique` exist for Sven Co-op compatibility.
 * For timed firing capability prefer using [trigger_timer](#trigger_timer)
 
