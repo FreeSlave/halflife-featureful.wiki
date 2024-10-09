@@ -18,6 +18,8 @@ By default these commands don't affect any monsters. You need to configure the l
 
 The **fast_recruit_monsters** is the list of monster names (should be full entity names) affected by the commands. **fast_recruit_range** is a radius (in units) around the player to search allies in.
 
+Note: as fast recruiting allows to call ally monsters from distance, it may potentially affect the map flow intended by the mapper if they don't keep this fact in mind.
+
 `recruit_followers` and `disband_followers` commands can be bound to selected keys via the `bind` console command. If you want to add these commands to the keyboard options, add the following lines somewhere in your **gfx/shell/kb_act.lst** file:
 
 ```
