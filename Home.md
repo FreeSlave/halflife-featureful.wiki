@@ -12,7 +12,8 @@ Read how to [[Base the mod on Featureful SDK]].
 * Introduced many new entities and additional parameters for standard Half-Life entities. Timers, trigger randomizers. Alternatives to `multisource` that can be used as [[Master|Master-entities]]. Useful properties for [[monstermaker|Monstermaker]], [[scripted_sequence|Scripted-Sequences]] and [[scripted_sentence|Other-entities#scripted_sentence]].
 * Precise configuration of some [[behavior aspects and properties of monsters|Monsters#new-common-features]], including per-monster [[sound replacement|Sound-replacement]].
 * Improvements to [[monsters|Monsters]]' AI and new abilities for standard monsters.
-* The concept of [[Soundscripts]] similar to one from Source.
+* The concept of [[Soundscripts]] similar to one from Source, which allows to configure sounds used by monsters and some other entities without changing the source code.
+* The concept of [[Visuals]] that allows to configure models/sprites and render properties of some visual effects without changing the source code.
 * A lot of features and behavior aspects can be adjusted specifically for your mod via the [[Feature configuration]] files without rebuilding the game libraries. E.g. the unused custom weapons can be disabled and their assets won't need to be distributed with the mod.
 * Configurable [[warpball effects|Warpball-templates]] for monstermakers.
 * [[Subtitles]] system.
