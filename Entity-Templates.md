@@ -10,7 +10,7 @@ The Entity templates are configured via **templates/entities.json**. Each templa
 
 # Examples
 
-There's a list of some useful example to give you the idea of what templates are capable of. You can skip it and jump right to the [format](#Format-of-entities.json) description.
+There's a list of some useful example to give you the idea of what templates are capable of. You can skip it and jump right to the [format](#Format-of-entitiesjson) description.
 
 ## Example 1: Custom bullsquids
 
