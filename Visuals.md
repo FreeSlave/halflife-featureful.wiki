@@ -205,6 +205,7 @@ Also uses visuals of `shock_beam` and `spore`.
 
 ### hornet
 
+* **Hornet.Model** - hornet itself.
 * **Hornet.Trail** - trail beam of the projectile (red by default).
 * **Hornet.TrailAlt** - trail beam of the alternative a bit faster projectile (orange by default).
 * **Hornet.Puff** - sprite that appears sometimes when hornet is close to the enemy.
