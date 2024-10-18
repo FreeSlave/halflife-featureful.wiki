@@ -40,13 +40,13 @@ Each entry in the document may have the following properties:
 * `color` - a render color.
 * `alpha` - render amount (opacity/brightness).
 * `renderfx` - a render special effect. Possible values: `"Normal", "Constant Glow"` (can be used with `"Glow"` render mode).
-* `scale` - a scale of model/sprite. 1.0 is normal scale.
-* `framerate` - the animation framerate. 0 means no animation. Animated sprites usually use 10.0 as framerate.
+* `scale` - a scale of model/sprite. 1.0 is normal scale. Can be range.
+* `framerate` - the animation framerate. 0 means no animation. Animated sprites usually use 10.0 as framerate. Can be range.
 * `width` - how wide the beam is. The integer number between 1 and 255. Used by beams only.
 * `noise` - the amplitude of the beam. The integer number between 0 and 255. Used by beams only.
 * `scrollrate` - the scroll rate of the beam. The integer number between 0 and 255. Used by beams only.
-* `life` - the life (in seconds) of beams, dynamic/entity lights and some temporary sprites.
-* `radius` - the dynamic/entity light radius. Used by some dynamic or entity lights.
+* `life` - the life (in seconds) of beams, dynamic/entity lights and some temporary sprites. Can be range.
+* `radius` - the dynamic/entity light radius. Used by some dynamic or entity lights. Can be range.
 
 Some parameters are applied only to certain types of visuals (e.g. beam specific parameters are used by beams only). Defining these parameters has no effect if the visual doesn't use them.
 
