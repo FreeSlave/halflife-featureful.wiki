@@ -39,7 +39,7 @@ Each entry in the document may have the following properties:
 * `rendermode` - a render mode. Possible values: `"Normal"`, `"Color"`, `"Texture"`, `"Glow"`, `"Solid"`, `"Additive"`. As a mapper you should be familiar with render modes.
 * `color` - a render color.
 * `alpha` - render amount (opacity/brightness).
-* `renderfx` - a render special effect. Possible values: `"Normal", "Constant Glow"` (can be used with `"Glow"` render mode).
+* `renderfx` - a render special effect. Possible values: `"Normal"`, `"Constant Glow"` (can be used with `"Glow"` render mode), `"Distort"`, `"Hologram"`, "Glow Shell".
 * `scale` - a scale of model/sprite. 1.0 is normal scale. Can be range.
 * `framerate` - the animation framerate. 0 means no animation. Animated sprites usually use 10.0 as framerate. Can be range.
 * `width` - how wide the beam is. The integer number between 1 and 255. Used by beams only.
