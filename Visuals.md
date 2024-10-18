@@ -68,6 +68,32 @@ All names are case-insensitive. For example **Houndeye.WaveBase** and **houndeye
 
 ## NPC
 
+### monster_alien_controller
+
+* **Controller.EnergyBall** - energy balls attached to arms of the controller.
+* **Controller.HeadOpenLight** - entity light emitted when the controller's head gets open before the headball attack.
+* **Controller.HeadShootLight** - entity light emitted when a controller shoots its headball projectile.
+* **Controller.EnergyBallLight** - entity light emitted from the controller's arms when it changes/resets its energy ball brightness.
+* **Controller.ZapBall** - energy balls coming from arms.
+* **Controller.HeadBall** - big energy ball from the controller's head.
+* **Controller.HeadBallBeam** - a temporary beam produced when the headball hits the target.
+* **Controller.HeadBallLight** - entity light emitted from the headball as it travels.
+
+Shared visuals:
+
+* **Controller.EnergyBallBase** - sprite, color and alpha shared by **Controller.EnergyBall**, **Controller.HeadBall** and **Controller.ZapBall**.
+* **Controller.EnergyBallLightBase** - color shared by **Controller.HeadOpenLight**, **Controller.HeadShootLight** and **Controller.EnergyBallLight**.
+
+Notes:
+
+* **Controller.ZapBall** customizations are also applied to projectiles spawned by `env_energy_ball_trap`.
+
+### monster_alien_grunt
+
+* **AlienGrunt.MuzzleFlash** - temporary flash sprite played when firing a hornet.
+
+Also uses visuals of `hornet`.
+
 ### monster_alien_slave
 
 * **Vortigaunt.PowerupBeam** - beams produced on attack powerup.
@@ -91,33 +117,17 @@ Shared visuals:
 * **Vortigaunt.ArmBeamColor** - color shared by **Vortigaunt.PowerupBeam**, **Vortigaunt.IdleBeam** and **Vortigaunt.MeleeTrailBeam**.
 * **Vortigaunt.BeamLightColor** - color shared by **Vortigaunt.PowerupLight**, **Vortigaunt.IdleLight** and **Vortigaunt.SummonLight**.
 
-### monster_alien_controller
-
-* **Controller.EnergyBall** - energy balls attached to arms of the controller.
-* **Controller.HeadOpenLight** - entity light emitted when the controller's head gets open before the headball attack.
-* **Controller.HeadShootLight** - entity light emitted when a controller shoots its headball projectile.
-* **Controller.EnergyBallLight** - entity light emitted from the controller's arms when it changes/resets its energy ball brightness.
-* **Controller.ZapBall** - energy balls coming from arms.
-* **Controller.HeadBall** - big energy ball from the controller's head.
-* **Controller.HeadBallBeam** - a temporary beam produced when the headball hits the target.
-* **Controller.HeadBallLight** - entity light emitted from the headball as it travels.
-
-Shared visuals:
-
-* **Controller.EnergyBallBase** - sprite, color and alpha shared by **Controller.EnergyBall**, **Controller.HeadBall** and **Controller.ZapBall**.
-* **Controller.EnergyBallLightBase** - color shared by **Controller.HeadOpenLight**, **Controller.HeadShootLight** and **Controller.EnergyBallLight**.
-
-Notes:
-
-* **Controller.ZapBall** customizations are also applied to projectiles spawned by `env_energy_ball_trap`.
-
-### monster_alien_grunt
-
-Uses visuals of `hornet`.
-
 ### monster_apache
 
+* **Apache.RocketModel** - apacke rocket model.
 * **Apache.RocketTrail** - apache rocket trailing beam.
+* **Apache.FallingSmoke** - smokes produced while apache is falling.
+* **Apache.CrashSmoke** - big smoke on crash.
+* **Apache.RocketSmoke** - smoke when launching rocket.
+* **Apache.DamageSmoke** - smoke indication of being damaged.
+* **Apache.Fireball** - big fireball played when apache crashes.
+* **Apache.BlastCircle** - wave played when apache crashes.
+* **Wreckage.Smoke** - smokes played after the apache crashed.
 
 ### monster_babygarg
 
@@ -175,6 +185,18 @@ Shared visuals:
 
 Note: when customizing the wave color you usually want to configure it for each wave, for the consistent looks.
 
+### monster_pitdrone
+
+* **Pitdrone.Spike** - spike projectile.
+* **Pitdrone.SpikeTrail** - a trail beam following the projectile.
+* **Pitdrone.TinySpit** - sprites sprayed out of pitdrone head on spike attack.
+
+### monster_shocktrooper
+
+* **ShockTrooper.MuzzleFlash** - temporary flash sprite played when firing a shock projectile.
+
+Also uses visuals of `shock_beam` and `spore`.
+
 ### monster_turret
 
 * **Turret.Glow** - the turret sprite (red by default).
@@ -194,6 +216,24 @@ Shared visuals:
 ### rpg_rocket
 
 * **RPG.Trail** - trailing beam.
+
+### shock_beam
+
+* **ShockBeam.Sprite** - the sprite accompanying projectile.
+* **ShockBeam.Beam1** - one of the beams attached to projectile.
+* **ShockBeam.Beam2** - one of the beams attached to projectile.
+* **ShockBeam.Light** - dynamic light created on impact.
+* **ShockBeam.Shell** - render properties temporarily applied on the target.
+
+### spore
+
+* **Spore.Model** - spore itself.
+* **Spore.Sprite** - attached sprite.
+* **Spore.Blow** - sprite played on impact.
+* **Spore.BlowAlt** - alternative sprite played on impact.
+* **Spore.Spray** - spray played on impact.
+* **Spore.Trail** - trailing spray during the flight.
+* **Spore.Light** - dynamic light created on impact.
 
 ## World objects
 
