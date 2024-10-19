@@ -50,4 +50,4 @@ Recompile the map and see how the number changes and whether it fits the `MAX_MA
 
 ## The monsters of specific class don't appear in the game
 
-You probably didn't enable the monster in the *features/featureful_monsters.cfg*.
+You probably didn't enable the monster in the **features/featureful_monsters.cfg**.
