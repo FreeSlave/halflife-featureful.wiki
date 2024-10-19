@@ -36,3 +36,15 @@ If your map hits this limit, there's a number of ways to decrease the quantity o
 * Weapons are always getting precached and usually each weapon precaches its own unique sounds. So if your mod doesn't need some custom weapons you better disable them (in **features/featureful_weapons.txt**).
 * Change the map so it uses less sounds. E.g. remove some ambient_generics or monster classes.
 * Configure the [[soundscripts]] to use less sounds. For example `monster_rosenberg` uses 9 pain sounds by default. You can redefine it to include less sounds.
+
+## The entities don't appear or the map crashes even if I just fly through it with the noclip.
+
+If it happens only on a certain map and others work fine, look at the compilation log of the map in trouble.
+
+If the log has something like `Warning: Number of world leaves(8325) exceeded MAX_MAP_LEAFS(8192)`, you need to fit the map into the GoldSource limits. There're two general approaches:
+
+* Decrease the number of non-entity brush details on the map (remember that func_details are not real entities!).
+* Turn some complex geometry or some func_details into `func_wall` or `func_illusionary`.
+
+Recompile the map and see how the number changes and whether it fits the `MAX_MAP_LEAFS` limit (tp speedup the process you can use fast compilation parameters, because the error happens during the `bsp` stage, so there's no need for the full `vis` or `rad`).
+ 
