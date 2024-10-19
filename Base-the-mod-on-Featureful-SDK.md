@@ -10,7 +10,7 @@ The downside is that you may not need all resources packed with a mod sample (e.
 
 ### Option 2: adjust your existing mod directory
 
-If you already have a mod directory or if you created a fresh one, you'll need to copy **cl_dlls/**, **dlls/** and optionally **features/** subdirectories from either the mod sample or from the [automated build](https://github.com/FreeSlave/halflife-featureful/actions) to your mod directory.
+If you already have a mod directory or if you created a fresh one, you'll need to copy **cl_dlls/**, **dlls/** and optionally **features/** subdirectories and **delta.lst** file from either the mod sample or from the [automated build](https://github.com/FreeSlave/halflife-featureful/actions) to your mod directory.
 
 Then make sure **liblist.gam** in your mod directory points to `dlls/hl.dll`.
 
