@@ -83,6 +83,8 @@ First, you define `"visuals"` object consisting of named entries that describe w
 * `"color"` - the sprite color. If missing or all zeroes, the client's HUD color will be used.
 * `"scale"` - an optional parameter to set the scale factor for the sprite. Note that the sprite size depends on the dimensions of the object the sprite is attached to. If you're not satisfied with the results, you can use adjust them with this parameter.
 
+The sprite should be suitable to use in additive mode, i.e. black parts of the sprite will be transparent in game, and other colors will be mixed with the specified color (like HUD sprites).
+
 ### Hint templates
 
 Then, you define `"templates"` object consisting of named entries that describe which hints should show on the entities that refer to the specific template. Template can have following properties:
