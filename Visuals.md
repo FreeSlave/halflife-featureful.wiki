@@ -203,6 +203,14 @@ Also uses visuals of `shock_beam` and `spore`.
 
 ## Projectiles
 
+### displacer_ball
+
+* **DisplacerBall.Sprite** - displacer ball itself.
+* **DisplacerBall.ArmBeam** - beams created as the ball travels.
+* **DisplacerBall.HitBeam** - beam created when the ball hits something.
+* **DisplacerBall.Ring** - ring beam.
+* **DisplacerBall.Light** - dynamic light played along with the ring beam.
+
 ### hornet
 
 * **Hornet.Model** - hornet itself.
