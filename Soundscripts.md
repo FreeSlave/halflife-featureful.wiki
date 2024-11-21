@@ -675,6 +675,11 @@ Shock Troopers also use `shock_beam` soundscripts.
 * **Crossbow.BoltHitBody** - hitting something that can take damage.
 * **Crossbow.BoltHitWorld** - hitting something that can't take damage.
 
+### displacer_ball
+
+* **DisplacerBall.Impact** - hitting something.
+* **DisplacerBall.Explode** - when dealing the radius damage after the impact.
+
 ### hornet
 
 * **Hornet.Buzz** - plays occasionally when hornet is tracking the enemy.
