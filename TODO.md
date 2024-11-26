@@ -10,7 +10,7 @@ This is the list of features that would be nice to have in our codebase. You are
 * [[images/svencoop.png]] monster_stukabat
 * [[images/decay.png]] monster_alienflyer
 * monster_headcrab_armored (like in Half-Life: Alyx)
-* monster_archer (probably should shoot spikes like pitdrone or some kinds of bolts)
+* monster_archer (probably should shoot spikes like pitdrone or some kinds of electric bolts)
 * Alien grunts without hornetgun (melee only)
 * [[images/svencoop.png]] Ability of scientists and medics to revive allies (including player)
 * The ability for blackops assassins to throw flash grenades (implemented in Field Intensity, needs porting)
