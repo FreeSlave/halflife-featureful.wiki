@@ -718,6 +718,9 @@ Shock Troopers also use `shock_beam` soundscripts.
 * **Player.FallBodySplat** - played when player dies from fall damage.
 * **Player.TrainUse** - start using a train.
 * **Player.VehicleUse** - start using a vehicle.
+* **Player.UnderwaterExhale** - player is underwater and losing air. In Half-Life it's the sound of exhaling bubbles.
+* **Player.Undrown** - player gets out of the water while having no air left in lungs.
+* **Player.EmergeInhale** - player get out of the water after spending some amount of air.
 
 ## World objects
 
@@ -725,6 +728,24 @@ Shock Troopers also use `shock_beam` soundscripts.
 
 * **Rope.Grab** - player grabbing a rope
 * **Rope.Creak** - creak sound.
+
+### func_healthcharger, item_healthcharger
+
+Both brush-based and model-based healthchargers share the following soundscripts:
+
+* **WallHealth.Start** - player starts using the medkit.
+* **WallHealth.ChargingLoop** - player continues using the medkit.
+* **WallHealth.Deny** - the medkit is out of charge.
+* **WallHealth.Recharge** - the medkit is getting recharged (in multiplayer).
+
+### func_recharge, item_recharge
+
+Both brush-based and model-based suitchargers share the following soundscripts:
+
+* **SuitRecharge.Start** - player starts using the suit charger.
+* **SuitRecharge.ChargingLoop** - player continues using the suit charger.
+* **SuitRecharge.Deny** - the suit charger is out of charge.
+* **SuitRecharge.Recharge** - the suit charger is getting recharged (in multiplayer). Empty by default.
 
 ### op4mortar
 
