@@ -249,3 +249,12 @@ Shared visuals:
 ### env_energy_ball_trap
 
 * **ZapTrap.EnergyBall** - the sprite of the trap. Derived from **Controller.HeadBall**.
+
+### item_healthcharger
+
+* **WallHealth.Tank** - the tank model (with a green liquid).
+
+### item_recharge
+
+* **SuitRecharge.Glass** - the glass model covering the electric coils.
+* **SuitRecharge.Beam** - the beam shown at the end of the charger's "arm".
