@@ -747,6 +747,10 @@ Both brush-based and model-based suitchargers share the following soundscripts:
 * **SuitRecharge.Deny** - the suit charger is out of charge.
 * **SuitRecharge.Recharge** - the suit charger is getting recharged (in multiplayer). Empty by default.
 
+### func_pushable
+
+* **Pushable.Move** - played when pushed.
+
 ### op4mortar
 
 * **Op4Mortar.Rotate** - horizontal or vertical rotation.
