@@ -41,6 +41,7 @@ A generic way to describe player upgrades/effects should be implemented. It shou
 * [[images/spirit.png]] env_beamtrail
 * [[images/spirit.png]] env_elight
 * [[images/tfc.png]] nail grenade
+* [[images/tfc.png]] napalm grenade
 * [[images/tfc.png]] MIRV grenade
 * [[images/tfc.png]] Dispenser
 * [[images/tfc.png]] Sentry Gun (3 different levels)
