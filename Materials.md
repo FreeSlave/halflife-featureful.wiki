@@ -19,7 +19,7 @@ The following step sounds must be provided if your mod uses snow material:
 
 You can take step sounds either from Counter Strike or from Opposing Force.
 
-Note: technically **N** and **O** are distinct materials with the same predefined properties. They can be configured separately.
+Note: technically **N** and **O** are distinct materials with the equal predefined properties. They can be configured separately.
 
 ## Configuring material types
 
