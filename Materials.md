@@ -3,6 +3,7 @@ Featureful SDK uses the same materials system as in Half-Life: the mapping betwe
 * The maximum number of materials has been increased from 512 to 1024.
 * The mod developer can define their own material types and change the parameters of the predefined material types.
 * The snow material type is included as one of the predefined materials.
+* The console command `dump_materials` prints all material types and its parameters.
 
 See also: [TWHL article on materials.txt](https://twhl.info/wiki/page/materials.txt)
 
