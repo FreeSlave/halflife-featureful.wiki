@@ -160,6 +160,16 @@ Notes:
 
 * Spit customizations are also applied to `env_blowercannon`.
 
+### monster_floater
+
+* **Floater.Blow** - the sprite effect when the floater explodes.
+* **Floater.BlowAlt** - alternative sprite effect when the floater explodes. The effect is randomized between this and  **Floater.Blow**.
+* **Floater.BlowSpray** - sprites sprayed out when the floater explodes.
+* **Floater.BlowLight** - the dynamic light produced when the floater explodes.
+* **Floater.Glow** - glowing sprite to use as a pair of sprites attached to the floater (when using a model with attachments).
+* **Floater.GlowUnprovoked** - glowing sprite when floater is set to Ignore Player and hasn't been provoked yet.
+* **Floater.GlowBloating** - glowing sprite when floater starts bloating.
+
 ### monster_gargantua
 
 * **Garg.Eye** - eye sprite. Note: as brightness of the eye dynamically changes, the alpha of the visual means the maximum brightness.
@@ -184,6 +194,12 @@ Shared visuals:
 * **Houndeye.WaveBase** - sprite, life, beam parameters and alpha used by **Houndeye.Wave1**, **Houndeye.Wave2**, **Houndeye.Wave3** and **Houndeye.Wave4**.
 
 Note: when customizing the wave color you usually want to configure it for each wave, for the consistent looks.
+
+### monster_human_torch_ally
+
+* **TorchGrunt.Beam** - the torch beam.
+* **TorchGrunt.DynLight** - the dynamic light played during the cutting sequence.
+* **TorchGrunt.EntLight** - entity light played during the cutting sequence.
 
 ### monster_pitdrone
 
