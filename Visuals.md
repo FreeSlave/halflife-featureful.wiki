@@ -201,6 +201,23 @@ Note: when customizing the wave color you usually want to configure it for each 
 * **TorchGrunt.DynLight** - the dynamic light played during the cutting sequence.
 * **TorchGrunt.EntLight** - entity light played during the cutting sequence.
 
+### monster_nihilanth
+
+* **NihilanthHVR.Zap** - the sprite of the zap projectile.
+* **NihilanthHVR.ZapBeam** - the temporary beam created when the projectile hits the enemy.
+* **NihilanthHVR.ZapLight** - the entity light produced by the zap projectile.
+* **NihilanthHVR.Teleport** - the sprite of the teleport projectile.
+* **NihilanthHVR.TeleportLight** - the entity light produced by the teleport projectile.
+* **NihilanthHVR.DyingBall** - the sprite emitted when Nihilanth is dying.
+* **NihilanthHVR.RechargerSphere** - the sprite of the recharging spheres.
+* **NihilanthHVR.AbsorbingBeam** - the recharging beam.
+* **NihilanthHVR.DissipationLight** - the entity light produced when the recharging sphere is absorbed.
+
+* **Nihilanth.IrritationBall**
+* **Nihilanth.IrritationLight**
+* **Nihilanth.HandLight**
+* **Nihilanth.DyingBeam**
+
 ### monster_pitdrone
 
 * **Pitdrone.Spike** - spike projectile.
