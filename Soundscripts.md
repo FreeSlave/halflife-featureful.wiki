@@ -111,6 +111,7 @@ Notes:
 
 * **DoSpark** - sounds played by `env_spark` and sparking `func_button`.
 * **Mortar.Launch** - when `func_mortar_field` fires.
+* **Material.Spark** - played when the player hits a texture of material that produces sparks (e.g. the computer material).
 
 ## Item soundscripts
 
@@ -138,6 +139,11 @@ Notes:
 ### item_healthkit
 
 * **HealhtKit.Pickup** - healthkit is getting picked up.
+
+### item_sodacan
+
+* **ItemSoda.Bounce** - played shortly after the soda gets spawned.
+* **ItemSoda.Drink** - soda can is picked up by a player. Empty by default.
 
 ## NPC soundscripts
 
@@ -721,8 +727,14 @@ Shock Troopers also use `shock_beam` soundscripts.
 * **Player.UnderwaterExhale** - player is underwater and losing air. In Half-Life it's the sound of exhaling bubbles.
 * **Player.Undrown** - player gets out of the water while having no air left in lungs.
 * **Player.EmergeInhale** - player get out of the water after spending some amount of air.
+* **SprayCan.Paint** - player paints a spray on the wall. It's actually played on the entity created temporarily, not on the player.
 
 ## World objects
+
+### env_extinguisher
+
+* **Extinguisher.Start** - starting sound (explosion sound by default).
+* **Extinguisher.Sizzle** - the sound of "gas" coming out of extinguisher. It automatically stops when the effect ends.
 
 ### env_rope
 
@@ -750,6 +762,11 @@ Both brush-based and model-based suitchargers share the following soundscripts:
 ### func_pushable
 
 * **Pushable.Move** - played when pushed.
+
+### item_airtank
+
+* **AirTank.Supply** - air is supplied to the player.
+* **AirTank.Deny** - currently out of air and player is touching the airtank.
 
 ### op4mortar
 
