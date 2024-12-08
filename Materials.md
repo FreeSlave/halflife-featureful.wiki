@@ -7,7 +7,7 @@ Featureful SDK uses the same materials system as in Half-Life: the mapping betwe
 
 See also: [TWHL article on materials.txt](https://twhl.info/wiki/page/materials.txt)
 
-## [[images/opfor.png]] [[images/cstrike.png]] Snow material
+## Snow material [[images/opfor.png]] [[images/cstrike.png]]
 
 Snow material is denoted either by **N** (Counter Strike compatible) or **O** (Opposing Force compatible) character.
 
