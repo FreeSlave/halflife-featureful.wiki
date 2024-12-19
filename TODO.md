@@ -53,7 +53,6 @@ A generic way to describe player upgrades/effects should be implemented. It shou
 * [[images/svencoop.png]] Splash effects when firing at water (like in Sven Co-op or Day Of Defeat)
 * Support for bigger maps.
 * 3D Skybox implementation.
-* Optional frames for usable objects.
 * Ability to build game libraries with server-only weapons (e.g. for singleplayer-only mods)
 * Decorative dangling ropes.
 
