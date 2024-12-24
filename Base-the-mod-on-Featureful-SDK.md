@@ -9,6 +9,8 @@ So, you want to port your mod or create a new one using Featureful SDK.
 5. Alternatively, if you're starting from scratch, instead of doing 2-3 you can just rename the **featureful** directory to something else and edit **liblist.gam** afterwards. Note that the sample mod includes some resources you may not need, so it's better to start with your own mod directory and then copy only necessary things.
 6. In your mod directory go to the **features/** subdirectory and start adjusting features as described below.
 
+Note: **DO NOT** develop your mod in the **featureful** directory. Choose a different name for your mod directory. This will save you from risks of replacing your files when you install a new version of the sample mod. You can do some experiments and tests in the sample mod but don't treat it as a playground for your own work.
+
 ### Feature configuration
 
 The main point of Featureful SDK is being configurable via a set of configuration files. 
