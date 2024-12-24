@@ -1,40 +1,19 @@
 So, you want to port your mod or create a new one using Featureful SDK.
 
-### Option 1: download the mod sample
+### Download the mod sample
 
-You can grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases) (download the associated halflife_featureful zip asset). Install it like you install other mods, i.e. unpack the archive into your Half-Life directory, so the **featureful** directory ends up being a subdirectory of Half-Life directory.
-
-From now you can edit the **liblist.gam** and rename the directory to whatever you want for your mod.
-
-The downside is that you may not need all resources packed with a mod sample (e.g. if you don't need all custom weapons and monsters in your mod), so you'll need to manually clear out the unneeded resources if you don't want redundant files in your mod.
-
-### Option 2: adjust your existing mod directory
-
-If you already have a mod directory or if you created a fresh one, you'll need to copy **cl_dlls/**, **dlls/** and optionally **features/** subdirectories and **delta.lst** file from either the mod sample or from the [automated build](https://github.com/FreeSlave/halflife-featureful/actions) to your mod directory.
-
-Then make sure **liblist.gam** in your mod directory points to `dlls/hl.dll`.
-
-`liblist.gam` example:
-```
-game "My Mod"
-startmap "c0a0"
-trainmap "t0a0"
-sp_entity "info_player_start"
-mp_entity "info_player_deathmatch"
-gamedll "dlls\hl.dll"
-gamedll_linux "dlls/hl.so"
-secure "0"
-```
+1. Grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases) (download the associated halflife_featureful zip asset). Install it like you install other mods, i.e. unpack the archive into your Half-Life directory, so the **featureful** directory ends up being a subdirectory of Half-Life directory.
+2. Create a directory for your own mod (if you haven't done that yet).
+3. Copy **cl_dlls/**, **dlls/** and optionally **features/** and **templates/** subdirectories and **delta.lst** file from the **featureful** directory to your mod directory.
+4. Copy **liblist.gam** as well, or edit yours (if it already exists) to give a different `game` name. Make sure `gamedll` refers to `dlls/hl.dll`.
+5. Alternatively, if you're starting from scratch, instead of doing 2-3 you can just rename the **featureful** directory to something else and edit **liblist.gam** afterwards. Note that the sample mod includes some resources you may not need, so it's better to start with your own mod directory and then copy only necessary things.
+6. In your mod directory go to the **features/** subdirectory and start adjusting features as described below.
 
 ### Feature configuration
 
 The main point of Featureful SDK is being configurable via a set of configuration files. 
 
-For a quick start you can just copy **features/** subdirectory from a mod sample to the directory of your mod.
-
-If you decided to start with a mod sample instead, the subdirectory should be already present.
-
-From now you can configure various aspects of the game by editing the configuration files in **features/** directory (e.g. change the default HUD color or change the flashlight to NVG). Read the [[Feature-configuration]] wiki page about the files format.
+You can configure various aspects of the game by editing the configuration files in **features/** directory (e.g. change the default HUD color or change the light source provided by suit from flashlight to NVG). Read the [[Feature-configuration]] wiki page about the files format.
 
 ### Enabling custom weapons
 
@@ -47,7 +26,7 @@ Decide which of the available [[new weapons|Weapons#new-weapons]] you want to in
 * `events/*.sc` file (the Grapple doesn't need `.sc` file)
 * Additional [[skill cvars|Cvars-and-commands#weapons-cvars]] in skill.cfg.
 
-Open `featureful_weapons.cfg` in your mod directory and configure the list of enabled custom weapons. The list of all available weapons:
+Open **features/featureful_weapons.cfg** in your mod directory and configure the list of enabled custom weapons. The list of all available weapons:
 ```
 pipewrench
 knife
@@ -73,7 +52,7 @@ Decide which of available non-standard Half-Life [[monsters|Monsters#monsters-by
 * Additional [[skill cvars|Cvars-and-commands#monster-cvars]] in skill.cfg
 * Some monsters need additional entries in the `sound/sentences.txt`. E.g. Otis needs sentences with `OT_`prefix.
 
-Open `featureful_monsters.cfg` in your mod directory and configure the list of enabled monsters. The list of all available custom monsters:
+Open **features/featureful_monsters.cfg** in your mod directory and configure the list of enabled monsters. The list of all available non-standard monsters:
 ```
 cleansuit_scientist
 rosenberg
@@ -117,25 +96,23 @@ panthereye
 robocop
 ```
 
-`featureful_monsters.cfg` defines the list of enabled monsters. To configure the aspects of monster behavior, edit the `featureful_server.cfg`.
-
 ### Configuring server-side features
 
-You can edit some server-side features via `featureful_server.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
+You can edit some server-side features via **features/featureful_server.cfg**. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
 
-There's also a `featureful_exec.cfg` file which is getting executed by the engine and needs to be in the regular `.cfg` format (like server.cfg or skill.cfg). In this file you can set some cvars to values specific for your mod for features that are currently implemented as cvars only (e.g. `pushablemode` cvar).
+There's also a **features/featureful_exec.cfg** file which is getting executed by the engine and needs to be in the regular `.cfg` format (like server.cfg or skill.cfg). In this file you can set some cvars to values specific for your mod for features that are currently implemented as cvars only (e.g. `pushablemode` cvar).
 
 Read some [[recommendations|Feature-configuration#recommendations]] on configuring the mod.
 
 ### Configuring client-side features
 
-You can edit some client-side features via `featureful_client.cfg`. The file provided in the repo or mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
+You can edit some client-side features via **features/featureful_client.cfg**. The file provided in the mod sample directory contains comments describing the features, so we don't go into detail on each feature here.
 
 ### Development
 
 During development it's recommended to launch your mod in the developer mode to see all diagnostics messages shown on the game or level start up and during the mod testing. This might help you to trace the issues with the mod configuration or with the levels.
 
-To launch the game in the developer mode add `+developer 1` to your mod launch options. Set `+developer 4` to see even more diagnostic messages (mostly related to monsters AI).
+To launch the game in the developer mode add `-dev +developer 1` to your mod launch options. Set `+developer 4` to see even more diagnostic messages (mostly related to monsters AI).
 
 ### Shipping the mod
 
