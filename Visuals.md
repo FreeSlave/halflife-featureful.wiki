@@ -122,6 +122,10 @@ Shared visuals:
 * **Voltigore.ChargeBeam** - beams played while preparing the range attack.
 * **Voltigore.DeathBeam** - beams played on death.
 
+Shared visuals:
+
+* **Voltigore.Beam** - sprite, color and alpha properties shared by **Voltigore.ChargeBeam** and **Voltigore.DeathBeam**.
+
 Bolt projectile visuals:
 
 * **ChargedBolt.Sprite** - the projectile sprite.
