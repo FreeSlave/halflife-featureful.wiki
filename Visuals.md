@@ -230,6 +230,10 @@ Note: when customizing the wave color you usually want to configure it for each 
 
 Also uses visuals of `shock_beam` and `spore`.
 
+### monster_tripmine
+
+* **Tripmine.Beam** - the tripmine beam.
+
 ### monster_turret
 
 * **Turret.Glow** - the turret sprite (red by default).
