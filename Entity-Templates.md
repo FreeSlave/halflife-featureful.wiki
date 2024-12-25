@@ -325,6 +325,86 @@ The object consisting of the entries of the [[soundscript|Soundscripts]] replace
 
 In this example we redefine some properties of the `Bullsquid.Attack` soundscript for a monster belonging to the `bullsquid_template` template. The `Bullsquid.Growl` is also replaced with `Bullsquid_HL2.Growl` which is expected to be defined in the *sound/soundscripts.json*. The latter approach allows to define the soundscript once and reuse it in many templates. The former approach might be more convenient because it allows you to define the soundscript in the template file.
 
+## sound_replacement
+
+The object consisting of the entries where the key is a path to the original sound and the value is a path to the custom sound which will be played instead. It's rare that you would need this. It's better to rely on soundscripts when possible.
+
+Example:
+
+```json
+{
+    "fem_scientist": {
+        "sound_replacement": {
+            "scientist/sci_pain1.wav" : "colette/colette_pain0.wav"
+            "scientist/sci_pain2.wav" : "colette/colette_pain1.wav"
+            "scientist/sci_pain3.wav" : "colette/colette_pain2.wav"
+            "scientist/sci_pain4.wav" : "colette/colette_pain3.wav"
+            "scientist/sci_pain5.wav" : "colette/colette_pain0.wav"
+        }
+    }
+}
+```
+
+## precached_sounds
+
+An array of additionally sounds to precache (so they can be played in game). This is useful when the model has some sound events and the entity implementation doesn't acknowledge these sounds. For example, the gonome model from Opposing Force refers to **gonome/gonome_step1.wav** and **gonome/gonome_step2.wav** in the running animations. These sounds do not exist in the game, but even if you put sounds with such names in the game resources it won't work, because they're not being precahed by the game-code. The `precached_sounds` allows to specifiy the extra sounds to precache for an entity.
+
+Example:
+
+```json
+{
+    "monster_gonome": {
+        "precached_sounds": ["gonome/gonome_step1.wav", "gonome/gonome_step2.wav"],
+    }
+}
+```
+
+If you don't want to specify the sounds manually you can rely on `autoprecache_sounds` instead.
+
+## autoprecache_sounds
+
+A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all sounds referred in the model by the sound events. The sound events are `1004`, `1008`, `1011`, `1012`, `1013`.
+
+Example:
+
+```json
+{
+    "monster_gonome": {
+        "autoprecache_sounds": true
+    }
+}
+```
+
+## precached_soundscripts
+
+An array of additional soundscripts to precache. This is useful when the model has some soundscript events (`1014`) and the entity implementation doesn't acknowledge these soundscripts.
+
+Example:
+
+```json
+{
+    "monster_gonome": {
+        "precached_soundscripts": ["Gonome.CustomSoundScript1", "Gonome.CustomSoundScript2"]
+    }
+}
+```
+
+If you don't want to specify the soundscripts manually you can rely on `autoprecache_soundscripts` instead.
+
+## autoprecache_soundscripts
+
+A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all soundscripts referred in the model by the soundscript events (`1014`).
+
+Example:
+
+```json
+{
+    "monster_gonome": {
+        "autoprecache_soundscripts": true
+    }
+}
+```
+
 ## size_for_grapple
 
 Defines the monster interaction with barnacle grapple (`weapon_grapple`). Possible values:
