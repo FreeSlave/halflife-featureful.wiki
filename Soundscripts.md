@@ -721,6 +721,10 @@ Shock Troopers also use `shock_beam` soundscripts.
 
 ## Player soundscripts
 
+* **Player.FlashlightOn** - turn on the flashlight.
+* **Player.FlashlightOff** - turn off the flashlight.
+* **Player.NVGOn** - turn on the NVG.
+* **Player.NVGOff** - turn off the NVG.
 * **Player.FallBodySplat** - played when player dies from fall damage.
 * **Player.TrainUse** - start using a train.
 * **Player.VehicleUse** - start using a vehicle.
