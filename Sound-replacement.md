@@ -1,4 +1,4 @@
-**Note**: file-based sound replacement is schedule for **deprecation** in favor of per-template sound replacement and soundscripts. Refer to [[Entity templates]].
+**Note**: file-based sound replacement is scheduled for **deprecation** in favor of per-template sound replacement and [[soundscripts]]. Refer to [[Entity templates]].
 
 Featureful SDK allows to replace the names of the sounds the specific NPC will play. This might be useful if the mod developer wants to have a special instance of the monster with a different set of sounds. Used together with the custom model is might give an impression of the new monster. To use sound replacement follow these steps:
 
