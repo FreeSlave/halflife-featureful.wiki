@@ -363,7 +363,7 @@ If you don't want to specify the sounds manually you can rely on `autoprecache_s
 
 ## autoprecache_sounds
 
-A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all sounds referred in the model by the sound events. The sound events are `1004`, `1008`, `1011`, `1012`, `1013`.
+A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all sounds referred in the model by the sound events. The sound events are `1004`, `1008`, `1011`, `1012`, `1013`. See also: [[Model animation events]].
 
 Example:
 
@@ -393,7 +393,7 @@ If you don't want to specify the soundscripts manually you can rely on `autoprec
 
 ## autoprecache_soundscripts
 
-A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all soundscripts referred in the model by the soundscript events (`1014`).
+A boolean property which, if set to `true`, makes the entity belonging this template automatially precache all soundscripts referred in the model by the soundscript events (`1014`). See also: [[Model animation events]].
 
 Example:
 
