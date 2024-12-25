@@ -1,3 +1,5 @@
+**Note**: file-based sound replacement is schedule for **deprecation** in favor of per-template sound replacement and soundscripts. Refer to [[Entity templates]].
+
 Featureful SDK allows to replace the names of the sounds the specific NPC will play. This might be useful if the mod developer wants to have a special instance of the monster with a different set of sounds. Used together with the custom model is might give an impression of the new monster. To use sound replacement follow these steps:
 
 1. Create a text file somewhere in your mod directory. There's no special place for the sound replacement files, so it's up to you to choose. The mod sample has one sound replacement file in the **sound/** subdirectory.
@@ -27,5 +29,3 @@ It might be easy to get the idea what sounds the monster uses for some monster t
 But some monsters might use sounds from several directories (e.g. alien grunts use sounds from *agrunt*, *player*, *hassault* and *hornet* directories), and others might have unused sounds in their corresponding subdirectories (e.g. scientists don't use all of their pain sounds and they don't use *sci_die* sounds at all).
 
 The only guaranteed way to be certain about what sounds the monster is using is to follow the source code, which of course is not ideal for the mod developer who doesn't want to get involved with programming.
-
-The developer of Featureful SDK is aware of such inconveniences and later updates might bring a better system for configuring the monsters.
