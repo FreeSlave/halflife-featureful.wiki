@@ -14,3 +14,5 @@ The incomplete list of shared events:
 * `2001` - play the `NPC.BodyDrop_Light` soundscript.
 * `2002` - play the `NPC.BodyDrop_Heavy` soundscript.
 * `2010` - play the `NPC.SwishSound` soundscript.
+
+See also [event list on the303](https://www.the303.org/tutorials/gold_qc.htm#A1)
