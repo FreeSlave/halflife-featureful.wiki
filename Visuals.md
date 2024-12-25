@@ -291,3 +291,7 @@ Shared visuals:
 
 * **SuitRecharge.Glass** - the glass model covering the electric coils.
 * **SuitRecharge.Beam** - the beam shown at the end of the charger's "arm".
+
+### xen_plantlight
+
+* **XenLight.Glow** - the glow sprite. If the visual is missing color, alpha or renderfx, these parameters for the glow sprite are still taken from the xen_plantlight itself (compatibility with the default behavior).
