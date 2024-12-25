@@ -117,6 +117,17 @@ Shared visuals:
 * **Vortigaunt.ArmBeamColor** - color shared by **Vortigaunt.PowerupBeam**, **Vortigaunt.IdleBeam** and **Vortigaunt.MeleeTrailBeam**.
 * **Vortigaunt.BeamLightColor** - color shared by **Vortigaunt.PowerupLight**, **Vortigaunt.IdleLight** and **Vortigaunt.SummonLight**.
 
+### monster_alien_voltigore
+
+* **Voltigore.ChargeBeam** - beams played while preparing the range attack.
+* **Voltigore.DeathBeam** - beams played on death.
+
+Bolt projectile visuals:
+
+* **ChargedBolt.Sprite** - the projectile sprite.
+* **ChargedBolt.Beam** - the beam accompanying the projectile. This should match **Voltigore.ChargeBeam** for consistent looks.
+* **ChargedBolt.HitBeam** - the accompanying beam when it hits something capable of getting damage. This uses a slightly different color. Should be kept in match with **ChargedBolt.Beam** for consistent looks.
+
 ### monster_apache
 
 * **Apache.RocketModel** - apacke rocket model.
