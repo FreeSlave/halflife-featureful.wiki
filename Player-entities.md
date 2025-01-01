@@ -26,6 +26,10 @@ This entity allows to give/remove weapons and ammo to the player, configure play
 
 The `game_player_settings` without a targetname is triggered automatically when player spawns unless the map .cfg file exists (then it takes the priority and contents of `game_player_settings` are ignored).
 
+#### player_calc_ratio
+
+The entity which reports the specified player value as its Locus Ratio. Can report the current health, armor, ammo amount and the inventory item count. Use it together with `trigger_compare` to implement the map logic that depends on these player parameters.
+
 #### player_capabilities
 
 Enable/disable certain player's capabilities such as jump, duck (crouch), attack and use.
@@ -58,9 +62,9 @@ Check if player has a specified inventory item.
 
 Can be used as a master. If player has a specified inventory item, the master state is On.
 
-#### player_calc_ratio
+#### player_stash
 
-The entity which reports the specified player value as its Locus Ratio. Can report the current health, armor, ammo amount and the inventory item count. Use it together with `trigger_compare` to implement the map logic that depends on these player parameters.
+Stash the player's weapons and inventory. Unstash (return) them when firing again.
 
 #### [[images/opfor.png]] [[images/bshift.png]] trigger_playerfreeze 
 
