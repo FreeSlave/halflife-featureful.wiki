@@ -4,6 +4,7 @@
 
 * Plays idle animations.
 * Fixed a rapid crowbar bug when hitting a dead corpse.
+* Fixed the delay after performing the first hit occasionally being longer than delays after the subsequent hits.
 
 #### Tau-cannon (weapon_gauss)
 
