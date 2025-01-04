@@ -22,7 +22,7 @@ The cvar `hud_armor_near_health` lets user to choose whether the armor should be
 
 An icon that shows the current movement state of player like in PS2 version of Half-Life.
 In order to enable this icon:
-* Set `movemode.enabled_by_default` to true in **featureful_client.cfg** or set `movemode.configurable` to true. In the latter case whether the icon will be shown will depend on the value of the `hud_draw_movemode` client cvar.
+* Set `movemode.enabled_by_default` to true in **features/featureful_client.cfg** or set `movemode.configurable` to true. In the latter case whether the icon will be shown will depend on the value of the `hud_draw_movemode` client cvar.
 * Add `mode_stand`, `mode_run`, `mode_crouch` and `mode_jump` sprite definitions in **sprites/hud.txt**. These should refer to the sprite file in your mod and describe the dimensions.
 
 Example (considering the sprite is at **sprites/hud_mode.spr**)
