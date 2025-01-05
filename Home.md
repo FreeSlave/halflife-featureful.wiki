@@ -76,3 +76,6 @@ Read [[Compatibility]] for more detailed overwiew.
 
 **Q:** Why this SDK is built without VGUI by default?  
 **A:** It's to increase the portability of produced binaries among custom Xash3D versions that don't include support for VGUI. Most singleplayer mods don't use VGUI anyway, but it still can be enabled in the build configuration.
+
+**Q:** What are `[LP]`, `[LE]`, etc. in entity parameter names?  
+**A:** See [[Locus system]].
