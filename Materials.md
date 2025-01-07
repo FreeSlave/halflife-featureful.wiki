@@ -28,7 +28,7 @@ The mod developer can add new material types or change the parameters of predefi
 
 Example:
 
-```
+```json
 {
     "materials": {
         "L": {
