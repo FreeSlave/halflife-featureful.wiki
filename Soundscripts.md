@@ -438,6 +438,8 @@ Alien grunts also use `hornet` soundscripts.
 * **HAssassin.Shot** - silenced handgun shot.
 * **HAssassin.Footstep** - footstep sound.
 * **HAssassin.Cloak** - going invisible.
+* **HAssassin.Pain** - pain sounds. Empty by default.
+* **HAssassin.Die** - death sounds. Empty by default.
 
 ### monster_human_grunt
 
