@@ -4,7 +4,7 @@ So, you want to port your mod or create a new one using Featureful SDK.
 
 1. Grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases) (download the associated halflife_featureful zip asset). Install it like you install other mods, i.e. unpack the archive into your Half-Life directory, so the **featureful** directory ends up being a subdirectory of Half-Life directory.
 2. Create a directory for your own mod (if you haven't done that yet).
-3. Copy **cl_dlls/**, **dlls/** and optionally **features/** and **templates/** subdirectories and **delta.lst** file from the **featureful** directory to your mod directory.
+3. Copy **cl_dlls/**, **dlls/**, **delta.lst** and optionally **features/** and **templates/** from the **featureful** directory to your mod directory.
 4. Copy **liblist.gam** as well, or edit yours (if it already exists) to give a different `game` name. Make sure `gamedll` refers to `dlls/hl.dll`.
 5. Alternatively, if you're starting from scratch, instead of doing 2-3 you can just rename the **featureful** directory to something else and edit **liblist.gam** afterwards. Note that the sample mod includes some resources you may not need, so it's better to start with your own mod directory and then copy only necessary things.
 6. In your mod directory go to the **features/** subdirectory and start adjusting features as described below.
