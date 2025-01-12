@@ -19,7 +19,7 @@ You can configure various aspects of the game by editing the configuration files
 
 ### Enabling custom weapons
 
-Decide which of the available [[new weapons|Weapons#new-weapons]] you want to include in your mod. Based on that you should put all required resources to your mod either from the mod sample or other sources (e.g. from gearbox/ folder of Opposing Force). The resources vary depending on the weapon and usually include:
+Decide which of the available [[new weapons|Weapons#new-weapons]] you want to include in your mod. Based on that you should copy all required resources to your mod either from the mod sample or other sources (e.g. from gearbox/ folder of Opposing Force). The resources vary depending on the weapon and usually include:
 
 * Models (`v_`, `p_` and `w_`)
 * HUD sprites and .txt file describing the weapon hud (e.g. weapon_eagle.txt)
