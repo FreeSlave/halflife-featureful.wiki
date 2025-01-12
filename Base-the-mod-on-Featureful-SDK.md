@@ -1,6 +1,6 @@
 So, you want to port your mod or create a new one using Featureful SDK.
 
-### Download the mod sample
+### Download the mod sample and prepare your mod directory
 
 1. Grab the archive with the mod sample from the [Releases](https://github.com/FreeSlave/halflife-featureful/releases) (download the associated halflife_featureful zip asset). Install it like you install other mods, i.e. unpack the archive into your Half-Life directory, so the **featureful** directory ends up being a subdirectory of Half-Life directory.
 2. Create a directory for your own mod (if you haven't done that yet).
