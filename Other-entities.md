@@ -88,6 +88,9 @@ See [[Global variables]].
 * New parameter `Sound radius` to configure door sounds attenuation.
 * [[images/svencoop.png]] New parameters `Fire On Open Start`, `Fire On Close Start`, `Fire On Open End` and `Fire On Close End` and corresponding parameters to denote trigger states.
 * [[images/svencoop.png]] New parameter `Obey Trigger Mode` to make doors interpret the use-type when triggered.
+* New parameter `Collision with corpses` allows to ignore collision with dead monsters. Corpses won't block this door and won't get crushed.
+* New parameter `Continue moving if blocker is crushed`. By default this behavior is controlled globally by the `doors_blocked_recheck` feature. This option allows to configure the behavior specifically for the door instance.
+* New parameter `If locked, play locked sound on use` allows to enable playing the locked sounds for usable doors when the door is locked by a master. In Half-Life usable doors don't play the locked sounds.
 
 #### func_healthcharger and func_recharge
 
@@ -101,6 +104,10 @@ See [[Global variables]].
 #### func_ladder
 
 * [[images/svencoop.png]] Can be turned off and on. New flag `Start Off`.
+
+#### func_pushable
+
+* New parameter `Collision with corpses` allows to ignore collision with dead monsters. This will ensure that the dead body won't block the pushable.
 
 #### func_tank
 
