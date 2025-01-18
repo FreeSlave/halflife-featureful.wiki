@@ -163,11 +163,15 @@ See [[Monstermaker]].
 
 * New parameter `Required state` to require a certain monster state for saying a sentence.
 * New parameter `Follow action` to make a monster start or stop following upon saying a sentence.
+* New parameter `Apply search radius` to do the radius check when searching for monster by its targetname.
+* New parameter `Speaker Search Origin` to set a different entity to search the speaker around instead of the `scripted_sentence` itself.
 * More options for `Sound Radius` parameter.
 * New parameter `Target's Activator` allows to set activator to either script itself or the speaking monster when triggering the script target.
 * `Speaker` can be `*locus` (`!activator`) for chained scripted sentences.
 * `Require listener` flag to make sentence playable only if listener is present.
-* Buttons and cyclers can be speakers for scripted sentences (like in HL anniversary).
+* `Listener type` can be `*locus` (`!activator`).
+* New parameter `Allow use during speech` to allow monster start or stop following the player when `+use` is pressed while the monster is speaking its scripted sentence.
+* Buttons and cyclers can be speakers for scripted sentences (like in HL 25 anniversary).
 
 #### scripted_sequence
 
