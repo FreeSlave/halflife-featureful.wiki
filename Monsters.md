@@ -6,9 +6,10 @@ This page describes new implemented monsters and new features of original monste
 * Monsters forget their enemies if they didn't see an enemy for some period of time and `npc_forget_enemy_time` is set.
 * When look for cover from danger, monsters will try to just run away if could not find a cover.
 
-## Node graph
+## Path finding changes
 
-Monsters now properly detour `func_breakable` entities, instead of getting stuck if the link between nodes goes through the `func_breakable`.
+* Monsters now properly detour brush entities that block the path (e.g. `func_breakable`, or a closed door which can't be opened by a monster), instead of getting stuck if the link between nodes goes through the `func_breakable`. If the detour doesn't exist they fallback to the classic behavior (waiting for door to open or for `func_breakable` to get broken).
+* Corpses no longer block path finding when the corpse lies at the top of the stairs and the NPC is going up the stairs (original Half-Life bug).
 
 ## New common features
 
