@@ -185,6 +185,15 @@ Notes:
 * **Floater.GlowUnprovoked** - glowing sprite when floater is set to Ignore Player and hasn't been provoked yet.
 * **Floater.GlowBloating** - glowing sprite when floater starts bloating.
 
+### monster_flybee
+
+* **Flybee.Ball** - the flyball sprite.
+* **Flybee.BallTrace** - the trailing sprite behind the flyball.
+* **Flybee.ZapBeam** - zap attack beam.
+* **Flybee.ZapBeamAlt** - zap attack alternative beam. Same as **Flybee.ZapBeam** but different default color.
+* **Flybee.Zap** - zap attack sprite.
+* **Flybee.ZapWave** - beam settings for the zap attack shockwave.
+
 ### monster_gargantua
 
 * **Garg.Eye** - eye sprite. Note: as brightness of the eye dynamically changes, the alpha of the visual means the maximum brightness.
@@ -238,6 +247,19 @@ Note: when customizing the wave color you usually want to configure it for each 
 * **Pitdrone.Spike** - spike projectile.
 * **Pitdrone.SpikeTrail** - a trail beam following the projectile.
 * **Pitdrone.TinySpit** - sprites sprayed out of pitdrone head on spike attack.
+
+### monster_robocop
+
+* **RoboCop.Eye** - eye sprite.
+* **RoboCop.BeamSpot** - the sprite in the end of the beam.
+* **RoboCop.Beam** - the laser beam.
+* **RoboCop.ShockWave1** - the beam settings for the outer shockwave.
+* **RoboCop.ShockWave2** - the beam settings for the middle shockwave.
+* **RoboCop.ShockWave3** - the beam settings for the inner shockwave.
+
+Shared visuals:
+
+* **RoboCop.ShockWaveBase** - the base visual for shockwave attack.
 
 ### monster_shocktrooper
 
