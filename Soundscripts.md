@@ -140,6 +140,10 @@ Notes:
 
 * **HealhtKit.Pickup** - healthkit is getting picked up.
 
+### item_pickup
+
+* **Inventory.Pickup** - the item is being picked up. Empty by default. Designed to be overriden by the pickup entity template.
+
 ### item_sodacan
 
 * **ItemSoda.Bounce** - played shortly after the soda gets spawned.
