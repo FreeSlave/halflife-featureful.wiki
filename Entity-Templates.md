@@ -238,6 +238,22 @@ Instead of the object you can also set one of the named presets:
 }
 ```
 
+## collision_box
+
+Some monsters define the so called Object Collision Box which is different from their base size. This is required for the hitscan attacks and projectile of null size to properly hit the model. E.g. the alien grunt's Object Collision Box is higher than his defined size. Otherwise you wouldn't be able to hit his head.
+
+Most entities has their collision box to match the size. However some monsters redefine their collision box to match the model dimensions. If you change the `size` for such monsters, you may want to change the `collision_box` as well. The list of monsters who redefine their collision box:
+
+* monster_alien_grunt
+* monster_babygarg
+* monster_bigmomma
+* monster_garganuta
+* monster_geneworm
+* monster_leech
+* monster_nihilanth
+* monster_robocop
+* monster_tentacle
+
 ## blood
 
 Default blood color of the monster belonging to this template. Possible values:
