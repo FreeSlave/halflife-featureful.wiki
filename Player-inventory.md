@@ -8,7 +8,7 @@ Note that the current system is designed with only singleplayer in mind. There's
 
 ### Defining inventory items
 
-Inventory items are defined in the **templates/inventory.json**. Currently the only parameter configurable about how the inventory items are handled is the item max count.
+Inventory items are defined in the **templates/inventory.json**.
 
 Example:
 
