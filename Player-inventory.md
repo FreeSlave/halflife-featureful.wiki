@@ -19,19 +19,57 @@ Example:
             "max_count": 1
         },
         "battery_blue": {
-            "max_count": 5
+            "max_count": 5,
+            "pickup_template": {
+                "own_visual": {
+                    "model": "models/w_battery.mdl",
+                    "renderfx": "Glow Shell",
+                    "color": [0, 0, 255]
+                },
+                "soundscripts": {
+                    "Inventory.Pickup": {
+                        "waves": ["items/gunpickup4.wav"]
+                    }
+                }
+            }
         },
         "battery_red": {
-            "max_count": 5
+            "max_count": 5,
+            "pickup_template": {
+                "own_visual": {
+                    "model": "models/w_battery.mdl",
+                    "renderfx": "Glow Shell",
+                    "color": [255, 0, 0]
+                },
+                "soundscripts": {
+                    "Inventory.Pickup": {
+                        "waves": ["items/gunpickup4.wav"]
+                    }
+                }
+            }
         },
         "security_card": {
-            "max_count": 4
+            "max_count": 4,
+            "pickup_template": {
+                "own_visual": {
+                    "model": "models/w_security.mdl"
+                },
+                "soundscripts": {
+                    "Inventory.Pickup": {
+                        "waves": ["items/cardkey_pickup.wav"]
+                    }
+                }
+            }
         }
     }
 }
 ```
 
 This example defines 4 inventory items. The `max_count` defines how many duplicates of the item player normally is allowed to obtain. By default the max count is unlimited. It's not required to define the inventory item in the **templates/inventory.json** but it's the only way to set the max count limit per item.
+
+The `pickup_template` allows to define the [[Entity template|Entity-templates]] that will be used by `item_pickup` with specified `Inventory item` type. It's useful if you want to ensure a uniform look and pickup sound for all items of the same type. This also allows to change the look and sound without editing maps in the mod.
+
+In the example above inventory items `battery_blue` and `battery_red` are set to have the `models/w_battery.mdl` model and specific render effect, so mapper doesn't need to specify the model and the render effect for each `item_pickup` when they want to place these items on the map.
 
 Note that currently the number of *different* items player can carry at the same time is 8.
 
