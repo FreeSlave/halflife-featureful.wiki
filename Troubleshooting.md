@@ -52,6 +52,6 @@ Recompile the map and see how the number changes and whether it fits the `MAX_MA
 
 You probably didn't enable the monster in the **features/featureful_monsters.cfg**.
 
-### Some entities or some entity parameters don't appear in JACK level editor.
+## Some entities or some entity parameters don't appear in JACK level editor.
 
 Make sure you're using the latest [JACK](https://jack.hlfx.ru/en/download.html)
