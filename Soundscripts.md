@@ -95,7 +95,7 @@ Note: if **Barney.Pain** is redefined and **Otis.Pain** is not explicitly define
 
 # Sequence events
 
-NPC play some sounds on animation events. Events are properties attached to the specific frames of the sequence. Some events explicitly define what sound should be played, i.e. the sound name is stored in the model. As such sounds don't go through the soundscript system, you can't affect them by customizing the soundscripts.
+NPC play some sounds on animation events. Events are properties attached to the specific frames of the sequence. Some events explicitly define what sound should be played, i.e. the sound name is stored in the model. As such sounds don't go through the soundscript system, you can't affect them by customizing the soundscripts. But you can change the model to use the soundscript event. See [[Model animation events]].
 
 # The list of entity soundcripts
 
