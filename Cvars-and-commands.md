@@ -311,5 +311,5 @@ List of new cvars used to configure monsters, weapons and items parameters depen
 These should be used with care as they change some fundamental behavior. The use of the experimental cvars is discouraged.
 
 * `use_through_walls` cvar to enable/disable using things through walls without the need for setting 'Direct Only' flag for entites (probably will be made into compile-time feature). Currently broken with some triggers, e.g. **func_tankcontrols**.
-* `npc_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
+* `npc_follow_nearest` cvar for following monsters to let them find the nearest path to the player even if they can't build the path right to the player.
 * `grenade_jump` allows to disable changing the vertical velocity of player when hit by explosives.
