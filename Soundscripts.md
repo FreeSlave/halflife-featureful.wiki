@@ -58,7 +58,7 @@ If you're unsure about applied soundscript properties, you can check them by the
 * Provide arguments to get only the soundscripts you're interested in, e.g. `dump_soundscripts Barney.Pain Barney.Die`.
 * If the provided argument ends with `.` the command will show all sound entries starting with this string. E.g. `dump_soundscripts Barney. Otis.` prints all registered soundscripts which names start with `Barney.` and `Otis.`.
 
-## Disabling a soundscript
+# Disabling a soundscript
 
 If you want some soundscript to not play at all, redefine it with an empty `waves` property:
 
