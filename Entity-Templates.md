@@ -434,3 +434,57 @@ Defines the monster interaction with barnacle grapple (`weapon_grapple`). Possib
 ## speech_prefix
 
 Defines the speech prefix for the monster's sentences. E.g. if the template is applied to the scientist, and the speech prefix is `"FEM"` the scientist will replace `SC_` with `FEM_` when playing the sentences: `FEM_HELLO` instead of `SC_HELLO`, etc.
+
+## squad_capability
+
+The object that defines the squad capabilities of the monster. It has the following properties:
+
+* `"can_recruit"` - whether the monster can recruit other monsters into squad, i.e. whether he can be a squad leader. Some monsters that are able to be part of the squad, can't form squads by themselves. Examples: vortigaunts and female assassins. Set this to `true` to allow monsters belonging to this entity template to form squads.
+* `"deny_recruiting"` - whether the monster will refuse to be included in the implicit (i.e. unnamed) squads. If the monster is explicitly set to be part of squad in the level editor, he still will join the squad.
+* `"allow_different_classification"` - whether the monster can form squads with monsters of different relationship classification (it still requires monsters to not be enemies). By default monsters can form squads only with monsters of the same relationship classification (e.g. human military can form squads only with human military despite having non-enemy relationship with machine classification).
+* `"require_same_classname"` - whether the monster require the other monster to be of the same classname in order to form a squad. E.g. `monster_houndeye` can form squads only with other houndeyes by default.
+* `"require_same_ent_template"` - whether the monster require the other monster to be of the same entity templaate in order to form a squad.
+
+Note: the default squad capabilities are different depending on the monster's class. If some property is omitted the default one for the monster class will be used.
+
+Example:
+
+```json
+{
+    "special_vort": {
+        "squad_capability": {
+            "can_recruit": true,
+            "deny_recruiting": false,
+            "allow_different_classification": false,
+            "require_same_classname": true,
+            "require_same_ent_template": true
+        }
+    }
+}
+```
+
+Note: not all monsters affected by these properties. The list of affected monsters currently includes:
+
+* All grunt-like monsters, like human grunts, male assassins, shock troopers and robogrunts.
+* Houndeyes
+* Alien slaves
+* Gargantuas (note that they have a separate relationship classification by default, so they won't participate in squads of other aliens).
+* Alien controllers
+* Female assassins
+* All talk monsters like security guards, scientists and opfor human grunts.
+* Pitdrones
+* Voltigores
+
+## open_door_capability
+
+Defines whether the monster can open doors. For example, alien slaves and zombies can open doors by default, while pitdrones and alien grunts can't. This property allows the change the monster's capability.
+
+Example:
+
+```json
+{
+    "special_pitdrone": {
+        "open_door_capability": true
+    }
+}
+```
