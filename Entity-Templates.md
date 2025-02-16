@@ -351,11 +351,11 @@ Example:
 {
     "fem_scientist": {
         "sound_replacement": {
-            "scientist/sci_pain1.wav" : "colette/colette_pain0.wav"
-            "scientist/sci_pain2.wav" : "colette/colette_pain1.wav"
-            "scientist/sci_pain3.wav" : "colette/colette_pain2.wav"
-            "scientist/sci_pain4.wav" : "colette/colette_pain3.wav"
-            "scientist/sci_pain5.wav" : "colette/colette_pain0.wav"
+            "scientist/sci_pain1.wav" : "colette/colette_pain0.wav",
+            "scientist/sci_pain2.wav" : "colette/colette_pain1.wav",
+            "scientist/sci_pain3.wav" : "colette/colette_pain2.wav",
+            "scientist/sci_pain4.wav" : "colette/colette_pain3.wav",
+            "scientist/sci_pain5.wav" : "colette/colette_pain0.wav",
         }
     }
 }
