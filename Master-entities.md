@@ -1,6 +1,6 @@
 In original Half-Life there's a concept of **Master** entity that allows to "lock" other entities (e.g. prevent doors from opening) until the Master entity state is On. 
 
-The only entity capable of being Master in Half-Life is `multisource`. This entity, however, might be quite confusing and hard to use as master. That's why Half-Life Featureful SDK introduces more ways to implement Masters.
+The only entities capable of being Master in Half-Life are `multisource` and `game_team_master`. The `multisource`, however, might be quite confusing and hard to use as master. That's why Half-Life Featureful SDK introduces more ways to implement Masters.
 
 ### env_state
 
