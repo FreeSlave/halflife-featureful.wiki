@@ -188,7 +188,7 @@ Notes:
 ### monster_flybee
 
 * **Flybee.Ball** - the flyball sprite.
-* **Flybee.BallTrace** - the trailing sprite behind the flyball.
+* **Flybee.BallTrail** - the trailing sprite behind the flyball.
 * **Flybee.ZapBeam** - zap attack beam.
 * **Flybee.ZapBeamAlt** - zap attack alternative beam. Same as **Flybee.ZapBeam** but different default color.
 * **Flybee.Zap** - zap attack sprite.
