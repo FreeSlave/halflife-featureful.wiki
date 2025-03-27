@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/)!
+
 ## Changes to Half-Life entities
 
 ### Common changes
