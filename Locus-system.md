@@ -1,3 +1,5 @@
+# # Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/locus-system/)!
+
 Featureful SDK borrows the locus concept from Spirit of Half-Life.
 
 Each entity has three values associated with them: `Position`, `Velocity` (direction) and `Ratio`, the first two being vectors, and the third being a scalar.
