@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/entities/monstermaker/)!
+
 Monstermaker got many new parameters and capabilities in **Featureful SDK**.
 
 This page describes only changes introduced in **Featureful SDK**.
