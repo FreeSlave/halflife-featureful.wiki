@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/followers/)!
+
 Some ally monsters can follow the player when they're called by a player. In original Half-Life only scientists and security guards (barneys) could do that. Opposing Force expanded the list with cleansuit scientist, Otis and ally soldiers. Featureful SDK adds more monsters to the list, like vortigaunts, alien grunts, HL human grunts, blackops assassins (if they're set to be player ally).
 
 ### Fast recruiting
