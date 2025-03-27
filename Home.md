@@ -1,4 +1,4 @@
-Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/)!
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/)!
 
 # Half-Life Featureful SDK
 
