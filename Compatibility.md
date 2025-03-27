@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/extras/compatibility/)!
+
 This page provides an overview on compatibility of Featureful SDK with existing mods and addons.
 
 ### [[images/opfor.png]] Opposing Force
