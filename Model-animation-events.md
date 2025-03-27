@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/model-animation-events/)!
+
 * The model animations in Half-Life can have *events* attached to specific frames.
 * Data-wise event is just a number with optional *options* string.
 * In the game events are different effects played along with the model animation when it reaches the frame the event resides on.
