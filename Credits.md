@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/extras/credits/)!
+
 ## Crediting Featureful SDK in your mod
 
 If you use **Half-Life Featureful SDK** as a base for your mod or if you borrow some features from this codebase, it's just a matter of good manners to leave the proper credits. There're several ways you can do so (choose whichever you like):
