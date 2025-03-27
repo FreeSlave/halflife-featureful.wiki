@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/math/)!
+
 Half-Life has a very limited number of entities to do math operations. They're `game_counter` and `game_counter_set`. These entities are very limited by themselves, and Featureful SDK provides more powerful ways to do math operations.
 
 ### Calc Ratio
