@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/global-variables/)!
+
 Global variables are named variables accessible across multiple levels. This feature existed in original Half-Life and has been extended in Featureful SDK.
 
 In addition to **State** (which can be `On`, `Off` or `Dead`) each global variable has an associated numeric *integer* **Value**.
