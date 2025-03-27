@@ -1,3 +1,5 @@
+Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/)!
+
 # Half-Life Featureful SDK
 
 **Half-Life Featureful** aims to serve as a base for a classic Half-Life mod. This SDK provides entities from various mods and official addons, as well as additional entity parameters, bugfixes and new monsters' abilities and behavioral changes. Half-Life Featureful is meant to be used by modmakers without experience in HLSDK programming, who seek for easy ways to bring more features to their mods.
