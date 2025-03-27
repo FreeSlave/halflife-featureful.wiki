@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/nightvision/)!
+
 ### Two styles of NVG
 
 Featureful SDK implements two styles of Night vision goggles:
