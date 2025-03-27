@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/)!
+
 ## Common features
 
 * Items and ammo models can be configured in map editor.
