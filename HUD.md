@@ -1,3 +1,5 @@
+Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/hud/)!
+
 This page describes various HUD features added in Half-Life Featureful SDK.
 
 ### HUD scaling
