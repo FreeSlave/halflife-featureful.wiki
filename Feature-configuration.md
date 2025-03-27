@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/)!
+
 Some features can be adjusted for the mod based on the Half-Life Featureful SDK without rebuilding the game libraries.
 
 The list of featureful configuration files:
