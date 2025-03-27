@@ -1,3 +1,5 @@
+Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/development/getting-started/)!
+
 So, you want to port your mod or create a new one using Featureful SDK.
 
 ### Download the mod sample and prepare your mod directory
