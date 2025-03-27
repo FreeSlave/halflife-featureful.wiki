@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/json/)!
+
 Various .json files that can be used by a mod based on Featureful SDK share a handful of property type definitions.
 
 ## alpha
