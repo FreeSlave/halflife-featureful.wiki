@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/object-hints/)!
+
 Object hints are visual marks attached to entities in order to better convey the idea that the object might be of interest for a player. One example is interaction icon from PS2 version of Half-Life. Or object frames in Deus Ex games.
 
 Featureful SDK provides ways to configure what objects hints should look like and to what entities they should be applied automatically. E.g. the button's hint might look differently depending on whether it's currently locked by master or not.
