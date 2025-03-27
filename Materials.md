@@ -1,4 +1,4 @@
-# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/master-entities/)!
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/materials/)!
 
 Featureful SDK uses the same materials system as in Half-Life: the mapping between the material type and textures is defined in the `sound/materials.txt`. But there're few changes on top of that:
 
