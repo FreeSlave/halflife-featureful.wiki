@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/entity-templates/)!
+
 # Overview and reasoning
 
 Entity templates allow to define custom defaults applied to some entities (currently mostly monsters).
