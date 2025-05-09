@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/extras/troubleshooting/)!
+
 This page will describe the problems the modmaker can encounter while using GoldSource and the Featureful SDK specifically.
 
 ## I can't find func_detail, info_texlights, etc. in the entity list
