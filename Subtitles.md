@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/subtitles/)!
+
 Half-Life Featureful has a subtitles (closed captions) system allowing for showing texts as the scripted voice line is played.
 
 Captions are not showing for the regular sentences spoken by monsters (e.g. idle voicelines) to avoid littering the screen with too much text.
