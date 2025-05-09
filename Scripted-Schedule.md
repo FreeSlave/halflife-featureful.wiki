@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/entities/scripted_schedule/)!
+
 `scripted_schedule` is an entity that allows to request a monster to play a schedule from a limited set. The schedule is a list of tasks the monster performs as part of its AI.
 
 Note that currently monsters don't keep their schedules between save-loads. So the monster will forget the schedule set via `scripted_schedule` on the reload.
