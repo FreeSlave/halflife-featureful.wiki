@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/#pickup-entities)!
+
 ## Changes to original Half-Life weapons
 
 #### Crowbar (weapon_crowbar)
