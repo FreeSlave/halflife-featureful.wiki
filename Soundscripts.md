@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](http://localhost:1313/halflife-featureful/docs/configuration/soundscripts/)!
+
 # Overview and reasoning
 
 Originally in Half-Life the sound names used by NPCs and items are explicitly written in the code as file paths, along with the properties these sounds should be played with like volume, attenuation and pitch. This leaves the mod author no other choice than changing the code or replacing the .wav files (the latter only changes the sound files, not the audio properties. It also doesn't allow to change the number of sounds to choose from when playing a random sound).
