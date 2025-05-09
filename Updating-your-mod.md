@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/development/updating-your-mod/)!
+
 Let's say, your mod is already based on Half-Life Featureful and the new version of SDK came out. You downloaded the new release and it might be tempting to just update the contents of your mod with the contents of **featureful** directory of the sample mod, but do not hurry!
 
 ### Step 0: use your own mod directory
