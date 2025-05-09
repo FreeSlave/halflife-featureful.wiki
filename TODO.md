@@ -2,8 +2,6 @@ This is the list of features that would be nice to have in our codebase. You are
 
 ## Features
 
-* Configurable amount of ammo loaded in the weapon.
-
 ## Monsters
 
 * [[images/svencoop.png]] monster_kingpin (implemented in Field Intensity, needs porting)
