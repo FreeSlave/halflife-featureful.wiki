@@ -1,4 +1,4 @@
-# Wiki is deprecated. Proceed to [GitHub pages](http://localhost:1313/halflife-featureful/docs/configuration/soundscripts/)!
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/soundscripts/)!
 
 # Overview and reasoning
 
