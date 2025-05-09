@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/entities/scripted_sequence/)!
+
 `scripted_sequence` sometimes is very clunky to use in Half-Life. **Featureful SDK** provides a lot of new parameters and flags to get around its limitations, while preserving the original behavior for the sake of compatibility.
 
 This page describes only changes introduced in **Featureful SDK**.
