@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/development/shipping-your-mod/)!
+
 So, you're ready to publish the demo or the full version of you mod based in Featureful SDK. This article will help you to figure out what things you should consider checking before shipping.
 
 ### Configuring liblist.gam
