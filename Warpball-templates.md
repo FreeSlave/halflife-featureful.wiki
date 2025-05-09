@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/weapon-templates/)!
+
 **Warpball** is a set of visual and sound effects usually played when the alien monster spawns (gets teleported plot-wise) via the `monstermaker` entity. In original Half-Life such effect usually was implemented as a combination of `env_sprite`, `env_beam` and a couple of `ambient_generic` entities. Of course such approach is tedious and is prone to errors as a level designer needs to create bunch of entities for every spawn.
 
 Featureful SDK aims at making the level designer life easier and provides ways of defining the warpball effect once. Then monstermakers can refer to the template and reproduce the effect defined by the template when they spawn a monster.
