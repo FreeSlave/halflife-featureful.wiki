@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/entity-guide/entities/env_rain/)!
+
 Featureful SDK provides support for rain, snow and fog weather effects similar to ones used in Counter Strike and Condition Zero.
 
 ### env_fog
