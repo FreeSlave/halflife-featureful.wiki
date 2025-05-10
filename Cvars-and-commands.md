@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/configuration/cvars/)!
+
 ## Cheat commands
 
 Cheat commands can be quite useful while testing the maps.
