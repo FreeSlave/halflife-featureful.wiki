@@ -1,3 +1,5 @@
+# Wiki is deprecated. Proceed to [GitHub pages](https://freeslave.github.io/halflife-featureful/docs/extras/todo/)!
+
 This is the list of features that would be nice to have in our codebase. You are welcome to do a PR!
 
 ## Features
